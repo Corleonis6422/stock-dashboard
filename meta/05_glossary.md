@@ -1,6 +1,6 @@
 # 05 名詞表（新手版）
 
-> 資料日 data_as_of **2026-12-07**（美股交易日）· 產生 2026-12-08 07:13:45 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-08**（美股交易日）· 產生 2026-12-09 05:59:44 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 簡報與訊號表用到的每個名詞，一句話說清楚。
 

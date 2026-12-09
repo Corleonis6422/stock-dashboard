@@ -1,10 +1,10 @@
 {
  "pack": "soxl-quant-meta-pack/1",
  "schema": "soxl-quant-brief/2",
- "data_as_of": "2026-12-07",
- "generated_at": "2026-12-08 07:13:45",
+ "data_as_of": "2026-12-08",
+ "generated_at": "2026-12-09 05:59:44",
  "generated_at_tz": "Asia/Taipei",
- "built_at": "2026-12-08 07:14:13",
+ "built_at": "2026-12-09 06:00:12",
  "base_url": "https://corleonis6422.github.io/stock-dashboard/meta/",
  "read_order": [
   "06_rules_for_agents.md",
@@ -20,22 +20,22 @@
  "files": [
   {
    "name": "README.md",
-   "bytes": 6415,
+   "bytes": 6414,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/README.md"
   },
   {
    "name": "01_brief_today.md",
-   "bytes": 13546,
+   "bytes": 13233,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/01_brief_today.md"
   },
   {
    "name": "02_trade_plan.md",
-   "bytes": 3549,
+   "bytes": 3591,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/02_trade_plan.md"
   },
   {
    "name": "03_signals.md",
-   "bytes": 11083,
+   "bytes": 11068,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/03_signals.md"
   },
   {
@@ -50,22 +50,22 @@
   },
   {
    "name": "06_rules_for_agents.md",
-   "bytes": 6128,
+   "bytes": 6063,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/06_rules_for_agents.md"
   },
   {
    "name": "07_history.md",
-   "bytes": 2538,
+   "bytes": 2537,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/07_history.md"
   },
   {
    "name": "08_today_news.md",
-   "bytes": 9663,
+   "bytes": 9176,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/08_today_news.md"
   },
   {
    "name": "09_market_dashboard.md",
-   "bytes": 8479,
+   "bytes": 8414,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/09_market_dashboard.md"
   },
   {
@@ -95,7 +95,7 @@
   },
   {
    "name": "data/latest.json",
-   "bytes": 108568,
+   "bytes": 107975,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/data/latest.json"
   },
   {
@@ -105,12 +105,12 @@
   },
   {
    "name": "data/signals.json",
-   "bytes": 11323,
+   "bytes": 11316,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/data/signals.json"
   }
  ],
- "total_bytes": 224228,
- "verdict": "賣出 / 減碼",
+ "total_bytes": 222723,
+ "verdict": "減碼 / 觀望",
  "plan_side": "no_trade",
  "disclaimer": "本簡報由公開資料自動計算，僅供研究參考，不構成投資建議；SOXL 為三倍槓桿 ETF，單日波動可達 ±15%，請自行評估風險。"
 }
