@@ -1,25 +1,26 @@
 {
- "data_as_of": "2026-12-08",
+ "data_as_of": "2026-12-09",
  "method": {
   "entry": "訊號日次一交易日開盤價",
   "exit": "訊號後第 h 個交易日收盤價（h = 各訊號 horizon）",
   "declustered": true,
-  "oos": "最近 40% 樣本（2023-04-10 起）",
+  "oos": "最近 40% 樣本（2023-04-11 起）",
   "ci": "Wilson 95%",
-  "sample": "2017-10-11 ~ 2026-12-08",
+  "sample": "2017-10-12 ~ 2026-12-09",
   "bars": 2512,
-  "data_as_of": "2026-12-08",
+  "data_as_of": "2026-12-09",
   "grades": "A 可靠：N≥30、OOS N≥10、OOS 勝率≥60% 且 ≥ 基準+5、PF≥1.5、IS/OOS 差≤12、鄰近參數皆優於基準；B 尚可：OOS ≥ 基準+3 且 PF≥1.2；C 無優勢；— 樣本不足（N<20 或 OOS<8）"
  },
  "summary": {
   "n_signals": 23,
   "n_graded_a": 0,
   "n_graded_b": 4,
-  "fired_today": [],
+  "fired_today": [
+   "vix_term_normalize"
+  ],
   "pending": [
    "rsi2_lt5_any",
    "rsi14_lt25",
-   "vix_term_normalize",
    "vix_term_invert_first"
   ],
   "fired_long_ab": [],
@@ -72,9 +73,9 @@
    "grade": "C",
    "state": "pending",
    "pending": {
-    "price": 26.26,
+    "price": 0.56,
     "op": "<=",
-    "dist_pct": -19.6,
+    "dist_pct": -98.4,
     "needs": null
    }
   },
@@ -98,9 +99,9 @@
    "grade": "—",
    "state": "pending",
    "pending": {
-    "price": -6.35,
+    "price": -9.64,
     "op": "<=",
-    "dist_pct": -119.4,
+    "dist_pct": -126.7,
     "needs": null
    }
   },
@@ -153,14 +154,14 @@
    "horizon": 7,
    "n": 92,
    "win_pct": 56.5,
-   "base_win_pct": 54.1,
+   "base_win_pct": 54.0,
    "ci": [
     46.3,
     66.2
    ],
    "mean": 2.02,
    "pf": 1.41,
-   "p_value": 0.3599,
+   "p_value": 0.3527,
    "q_value": 0.9471,
    "significant": false,
    "grade": "B",
@@ -235,26 +236,21 @@
    "short_name": "VIX倒掛回正",
    "side": "long",
    "horizon": 20,
-   "n": 25,
-   "win_pct": 48.0,
+   "n": 26,
+   "win_pct": 46.2,
    "base_win_pct": 55.8,
    "ci": [
-    30.0,
-    66.5
+    28.8,
+    64.5
    ],
-   "mean": 5.79,
-   "pf": 1.68,
-   "p_value": 0.8381,
+   "mean": 3.88,
+   "pf": 1.39,
+   "p_value": 0.8822,
    "q_value": 0.9471,
    "significant": false,
    "grade": "C",
-   "state": "pending",
-   "pending": {
-    "price": null,
-    "op": "",
-    "dist_pct": null,
-    "needs": "需 VIX/VIX3M < 0.95（目前 0.957）"
-   }
+   "state": "fired",
+   "pending": null
   },
   {
    "key": "vix_spike_fade",
@@ -510,7 +506,7 @@
     "price": null,
     "op": "",
     "dist_pct": null,
-    "needs": "需 VIX/VIX3M ≥ 1.0（目前 0.957）"
+    "needs": "需 VIX/VIX3M ≥ 1.0（目前 0.939）"
    }
   },
   {
@@ -540,78 +536,78 @@
    "series": "SOXL",
    "band_pct": 0.0,
    "confirm_days": 1,
-   "cagr_pct": 10.4,
+   "cagr_pct": 10.2,
    "max_dd_pct": -76.6,
    "switches": 91,
    "time_in_market_pct": 64.0,
    "in_market": false,
-   "dist_pct": -73.3
+   "dist_pct": -70.5
   },
   {
    "series": "SOXL",
    "band_pct": 3.0,
    "confirm_days": 1,
-   "cagr_pct": 15.9,
+   "cagr_pct": 15.6,
    "max_dd_pct": -75.9,
    "switches": 45,
    "time_in_market_pct": 65.0,
    "in_market": false,
-   "dist_pct": -73.3
+   "dist_pct": -70.5
   },
   {
    "series": "SOXL",
    "band_pct": 3.0,
    "confirm_days": 2,
-   "cagr_pct": 22.3,
+   "cagr_pct": 22.1,
    "max_dd_pct": -74.3,
    "switches": 29,
    "time_in_market_pct": 64.0,
    "in_market": false,
-   "dist_pct": -73.3
+   "dist_pct": -70.5
   },
   {
    "series": "SOXX",
    "band_pct": 0.0,
    "confirm_days": 1,
-   "cagr_pct": 24.3,
+   "cagr_pct": 24.0,
    "max_dd_pct": -79.2,
    "switches": 61,
    "time_in_market_pct": 77.0,
    "in_market": false,
-   "dist_pct": -19.2
+   "dist_pct": -16.4
   },
   {
    "series": "SOXX",
    "band_pct": 3.0,
    "confirm_days": 1,
-   "cagr_pct": 17.3,
+   "cagr_pct": 17.0,
    "max_dd_pct": -86.3,
    "switches": 25,
    "time_in_market_pct": 77.0,
    "in_market": false,
-   "dist_pct": -19.2
+   "dist_pct": -16.4
   },
   {
    "series": "SOXX",
    "band_pct": 5.0,
    "confirm_days": 1,
-   "cagr_pct": 27.5,
+   "cagr_pct": 27.2,
    "max_dd_pct": -77.8,
    "switches": 11,
    "time_in_market_pct": 77.0,
    "in_market": false,
-   "dist_pct": -19.2
+   "dist_pct": -16.4
   },
   {
    "series": "SOXX",
    "band_pct": 3.0,
    "confirm_days": 2,
-   "cagr_pct": 19.7,
+   "cagr_pct": 19.5,
    "max_dd_pct": -86.4,
    "switches": 15,
    "time_in_market_pct": 77.0,
    "in_market": false,
-   "dist_pct": -19.2
+   "dist_pct": -16.4
   }
  ],
  "disclaimer": "本簡報由公開資料自動計算，僅供研究參考，不構成投資建議；SOXL 為三倍槓桿 ETF，單日波動可達 ±15%，請自行評估風險。"
