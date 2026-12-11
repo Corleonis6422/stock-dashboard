@@ -1,14 +1,14 @@
 {
- "data_as_of": "2026-12-09",
+ "data_as_of": "2026-12-10",
  "method": {
   "entry": "訊號日次一交易日開盤價",
   "exit": "訊號後第 h 個交易日收盤價（h = 各訊號 horizon）",
   "declustered": true,
   "oos": "最近 40% 樣本（2023-04-11 起）",
   "ci": "Wilson 95%",
-  "sample": "2017-10-12 ~ 2026-12-09",
-  "bars": 2512,
-  "data_as_of": "2026-12-09",
+  "sample": "2017-10-12 ~ 2026-12-10",
+  "bars": 2513,
+  "data_as_of": "2026-12-10",
   "grades": "A 可靠：N≥30、OOS N≥10、OOS 勝率≥60% 且 ≥ 基準+5、PF≥1.5、IS/OOS 差≤12、鄰近參數皆優於基準；B 尚可：OOS ≥ 基準+3 且 PF≥1.2；C 無優勢；— 樣本不足（N<20 或 OOS<8）"
  },
  "summary": {
@@ -16,12 +16,11 @@
   "n_graded_a": 0,
   "n_graded_b": 4,
   "fired_today": [
-   "vix_term_normalize"
+   "vix_term_invert_first"
   ],
   "pending": [
    "rsi2_lt5_any",
-   "rsi14_lt25",
-   "vix_term_invert_first"
+   "rsi14_lt25"
   ],
   "fired_long_ab": [],
   "fired_exit_ab": [],
@@ -39,15 +38,15 @@
    "horizon": 5,
    "n": 59,
    "win_pct": 52.5,
-   "base_win_pct": 54.6,
+   "base_win_pct": 54.5,
    "ci": [
     40.0,
     64.7
    ],
    "mean": -0.02,
    "pf": 0.99,
-   "p_value": 0.674,
-   "q_value": 0.9471,
+   "p_value": 0.6684,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "C",
    "state": "off",
@@ -60,22 +59,22 @@
    "horizon": 5,
    "n": 62,
    "win_pct": 45.2,
-   "base_win_pct": 54.6,
+   "base_win_pct": 54.5,
    "ci": [
     33.4,
     57.5
    ],
    "mean": 1.0,
    "pf": 1.19,
-   "p_value": 0.9471,
-   "q_value": 0.9471,
+   "p_value": 0.9454,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "C",
    "state": "pending",
    "pending": {
-    "price": 0.56,
+    "price": 15.56,
     "op": "<=",
-    "dist_pct": -98.4,
+    "dist_pct": -49.1,
     "needs": null
    }
   },
@@ -99,9 +98,9 @@
    "grade": "—",
    "state": "pending",
    "pending": {
-    "price": -9.64,
+    "price": -6.77,
     "op": "<=",
-    "dist_pct": -126.7,
+    "dist_pct": -122.2,
     "needs": null
    }
   },
@@ -120,7 +119,7 @@
    "mean": -0.3,
    "pf": 0.96,
    "p_value": 0.7012,
-   "q_value": 0.9471,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "C",
    "state": "off",
@@ -133,15 +132,15 @@
    "horizon": 5,
    "n": 62,
    "win_pct": 64.5,
-   "base_win_pct": 54.6,
+   "base_win_pct": 54.5,
    "ci": [
     52.1,
     75.3
    ],
    "mean": 2.5,
    "pf": 1.83,
-   "p_value": 0.0739,
-   "q_value": 0.6651,
+   "p_value": 0.0717,
+   "q_value": 0.6453,
    "significant": false,
    "grade": "B",
    "state": "off",
@@ -162,7 +161,7 @@
    "mean": 2.02,
    "pf": 1.41,
    "p_value": 0.3527,
-   "q_value": 0.9471,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "B",
    "state": "off",
@@ -194,17 +193,17 @@
    "short_name": "IBD跟進日",
    "side": "long",
    "horizon": 20,
-   "n": 40,
-   "win_pct": 47.5,
-   "base_win_pct": 55.8,
+   "n": 41,
+   "win_pct": 46.3,
+   "base_win_pct": 55.7,
    "ci": [
-    32.9,
-    62.5
+    32.1,
+    61.3
    ],
-   "mean": 4.62,
-   "pf": 1.41,
-   "p_value": 0.8877,
-   "q_value": 0.9471,
+   "mean": 3.31,
+   "pf": 1.27,
+   "p_value": 0.9132,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "C",
    "state": "off",
@@ -217,15 +216,15 @@
    "horizon": 20,
    "n": 39,
    "win_pct": 64.1,
-   "base_win_pct": 55.8,
+   "base_win_pct": 55.7,
    "ci": [
     48.4,
     77.3
    ],
    "mean": 9.37,
    "pf": 2.35,
-   "p_value": 0.1892,
-   "q_value": 0.8514,
+   "p_value": 0.1858,
+   "q_value": 0.8361,
    "significant": false,
    "grade": "C",
    "state": "recent",
@@ -238,19 +237,24 @@
    "horizon": 20,
    "n": 26,
    "win_pct": 46.2,
-   "base_win_pct": 55.8,
+   "base_win_pct": 55.7,
    "ci": [
     28.8,
     64.5
    ],
    "mean": 3.88,
    "pf": 1.39,
-   "p_value": 0.8822,
-   "q_value": 0.9471,
+   "p_value": 0.8802,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "C",
-   "state": "fired",
-   "pending": null
+   "state": "recent",
+   "pending": {
+    "price": null,
+    "op": "",
+    "dist_pct": null,
+    "needs": "需 VIX/VIX3M < 0.95（目前 1.015）"
+   }
   },
   {
    "key": "vix_spike_fade",
@@ -259,14 +263,14 @@
    "horizon": 20,
    "n": 18,
    "win_pct": 55.6,
-   "base_win_pct": 55.8,
+   "base_win_pct": 55.7,
    "ci": [
     33.7,
     75.4
    ],
    "mean": 10.68,
    "pf": 2.06,
-   "p_value": 0.6048,
+   "p_value": 0.6014,
    "q_value": null,
    "significant": false,
    "grade": "—",
@@ -288,7 +292,7 @@
    "mean": 4.21,
    "pf": 1.68,
    "p_value": 0.7396,
-   "q_value": 0.9471,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "C",
    "state": "off",
@@ -309,7 +313,7 @@
    "mean": 4.04,
    "pf": 1.58,
    "p_value": 0.1647,
-   "q_value": 0.8514,
+   "q_value": 0.8361,
    "significant": false,
    "grade": "B",
    "state": "recent",
@@ -322,15 +326,15 @@
    "horizon": 20,
    "n": 24,
    "win_pct": 54.2,
-   "base_win_pct": 55.8,
+   "base_win_pct": 55.7,
    "ci": [
     35.1,
     72.1
    ],
    "mean": 4.04,
    "pf": 1.49,
-   "p_value": 0.6452,
-   "q_value": 0.9471,
+   "p_value": 0.6415,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "B",
    "state": "off",
@@ -343,15 +347,15 @@
    "horizon": 20,
    "n": 23,
    "win_pct": 82.6,
-   "base_win_pct": 55.8,
+   "base_win_pct": 55.7,
    "ci": [
     62.9,
     93.0
    ],
    "mean": 12.11,
    "pf": 6.37,
-   "p_value": 0.0068,
-   "q_value": 0.1224,
+   "p_value": 0.0066,
+   "q_value": 0.1188,
    "significant": true,
    "grade": "B*",
    "state": "off",
@@ -372,7 +376,7 @@
    "mean": 1.73,
    "pf": 1.28,
    "p_value": 0.7332,
-   "q_value": 0.9471,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "C",
    "state": "off",
@@ -393,7 +397,7 @@
    "mean": 3.68,
    "pf": 1.59,
    "p_value": 0.4045,
-   "q_value": 0.9471,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "C",
    "state": "recent",
@@ -406,15 +410,15 @@
    "horizon": 20,
    "n": 28,
    "win_pct": 32.1,
-   "base_win_pct": 44.2,
+   "base_win_pct": 44.3,
    "ci": [
     17.9,
     50.7
    ],
    "mean": 9.78,
    "pf": 2.73,
-   "p_value": 0.9318,
-   "q_value": 0.9471,
+   "p_value": 0.9332,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "C",
    "state": "off",
@@ -435,7 +439,7 @@
    "mean": 2.72,
    "pf": 1.52,
    "p_value": 0.7609,
-   "q_value": 0.9471,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "C",
    "state": "off",
@@ -477,7 +481,7 @@
    "mean": 2.39,
    "pf": 1.39,
    "p_value": 0.6001,
-   "q_value": 0.9471,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "C",
    "state": "off",
@@ -498,16 +502,11 @@
    "mean": 3.52,
    "pf": 1.54,
    "p_value": 0.7761,
-   "q_value": 0.9471,
+   "q_value": 0.9454,
    "significant": false,
    "grade": "C",
-   "state": "pending",
-   "pending": {
-    "price": null,
-    "op": "",
-    "dist_pct": null,
-    "needs": "需 VIX/VIX3M ≥ 1.0（目前 0.939）"
-   }
+   "state": "fired",
+   "pending": null
   },
   {
    "key": "death_cross_50_200",
@@ -516,14 +515,14 @@
    "horizon": 20,
    "n": 7,
    "win_pct": 42.9,
-   "base_win_pct": 44.2,
+   "base_win_pct": 44.3,
    "ci": [
     15.8,
     75.0
    ],
    "mean": -11.12,
    "pf": 0.36,
-   "p_value": 0.6678,
+   "p_value": 0.6698,
    "q_value": null,
    "significant": false,
    "grade": "—",
@@ -541,7 +540,7 @@
    "switches": 91,
    "time_in_market_pct": 64.0,
    "in_market": false,
-   "dist_pct": -70.5
+   "dist_pct": -74.9
   },
   {
    "series": "SOXL",
@@ -552,7 +551,7 @@
    "switches": 45,
    "time_in_market_pct": 65.0,
    "in_market": false,
-   "dist_pct": -70.5
+   "dist_pct": -74.9
   },
   {
    "series": "SOXL",
@@ -563,7 +562,7 @@
    "switches": 29,
    "time_in_market_pct": 64.0,
    "in_market": false,
-   "dist_pct": -70.5
+   "dist_pct": -74.9
   },
   {
    "series": "SOXX",
@@ -574,7 +573,7 @@
    "switches": 61,
    "time_in_market_pct": 77.0,
    "in_market": false,
-   "dist_pct": -16.4
+   "dist_pct": -20.6
   },
   {
    "series": "SOXX",
@@ -585,7 +584,7 @@
    "switches": 25,
    "time_in_market_pct": 77.0,
    "in_market": false,
-   "dist_pct": -16.4
+   "dist_pct": -20.6
   },
   {
    "series": "SOXX",
@@ -596,7 +595,7 @@
    "switches": 11,
    "time_in_market_pct": 77.0,
    "in_market": false,
-   "dist_pct": -16.4
+   "dist_pct": -20.6
   },
   {
    "series": "SOXX",
@@ -607,7 +606,7 @@
    "switches": 15,
    "time_in_market_pct": 77.0,
    "in_market": false,
-   "dist_pct": -16.4
+   "dist_pct": -20.6
   }
  ],
  "disclaimer": "本簡報由公開資料自動計算，僅供研究參考，不構成投資建議；SOXL 為三倍槓桿 ETF，單日波動可達 ±15%，請自行評估風險。"

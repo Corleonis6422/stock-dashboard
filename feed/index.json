@@ -1,8 +1,23 @@
 {
  "schema": "soxl-quant-brief/2",
- "latest": "2026-12-09",
- "count": 33,
+ "latest": "2026-12-10",
+ "count": 34,
  "entries": [
+  {
+   "date": "2026-12-10",
+   "generated_at": "2026-12-11 11:00:38",
+   "verdict": "減碼 / 觀望",
+   "emoji": "🔴",
+   "rating_5": 2,
+   "composite": -0.81,
+   "size_pct": 25,
+   "close": 30.56,
+   "ret_1d": -15.23,
+   "crash_risk": 56.0,
+   "text": "SOXL 2026-12-10 收盤 $30.56（-15.23%）\n🔴 減碼 / 觀望｜綜合 -0.81｜空 50% / 中 38% / 多 11%｜倉位上限 25%\n該不該買：❌ 不該買。評級「賣出 / 減碼」，沒有驗證過的買點，今天不開新倉。 明天盯 $34.54（條件買點，收盤站上才算）。\n儀表：🔴 加碼 不能加碼｜🔴 宏觀 偏空，有旗標｜🔴 費半 空頭 -17%/20日｜⚪ 大戶 資料不足｜🟢 P/C SOXL None，個股第 67 百分位｜🟢 崩跌 56/100 低\n⛔ 不開新倉｜守 $23.96 → 看 $48.67 → $56.77（加權 1.7R）\nPut 牆 n/a / Call 牆 n/a / Gamma 翻正 n/a\nF&G 24（極度恐懼 Extreme Fear）｜VIX 26.2（VIX/VIX3M 1.01）｜崩跌前兆 56/100\n時事（偏空）：利空「Russia's oil output plunges almost 9% in November on Ukrainian strikes」（Reuters）\n變化：評級不變（連續 5 個交易日 🔴減碼 / 觀望）；綜合分數 -0.55 → -0.81（-0.26）\n事件：12/11（五） 週選擇權到期；12/17（四） MU 財報（盤後）；12/18（五） 季度四巫日 (Quad Witching)",
+   "json": "2026-12-10.json",
+   "md": "2026-12-10.md"
+  },
   {
    "date": "2026-12-09",
    "generated_at": "2026-12-10 09:52:40",
