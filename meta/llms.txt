@@ -1,8 +1,8 @@
 # SOXL Quant daily brief (Meta / Muse pack)
 
-> Automated research brief for SOXL (3x semiconductor ETF). data_as_of 2026-12-11, generated 2026-12-12 11:19:13 Asia/Taipei. Not investment advice.
+> Automated research brief for SOXL (3x semiconductor ETF). data_as_of 2026-12-14, generated 2026-12-15 15:36:19 Asia/Taipei. Not investment advice.
 
-Today: 🔴 減碼 / 觀望 | composite -0.54 | plan no_trade | stop $24.08 | T1 $48.67 | T2 $55.58 | R:R 1.75
+Today: 🔴 減碼 / 觀望 | composite -0.60 | plan no_trade | stop $23.12 | T1 $44.43 | T2 $56.69 | R:R 1.75
 
 ## Read in this order
 

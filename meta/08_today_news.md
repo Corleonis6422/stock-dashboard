@@ -1,74 +1,73 @@
 # 08 今日時事：過去 36 小時發生了什麼，對 SOXL 有什麼影響
 
-> 資料日 data_as_of **2026-12-11**（美股交易日）· 產生 2026-12-12 11:19:13 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-14**（美股交易日）· 產生 2026-12-15 15:36:19 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 給新手與 agent 的「今天最大的事」。關鍵字規則分類（不是 LLM 判讀），影響分 −2 到 +2，排序 = |影響| × 新鮮度 × 來源權重。它不改變 24 因子評級，只在交易計畫裡變成警語。
 
 ## 一句話
 
-今天最大的事：US Senate passes bill to avert government shutdown, sending it to Trump（Reuters，12/12 11:58 台北）→ 🏛️ 政策與關稅，對 SOXL 利空：關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。
+今天最大的事：The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran（WSJ，12/15 22:31 台北）→ 🌍 地緣政治，對 SOXL 利空：地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。
 
 ## 新聞氣壓
 
-- **偏空**（淨影響 -0.55，−1 到 +1）；560 則相關標題；抓取 2026-12-12 19:17 台北；視窗 36 小時。
+- **偏空**（淨影響 -0.30，−1 到 +1）；632 則相關標題；抓取 2026-12-15 23:35 台北；視窗 36 小時。
 
 | 類別 | 則數 | 利空 | 利多 |
 |---|---|---|---|
-| 🌍 地緣政治 | 150 | 48 | 16 |
-| 🔧 半導體與 AI | 134 | 27 | 13 |
-| 🏛️ 政策與關稅 | 100 | 65 | 2 |
-| 🏦 聯準會與利率 | 80 | 26 | 1 |
-| 📉 市場波動 | 72 | 34 | 15 |
-| 📊 經濟數據 | 24 | 0 | 2 |
+| 🔧 半導體與 AI | 195 | 22 | 20 |
+| 🌍 地緣政治 | 186 | 67 | 7 |
+| 🏛️ 政策與關稅 | 104 | 19 | 24 |
+| 🏦 聯準會與利率 | 65 | 22 | 1 |
+| 📉 市場波動 | 50 | 10 | 18 |
+| 📊 經濟數據 | 32 | 5 | 7 |
 
 ## 排名前八（每類最多 2 則）
 
 | 影響 | 類別・時間（台北）・來源 | 標題 | 對 SOXL 的意義 |
 |---|---|---|---|
-| 🔴 -2 | 🏛️ 政策與關稅・12/12 11:58・Reuters | [US Senate passes bill to avert government shutdown, sending it to Trump](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5) | 關稅或出口管制收緊 |
-| 🔴 -2 | 🏛️ 政策與關稅・12/12 10:06・Reuters | [US Senate passes stopgap bill to avert weekend government shutdown](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5) | 關稅或出口管制收緊 |
-| 🔴 -2 | 📉 市場波動・12/12 05:47・AP News | [Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now](https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5) | 整體風險偏好惡化 |
-| 🟢 +2 | 📉 市場波動・12/12 05:20・CNBC | [Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5) | 整體風險偏好改善 |
-| 🔴 -2 | 🌍 地緣政治・12/12 05:01・AP News | [Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVdDLVN2QzFSQ0JRWDhNX21zQUtQV09TUFZPOWwxT3lCYnR6S2UwZVFLYWdGUTZQZjhQUVlrYVg1UHE2RUpMdWQzdzRMV1dTNk84Njl1cHAxd0RnbkdSVzVKQnE0RHF5ZUM4TlNSeVhrOGQ4SWZjVktwVjM3SzVFc3ZsSlRjRGhWYjhMR3l0cTV2WTNmTGYwV2FuMC02RDNwWk5SUmxLamE3dWltazZF?oc=5) | 地緣風險升溫 |
-| 🔴 -2 | 🏦 聯準會與利率・12/12 04:27・Reuters | [Fed's Waller says he supported quarter-point hike, with projections sending the right hawkish signal](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZEZReXh0Q19jZ3FuZVFQRE9UVEJTODJxYjdKeHBvd3lGb2lLamkzWjljakRDSHNwMnY5NG51LXhHRlpxa1c4OWtwTDEtdmd1Q0psa01yTjRTZDdEMXdrWThVdC1zZ0wxakF6ZlpUTHdXajA3M0QycHo1ZEl2RXF3cm9OZWFQcGFlaURvY1VDR2RHeDcxLWhoZm5LV0VrR3JiN2Nsd0JyVWdPblpqUkg2UjBRNjhmN3U2TThYTEZUdldGa1R1?oc=5) | 聯準會偏鷹（升息、延後降息、利率維持高檔） |
-| 🔴 -2 | 🌍 地緣政治・12/12 04:16・Bloomberg | [Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks](https://news.google.com/rss/articles/CBMingFBVV95cUxPVUdOWGN5UFlyUjJSSVlUQnpRcGlrN05ERzZwRUUzQmxSd1k2YTNvem83alFSdTM5dlpJUDEtWGdvcGU4S2tRVm56Um5uOHpfRlc1TWZ6aThvVkdfXzBoNjZCZ3M4enJMdXU0Tjk2WmdiRnk2dWZGNENNazNYREpvMHBFSGwxa2YtcUtodHRNaldPWDh4SVdnbS1saXFiUQ?oc=5) | 地緣風險升溫 |
-| 🟢 +1 | 🔧 半導體與 AI・12/12 18:23・Bloomberg | [Nvidia’s $952 Billion Rally Fades as Markets Turn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUk4M3N3YXFrRS01VHBkYUNlUnFHblNKM2lzWS03RHVEcWMxWU1hbm5zTE5GV1NrNXllOEFYdWUwdTdXZjEwSVBrQjZtMmVYaU94RGhuLUNOeXdWYlJleDNld3o0ME1TMk1KMk5CNUJTUXVBa0RjS3pWMm53U1doaXlrSTlWRDYyX0VCaDZDUnZneThGTmdBYnFYbEI4cW5KVXRsbA?oc=5) | 龍頭財報、訂單或資本支出轉強 |
+| 🔴 -2 | 🌍 地緣政治・12/15 22:31・WSJ | [The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2JTdzk0Z1pqaUxESkNKVG90WHd6VW1WdUgwV2pXUGhvSzh6NmRycThVREdhUFlvRjkwWGNnWjE3bEVEM2t5ZmNPTW1jZEVXdGtieThMUVdTcDdRNlhqVmpvY3ktYWVzYUE0dV9IOU9DRDZYLVVIUFh6b2VsZUM1bTdiLVVJM3lDZy1FOEtWNnhqWTVjWTE5STNVRW9LVnB1cTJWc2lPQ3Qxd1Mt?oc=5) | 地緣風險升溫 |
+| 🟢 +2 | 🏛️ 政策與關稅・12/15 12:33・Bloomberg | [US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnFJbXNRUDI2Vl9tS0NZQW5rTUNsSnVRYjVicVYycm9VMmx3SjllNDNyZ2lPRXdydEpjcFU4eHIxM0J5OGEyODRmOTJuMXF6bDJULVhuUjl4V1d2S1BJXzNwZENxY0Z1V2MwMkxlNlIwVFd6VUxhMnJmY0tReTJZZHNqd2JKazlveWdsM2xUTncyVkNxc01PLTJzWlZsS2ZoV2J2a3ZfU3Y1VmREMUtVaV9n?oc=5) | 關稅或管制放寬 / 達成協議 |
+| 🔴 -2 | 🌍 地緣政治・12/15 12:31・WSJ | [Exclusive ／ How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War](https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5) | 地緣風險升溫 |
+| 🟢 +2 | 📉 市場波動・12/15 04:45・Bloomberg | [Treasuries Rise as Gains Fade for US Stocks and Oil Prices](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmZkOVFZZmV5NGRJSnNEbDlONkZ5M21ON2xCcWVsUmtiYnVEY3ljMlBEZnlzLTVYZVM5b05FSDdudzg4VFJzUTYtRnFsYkwzOVA3X3JVcjhtdWdYVUthaWhUY0Vzc3NpU1kyQ1VRVnNmVjFERVlvajBLbDZ3MEJ5SGx1dGtGSkdjX0psOTlTOF9Bcl9fVHhLaUhHYUZtWG5ycWxGTmVtdlliQVpmRWc?oc=5) | 整體風險偏好改善 |
+| 🔴 -2 | 🏦 聯準會與利率・12/15 17:55・Yahoo Finance | [The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next.](https://news.google.com/rss/articles/CBMingFBVV95cUxPMUs5S0pXOTZIMThSQVZieF9WQlQwNm1xcnQxUkxjY2cxMEg5NFZTNW5NZUJtQUhzU2Zhb3ZkeEtnalJjM21aU2U5ZWNtVXdpZ1Z4TmJ2X1lDc3BDaDVOWkFrTEFHWXljZHEtQlJlLUpLLWRKYS1Fb2pjMHdEbWNlWUxVVUgtNTgtTkVDZkhqN2U5ZDM5UU1EYUNVVm9WUQ?oc=5) | 聯準會偏鷹（升息、延後降息、利率維持高檔） |
+| 🟢 +2 | 🔧 半導體與 AI・12/15 00:20・Seeking Alpha | [Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) | 龍頭財報、訂單或資本支出轉強 |
+| 🔴 -1 | 🔧 半導體與 AI・12/15 22:42・CNBC | [Dow falls 300 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates](https://news.google.com/rss/articles/CBMid0FVX3lxTE5YdEpCT1U1YzFIa01CNkcyNXROQkVkV21tb2lxMTBOUkM0a3JBUWlzMHhxazZaYjRpREhWSnJKdWtzcEVEcFVyZ2VNckI5NEhxXzVwU2JGY09tVWtuMEZKZ0k2UTg5cVVJQ0szeEFoc3dkZzhBVmVz0gF8QVVfeXFMTkp5emMyQmpXaHdqemxBY1FRNjFnNmlsT0JVaDUyWWVQWWRySE5jTTJWb1E1RkI4WmZxX2h0VWVtYm4zRmxsemtKTWFzbkhXbTQzMTNxZ3AzT0NHZ3hldXl3azB5RTZ5bmVNaGg1LXg3NTNCd3hyTHNFYy1sZQ?oc=5) | 龍頭財報、訂單或資本支出轉弱 |
+| 🟢 +1 | 📉 市場波動・12/15 22:29・WSJ | [Stock Market Today: Dow, Nasdaq Futures Rise; Oracle Earnings in Focus— Live Updates](https://news.google.com/rss/articles/CBMihwFBVV95cUxNem5wMzRkZVZob2hja1VKNkFpby1QRE9FcVZUam9lR0pNTC1YSEdILWwwV0w0ak5GaGhhd2pXTUxkVDhiMTEzeEJ4bWE2b0hnMlBDOUtYc2tLZ0phZERKaVdvR09uZFA3LW5PWDNlRkdQQVI1cllvUlY4TFV0Ml92S2R3SE5KQk0?oc=5) | 整體風險偏好改善 |
 
 ## 其他有方向的標題
 
-- 🔴 🏛️ 政策與關稅（12/12 11:03，Axios）Senate clears key hurdle to avert government shutdown
-- 🔴 🏛️ 政策與關稅（12/12 10:03，The Guardian）US Senate passes short-term measure to avoid government shutdown
-- 🔴 🏛️ 政策與關稅（12/12 09:57，Politico）Congress approves 3-month funding patch, ending shutdown threat
-- 🔴 🏛️ 政策與關稅（12/12 03:50，Reuters）Iran announces second shutdown on Saturday to face gas shortages, flu spread
-- 🔴 🌍 地緣政治（12/12 02:52，CNBC）U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue
-- 🔴 🏛️ 政策與關稅（12/12 01:42，Reuters）US Senate advances stopgap bill to avert weekend government shutdown
-- 🔴 📉 市場波動（12/12 00:50，Bloomberg）European Stocks Fall Most in Three Weeks on Mounting AI Fears
-- 🔴 🌍 地緣政治（12/11 22:36，Reuters）Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes
-- 🔴 🌍 地緣政治（12/11 20:18，Reuters）Iran threats loom over ex-Trump adviser John Bolton's impending prison term
-- 🔴 🏛️ 政策與關稅（12/12 10:28，The Hill）Senate votes to pass continuing resolution to avoid government shutdown hours before deadline
-- 🔴 🏛️ 政策與關稅（12/12 09:58，The Hill）Senate passes bill to avoid government shutdown hours before deadline
-- 🔴 🌍 地緣政治（12/12 02:52，The New York Times）Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital
+- 🔴 🌍 地緣政治（12/15 09:32，WSJ）Exclusive ／ General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War
+- 🔴 🌍 地緣政治（12/15 04:17，Reuters）Iran issues orders aimed at breaking the US naval blockade, top security official says
+- 🔴 🌍 地緣政治（12/15 02:46，The New York Times）U.K. Leader Blames Russia for Cyber Attack on Energy Sector
+- 🔴 🌍 地緣政治（12/15 23:21，Democracy Now!）Iran’s Security Chief Pledges Strikes on Any Military Base Used by U.S. or Israel to Attack Iran
+- 🔴 🏛️ 政策與關稅（12/15 23:15，ANCOR）Congress Averts Government Shutdown, Turns to Farm Bill and Health Care Extenders
+- 🔴 🌍 地緣政治（12/15 22:59，The Jerusalem Post）As Iran attacks Kuwait, Iraq looks to strengthen ties with Gulf neighbors
+- 🔴 🌍 地緣政治（12/15 22:39，The Times）Russia and Ukraine begin biggest prisoner swap since invasion
+- 🔴 🔧 半導體與 AI（12/15 22:05，Seeking Alpha 分析）Margin Debt Plunged As Semiconductor Stocks Crashed Amid Forced Selling Due To Sky-High Leverage
+- 🔴 🌍 地緣政治（12/15 21:42，The Kyiv Independent）Ukraine strikes oil facility in Russia's Tambov Oblast, other military targets, General Staff says
+- 🔴 🌍 地緣政治（12/15 21:32，ABC News - Breaking News, Latest News and Videos）Iran live updates: Several tankers attacked in Strait of Hormuz, UKMTO says
+- 🔴 🌍 地緣政治（12/15 21:03，The Independent）Johnson accused of making UK ‘look weak’ as attack on Burnham bolsters Putin
+- 🔴 🌍 地緣政治（12/15 20:33，Yahoo）Iran's Economy is Grappling. But Western Intelligence Doesn't Believe a Regime-Threatening Collapse is Near.
 
 ## 旗標（24 小時內、來源權重 ≥ 0.7 才會亮）
 
 | 旗標 | 狀態 | 依據 |
 |---|---|---|
-| 地緣風險升溫（`geo_escalation_24h`） | 🔺 亮 | AP News「Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response」（12/12 05:01） |
-| 關稅 / 出口管制收緊（`tariff_shock_24h`） | 🔺 亮 | Reuters「US Senate passes bill to avert government shutdown, sending it to Trump」（12/12 11:58） |
+| 地緣風險升溫（`geo_escalation_24h`） | 🔺 亮 | WSJ「The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran」（12/15 22:31） |
+| 關稅 / 出口管制收緊（`tariff_shock_24h`） | — 無 | — |
 | 龍頭資本支出轉弱（`capex_warning_24h`） | — 無 | — |
 | 聯準會剛公布決議（`fed_statement_24h`） | — 無 | — |
-| 聯準會偏鷹（`fed_hawkish_24h`） | 🔺 亮 | Reuters「Fed's Waller says he supported quarter-point hike, with projections sending the right hawkish signal」（12/12 04:27） |
+| 聯準會偏鷹（`fed_hawkish_24h`） | 🔺 亮 | Yahoo Finance「The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next.」（12/15 17:55） |
 
 ## 交易計畫因此加上的警語
 
 - ⚠️ 地緣風險 24 小時內升溫：進場前先看開盤 30 分鐘與 VIX/VIX3M，倒掛（≥ 1.0）就不進。
-- ⚠️ 關稅 / 出口管制收緊：半導體是直接受害者，當天的反彈單勝率沒有歷史依據，寧可晚一天。
 - ⚠️ 聯準會偏鷹的消息在 24 小時內：殖利率若續升，成長股反彈空間受限。
 
 ## 和今天的結論怎麼接
 
 - 現在該不該買？❌ **不該買**（依據 trade_plan.side=no_trade, rating_5=2, rr_blend=1.75）。時事只會讓「等」變得更有理由，不會把「不該買」變成「該買」。
-- 明天只盯一個價：$34.27（條件買點，收盤站上才算）。
+- 明天只盯一個價：$33.08（條件買點，收盤站上才算）。
 
 ## 方法與限制
 
