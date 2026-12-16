@@ -1,12 +1,12 @@
 # 09 市場儀表板：能不能加碼、宏觀、費半、大戶、Put/Call、崩跌指數
 
-> 資料日 data_as_of **2026-12-14**（美股交易日）· 產生 2026-12-15 15:36:19 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-15**（美股交易日）· 產生 2026-12-16 09:34:04 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 六個最常被問的問題，每個一格：讀數、燈號、一句話、細節、數字來源欄位。全部由 `data/latest.json` 既有欄位推導；燈號規則在 `soxl_quant/dashboard.py`。
 
 ## 一行版
 
-加碼：🔴 不能加碼｜宏觀：🔴 偏空，有旗標｜費半：🔴 空頭 -13%/20日｜大戶：⚪ 資料不足｜P/C：🟢 SOXL None，個股第 80 百分位｜崩跌：🟢 30/100 低
+加碼：🔴 不能加碼｜宏觀：🔴 偏空，有旗標｜費半：🔴 空頭 -9%/20日｜大戶：⚪ 資料不足｜P/C：🟢 SOXL None，個股第 73 百分位｜崩跌：🟢 28/100 低
 
 ## 六個儀表
 
@@ -14,22 +14,22 @@
 
 - 讀數：不能加碼
 - 一句話：評級偏空、吊燈移動停損已觸發：加碼就是攤平三倍槓桿，SOXL 單日可 ±15%。只能減碼或等買訊。
-- 細節：反彈到 $33.08 / $35.55 先減碼；跌破 $23.12 全出
+- 細節：反彈到 $30.38 / $32.10 先減碼；跌破 $20.88 全出
 - 來源欄位：`trade_plan.side`、`trade_plan.tradeable`、`verdict.rating_5`、`trade_plan.holder.trail_breached`、`crash_risk.score`、`sentiment.vix.ratio_vix_3m`、`levels.sma20`
 
 ### 🔴 現在的宏觀消息：偏空，有旗標
 
-- 讀數：偏空｜🌍 The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran（WSJ）
-- 一句話：地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。
-- 細節：10Y 4.860%（-2.0 bps）；油 $55.49（+0.07%）；VIX 24.61（+5.85%）；美元 30.30（+0.43%）
+- 讀數：偏空｜📉 Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates（CNBC）
+- 一句話：整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。
+- 細節：10Y 4.840%（-2.0 bps）；油 $54.41（-1.95%）；VIX 25.40（+3.21%）；美元 30.26（-0.13%）
 - 注意：時事是關鍵字規則分類（非 LLM）；宏觀數字為前一交易日收盤
 - 來源欄位：`flash.label`、`flash.top[0]`、`flash.flags`、`macro.kpis[TNX_10Y|BRENT|VIX|DXY]`、`events.upcoming`
 
-### 🔴 費半（SOXX）整體走向：空頭 -13%/20日
+### 🔴 費半（SOXX）整體走向：空頭 -9%/20日
 
-- 讀數：空頭｜$129.36（-3.28%）
+- 讀數：空頭｜$128.40（-0.74%）
 - 一句話：費半空頭：SOXL 的反彈多半是空頭回補，T1 / T2 當減碼點。
-- 細節：5 日 -1.9%、20 日 -13.4%；距 20MA -4.7%、50MA -15.8%、200MA -20.3%；16 檔成分股站上 50MA 6.2%、200MA 0.0%；年線濾網：空手（出場線 $157.35）
+- 細節：5 日 -1.9%、20 日 -9.1%；距 20MA -5.0%、50MA -15.7%、200MA -20.9%；16 檔成分股站上 50MA 6.2%、200MA 0.0%；年線濾網：空手（出場線 $157.41）
 - 來源欄位：`soxx_stats`、`breadth.above_sma50_pct`、`breadth.above_sma200_pct`、`trade_plan.regime.underlying`
 
 ### ⚪ 大戶怎麼走：資料不足
@@ -38,16 +38,16 @@
 - 一句話：CBOE 選擇權鏈沒有大單資料。
 - 來源欄位：`options.whale`
 
-### 🟢 Put/Call：SOXL None，個股第 80 百分位
+### 🟢 Put/Call：SOXL None，個股第 73 百分位
 
-- 讀數：SOXL 成交 None（n/a）｜全市場個股 0.67（1 年第 80 百分位）
+- 讀數：SOXL 成交 None（n/a）｜全市場個股 0.66（1 年第 73 百分位）
 - 一句話：中性區：期權市場沒有極端恐慌，也沒有自滿。P/C 越高代表買 Put 避險越多。
-- 細節：SOXL 未平倉 P/C None；全市場總 P/C 1.01（偏避險 (0.9-1.1)）；個股 P/C 讀法 中性 (0.55-0.70)
+- 細節：SOXL 未平倉 P/C None；全市場總 P/C 1.04（偏避險 (0.9-1.1)）；個股 P/C 讀法 中性 (0.55-0.70)
 - 來源欄位：`options.pc_vol_ratio`、`options.pc_oi_ratio`、`sentiment.market_put_call.equity_pc`、`sentiment.market_put_call.equity_pc_percentile`、`sentiment.market_put_call.total_pc`
 
-### 🟢 崩跌指數：30/100 低
+### 🟢 崩跌指數：28/100 低
 
-- 讀數：30 / 100（低）
+- 讀數：28 / 100（低）
 - 一句話：分數低不代表安全：價已在年線下，這個分數量的是「壓力持續度」，不是新頂部前兆。
 - 細節：成立中的症狀：VIX 期限結構走平/倒掛 (VIX/VIX3M 0.88→1.00)、15 日內出現 3~6 個放量下跌『派發日』、VVIX ＞95 (波動率的波動升溫)；分數 ≥ 80 的歷史命中率 11.8%（基準 9.0%）；低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆
 - 來源欄位：`crash_risk.score`、`crash_risk.zone`、`crash_risk.active_signals`、`crash_risk.event_study`
@@ -57,23 +57,23 @@
 | 類別 | 權重 | 平均分（−2…+2） | 等級 |
 |---|---|---|---|
 | 期權籌碼 | 16 | -0.50 | **D** |
-| 量能 | 14 | -0.36 | **D** |
+| 量能 | 14 | -0.71 | **D-** |
 | 技術趨勢 | 26 | -1.15 | **F** |
 | 廣度 | 10 | -1.60 | **F** |
-| 宏觀 | 10 | +0.00 | **C** |
+| 宏觀 | 10 | -0.30 | **C-** |
 | 情緒 | 15 | +0.47 | **B** |
-| 消息 | 6 | -1.00 | **D-** |
+| 消息 | 6 | -2.00 | **F** |
 
-- 總評 **D**（綜合分 -0.60）。對照表：A+ ≥ +1.5、A ≥ +1.0、B+ ≥ +0.6、B ≥ +0.3、C+ ≥ +0.1、C ≥ −0.1、C− ≥ −0.3、D ≥ −0.6、D− ≥ −1.0、F < −1.0。
+- 總評 **D-**（綜合分 -0.74）。對照表：A+ ≥ +1.5、A ≥ +1.0、B+ ≥ +0.6、B ≥ +0.3、C+ ≥ +0.1、C ≥ −0.1、C− ≥ −0.3、D ≥ −0.6、D− ≥ −1.0、F < −1.0。
 - 這不是 Seeking Alpha 的量化評級；只是用同樣的字母等級呈現本 repo 的 24 因子評分表，讓看慣 SA 的人一眼看懂。
 
 ## 四個聲音（借 Seeking Alpha 的 Ratings Summary 寫法）
 
 | 聲音 | 讀數 | 方向 |
 |---|---|---|
-| 量化評級（24 因子） | 賣出 / 減碼（綜合 -0.60） | 🔴 空 |
+| 量化評級（24 因子） | 賣出 / 減碼（綜合 -0.74） | 🔴 空 |
 | 訊號驗證（10 年回測） | 沒有驗證過的買點（不開新倉） | 🟡 中性 |
-| 時事 / 宏觀（36 小時） | 偏空（淨影響 -0.3） | 🔴 空 |
+| 時事 / 宏觀（36 小時） | 偏空（淨影響 -0.31） | 🔴 空 |
 | 費半趨勢（SOXX） | 空頭 | 🔴 空 |
 
 - **四個聲音：3 空 / 1 中性 / 0 多 → 一致偏空，不加碼**
@@ -82,11 +82,11 @@
 
 | 項目 | 值 |
 |---|---|
-| 收盤（2026-12-14） | $129.36（-3.28%） |
-| 5 日 / 20 日 | -1.90% / -13.36% |
-| 20MA / 50MA / 200MA | $135.79（-4.70%） / $153.72（-15.80%） / $162.22（-20.30%） |
+| 收盤（2026-12-15） | $128.40（-0.74%） |
+| 5 日 / 20 日 | -1.95% / -9.08% |
+| 20MA / 50MA / 200MA | $135.15（-5.00%） / $152.36（-15.70%） / $162.27（-20.90%） |
 | 20 日高 / 低 | $147.30 / $123.40 |
-| 距 52 週高 | -40.80% |
+| 距 52 週高 | -41.20% |
 | 走向 | 空頭（年線與短均線都在頭上） |
 
 - SOXL 追蹤 SOXX 單日報酬的 3 倍：費半 −1% ≈ SOXL −3%；費半在年線上方整理時，SOXL 因為複利損耗，距自己的年線可能遠得多（今天就是）。
@@ -95,14 +95,14 @@
 
 | 方向 | 標的・類型・時間 | 標題 |
 |---|---|---|
-| 中性 | SOXX・分析・12/15 22:28 | [Stranded GPUs, Unfunded Buildouts: Oracle Shows AI's Scariest Risks Fading](https://seekingalpha.com/article/4977950-stranded-gpus-unfunded-buildouts-oracle-shows-ais-scariest-risks-fading?source=feed_symbol_SOXX) |
-| 中性 | SOXX・分析・12/15 22:00 | [2027 S&P 500 Outlook: Look For Semis And Tech To Lead After The Momentum Wipeout](https://seekingalpha.com/article/4977628-2027-s-and-p-500-outlook-look-for-semis-and-tech-to-lead-after-the-momentum-wipeout?source=feed_symbol_SOXX) |
-| 中性 | NVDA・新聞・12/15 18:50 | [Alibaba executive’s firm was a customer of alleged Nvidia smuggler: report](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 中性 | NVDA・新聞・12/15 17:51 | [Chinese executive accused in Nvidia chip smuggling case resigns](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 中性 | NVDA・新聞・12/15 14:15 | [Nvidia gives Amazon up to a year to pay for AI chips - report](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 中性 | NVDA・新聞・12/15 08:46 | [Nscale explored Ionic Digital merger in recent days - Reuters](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 中性 | NVDA・分析・12/15 03:22 | [Why Jensen Huang Won't Save Nvidia From A Bear Market](https://seekingalpha.com/article/4977717-why-jensen-huang-wont-save-nvidia-from-bear-market?source=feed_symbol_NVDA) |
-| 中性 | NVDA・分析・12/15 02:58 | [Nvidia's Discount Is Too Big To Last](https://seekingalpha.com/article/4977706-nvidia-discount-is-too-big-to-last?source=feed_symbol_NVDA) |
+| 中性 | SOXX・分析・12/16 17:07 | [Selling AI Because Of Democrat Tax Hikes Is Absurd](https://seekingalpha.com/article/4978194-selling-ai-because-of-democrat-tax-hikes-is-absurd?source=feed_symbol_SOXX) |
+| 中性 | NVDA・新聞・12/16 16:51 | [Nvidia chips worth more than $200M recovered from stolen trucks in California](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 中性 | NVDA・新聞・12/16 14:55 | [Blacklisted Inspur-linked suppliers continued shipping servers to ByteDance - report](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 利空 | NVDA・新聞・12/16 13:10 | [Trump says Nvidia’s Jensen Huang is 10 years ahead of rivals, warns against pushing him toward China](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 中性 | NVDA・新聞・12/16 12:41 | [Nvidia's Jensen Huang admitted to sex with more foreign women: report](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 中性 | NVDA・分析・12/16 07:11 | [Nvidia: Once-In-A-Decade Opportunity](https://seekingalpha.com/article/4978105-nvidia-once-in-a-decade-opportunity?source=feed_symbol_NVDA) |
+| 利空 | NVDA・分析・12/16 03:23 | [Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility](https://seekingalpha.com/article/4978049-nvidia-sell-rating-is-gone-and-so-is-the-aura-of-invincibility?source=feed_symbol_NVDA) |
+| 中性 | SOXX・新聞・12/16 02:34 | [iShares PHLX Semiconductor ETF declares quarterly distribution of $0.1981](https://seekingalpha.com/symbol/SOXX/news?source=feed_symbol_SOXX) |
 
 - 「新聞」= Seeking Alpha 新聞台；「分析」= 投稿作者的意見文章，方向只依標題關鍵字判斷。來源：Seeking Alpha 公開 RSS（個股 combined feed、Wall Street Breakfast、Market Outlook、Macro View）。
 
