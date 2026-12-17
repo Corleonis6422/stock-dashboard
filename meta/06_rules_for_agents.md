@@ -1,6 +1,6 @@
 # 06 給 AI Agent 的解讀規則
 
-> 資料日 data_as_of **2026-12-15**（美股交易日）· 產生 2026-12-16 09:34:04 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-15**（美股交易日）· 產生 2026-12-17 01:52:45 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > Muse 或任何 agent 轉述這份資料時必須遵守的規則；違反任何一條就會把研究參考講成投資建議。
 
@@ -24,7 +24,7 @@
 
 今天套進去會是：
 
-> （1）今天 **減碼 / 觀望**：⛔ 不開新倉：沒有驗證過的買點成立；下面是觸發後才執行的條件計畫。（2）最重要的理由：最大空方理由：均線結構 (20 / 50 / 200MA)（空頭排列 (Bearish Alignment) | 距 20MA -20.6% / 50MA -57.2% / 200MA -75.2%）；最大多方理由：CNN Fear & Greed (逆勢)（22 極度恐懼 Extreme Fear | 一週前 28 | 一月前 31）；今天最大的事：Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates（CNBC，12/16 16:47 台北）→ 📉 市場波動，對 SOXL 利多：整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。（3）要盯的價位：停損 $20.88、T1 $44.43、Gamma 翻正 n/a。48 小時內：12/17（四） MU 財報（盤後）；12/18（五） 季度四巫日 (Quad Witching)。
+> （1）今天 **減碼 / 觀望**：⛔ 不開新倉：沒有驗證過的買點成立；下面是觸發後才執行的條件計畫。（2）最重要的理由：最大空方理由：均線結構 (20 / 50 / 200MA)（空頭排列 (Bearish Alignment) | 距 20MA -20.6% / 50MA -57.2% / 200MA -75.2%）；最大多方理由：近 7 日利多 / 利空新聞比（利多 147 則 vs 利空 119 則 (1.24x)）；今天最大的事：Canada spy chief says threats rising from Russia, Iran and China; does not list India（Reuters，12/17 06:59 台北）→ 🌍 地緣政治，對 SOXL 利空：地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。（3）要盯的價位：停損 $20.88、T1 $44.43、Gamma 翻正 n/a。48 小時內：12/18（五） 季度四巫日 (Quad Witching)。
 
 ## 好句子與壞句子（數字取自今天的資料）
 

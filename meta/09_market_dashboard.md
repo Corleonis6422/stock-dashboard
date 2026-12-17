@@ -1,26 +1,26 @@
 # 09 市場儀表板：能不能加碼、宏觀、費半、大戶、Put/Call、崩跌指數
 
-> 資料日 data_as_of **2026-12-15**（美股交易日）· 產生 2026-12-16 09:34:04 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-15**（美股交易日）· 產生 2026-12-17 01:52:45 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 六個最常被問的問題，每個一格：讀數、燈號、一句話、細節、數字來源欄位。全部由 `data/latest.json` 既有欄位推導；燈號規則在 `soxl_quant/dashboard.py`。
 
 ## 一行版
 
-加碼：🔴 不能加碼｜宏觀：🔴 偏空，有旗標｜費半：🔴 空頭 -9%/20日｜大戶：⚪ 資料不足｜P/C：🟢 SOXL None，個股第 73 百分位｜崩跌：🟢 28/100 低
+加碼：🔴 不能加碼｜宏觀：🔴 中性，有旗標｜費半：🔴 空頭 -9%/20日｜大戶：⚪ 資料不足｜P/C：🟢 SOXL None，個股第 73 百分位｜崩跌：🟢 28/100 低
 
 ## 六個儀表
 
 ### 🔴 SOXL 能不能加碼？：不能加碼
 
 - 讀數：不能加碼
-- 一句話：評級偏空、吊燈移動停損已觸發：加碼就是攤平三倍槓桿，SOXL 單日可 ±15%。只能減碼或等買訊。
-- 細節：反彈到 $30.38 / $32.10 先減碼；跌破 $20.88 全出
+- 一句話：VIX/VIX3M 1.04 倒掛：歷史上這種狀態加碼的賠率最差，只能減碼或空手。
+- 細節：跌破 $20.88 全出；反彈到 $30.38 / $32.10 先減
 - 來源欄位：`trade_plan.side`、`trade_plan.tradeable`、`verdict.rating_5`、`trade_plan.holder.trail_breached`、`crash_risk.score`、`sentiment.vix.ratio_vix_3m`、`levels.sma20`
 
-### 🔴 現在的宏觀消息：偏空，有旗標
+### 🔴 現在的宏觀消息：中性，有旗標
 
-- 讀數：偏空｜📉 Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates（CNBC）
-- 一句話：整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。
+- 讀數：中性｜🌍 Canada spy chief says threats rising from Russia, Iran and China; does not list India（Reuters）
+- 一句話：地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。
 - 細節：10Y 4.840%（-2.0 bps）；油 $54.41（-1.95%）；VIX 25.40（+3.21%）；美元 30.26（-0.13%）
 - 注意：時事是關鍵字規則分類（非 LLM）；宏觀數字為前一交易日收盤
 - 來源欄位：`flash.label`、`flash.top[0]`、`flash.flags`、`macro.kpis[TNX_10Y|BRENT|VIX|DXY]`、`events.upcoming`
@@ -29,7 +29,7 @@
 
 - 讀數：空頭｜$128.40（-0.74%）
 - 一句話：費半空頭：SOXL 的反彈多半是空頭回補，T1 / T2 當減碼點。
-- 細節：5 日 -1.9%、20 日 -9.1%；距 20MA -5.0%、50MA -15.7%、200MA -20.9%；16 檔成分股站上 50MA 6.2%、200MA 0.0%；年線濾網：空手（出場線 $157.41）
+- 細節：5 日 -1.9%、20 日 -9.1%；距 20MA -5.0%、50MA -15.7%、200MA -20.9%；16 檔成分股站上 50MA 18.8%、200MA 18.8%；年線濾網：空手（出場線 $157.41）
 - 來源欄位：`soxx_stats`、`breadth.above_sma50_pct`、`breadth.above_sma200_pct`、`trade_plan.regime.underlying`
 
 ### ⚪ 大戶怎麼走：資料不足
@@ -59,24 +59,24 @@
 | 期權籌碼 | 16 | -0.50 | **D** |
 | 量能 | 14 | -0.71 | **D-** |
 | 技術趨勢 | 26 | -1.15 | **F** |
-| 廣度 | 10 | -1.60 | **F** |
+| 廣度 | 10 | -1.00 | **D-** |
 | 宏觀 | 10 | -0.30 | **C-** |
 | 情緒 | 15 | +0.47 | **B** |
-| 消息 | 6 | -2.00 | **F** |
+| 消息 | 6 | +1.00 | **A** |
 
-- 總評 **D-**（綜合分 -0.74）。對照表：A+ ≥ +1.5、A ≥ +1.0、B+ ≥ +0.6、B ≥ +0.3、C+ ≥ +0.1、C ≥ −0.1、C− ≥ −0.3、D ≥ −0.6、D− ≥ −1.0、F < −1.0。
+- 總評 **D**（綜合分 -0.49）。對照表：A+ ≥ +1.5、A ≥ +1.0、B+ ≥ +0.6、B ≥ +0.3、C+ ≥ +0.1、C ≥ −0.1、C− ≥ −0.3、D ≥ −0.6、D− ≥ −1.0、F < −1.0。
 - 這不是 Seeking Alpha 的量化評級；只是用同樣的字母等級呈現本 repo 的 24 因子評分表，讓看慣 SA 的人一眼看懂。
 
 ## 四個聲音（借 Seeking Alpha 的 Ratings Summary 寫法）
 
 | 聲音 | 讀數 | 方向 |
 |---|---|---|
-| 量化評級（24 因子） | 賣出 / 減碼（綜合 -0.74） | 🔴 空 |
+| 量化評級（24 因子） | 賣出 / 減碼（綜合 -0.49） | 🔴 空 |
 | 訊號驗證（10 年回測） | 沒有驗證過的買點（不開新倉） | 🟡 中性 |
-| 時事 / 宏觀（36 小時） | 偏空（淨影響 -0.31） | 🔴 空 |
+| 時事 / 宏觀（36 小時） | 中性（淨影響 -0.18） | 🟡 中性 |
 | 費半趨勢（SOXX） | 空頭 | 🔴 空 |
 
-- **四個聲音：3 空 / 1 中性 / 0 多 → 一致偏空，不加碼**
+- **四個聲音：2 空 / 2 中性 / 0 多 → 沒有任何多方聲音：不加碼、不開新倉**
 
 ## 費半（SOXX）數字
 
@@ -95,14 +95,14 @@
 
 | 方向 | 標的・類型・時間 | 標題 |
 |---|---|---|
-| 中性 | SOXX・分析・12/16 17:07 | [Selling AI Because Of Democrat Tax Hikes Is Absurd](https://seekingalpha.com/article/4978194-selling-ai-because-of-democrat-tax-hikes-is-absurd?source=feed_symbol_SOXX) |
-| 中性 | NVDA・新聞・12/16 16:51 | [Nvidia chips worth more than $200M recovered from stolen trucks in California](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 中性 | NVDA・新聞・12/16 14:55 | [Blacklisted Inspur-linked suppliers continued shipping servers to ByteDance - report](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 利空 | NVDA・新聞・12/16 13:10 | [Trump says Nvidia’s Jensen Huang is 10 years ahead of rivals, warns against pushing him toward China](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 中性 | NVDA・新聞・12/16 12:41 | [Nvidia's Jensen Huang admitted to sex with more foreign women: report](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 中性 | NVDA・分析・12/16 07:11 | [Nvidia: Once-In-A-Decade Opportunity](https://seekingalpha.com/article/4978105-nvidia-once-in-a-decade-opportunity?source=feed_symbol_NVDA) |
-| 利空 | NVDA・分析・12/16 03:23 | [Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility](https://seekingalpha.com/article/4978049-nvidia-sell-rating-is-gone-and-so-is-the-aura-of-invincibility?source=feed_symbol_NVDA) |
-| 中性 | SOXX・新聞・12/16 02:34 | [iShares PHLX Semiconductor ETF declares quarterly distribution of $0.1981](https://seekingalpha.com/symbol/SOXX/news?source=feed_symbol_SOXX) |
+| 中性 | NVDA・分析・12/17 04:26 | [Nvidia: When You Can Own The Best, No Need To Look Elsewhere](https://seekingalpha.com/article/4978404-nvidia-when-you-can-own-the-best-no-need-to-look-elsewhere?source=feed_symbol_NVDA) |
+| 中性 | NVDA・分析・12/17 02:42 | [Nvidia: Nearly $3 Trillion Eviscerated And Counting](https://seekingalpha.com/article/4978380-nvidia-nearly-3-trillion-eviscerated-and-counting?source=feed_symbol_NVDA) |
+| 中性 | NVDA・分析・12/17 02:05 | [Nvidia: -50% In 50 Days, Now At Major Support - A Complete Look At The Technicals](https://seekingalpha.com/article/4978370-nvidia-minus-50-percent-in-50-days-now-at-major-support-a-complete-look-at-the-technicals?source=feed_symbol_NVDA) |
+| 中性 | NVDA・分析・12/17 01:41 | [Nvidia: The CUDA Moat Leaks, The Price Assumes A Rupture](https://seekingalpha.com/article/4978363-nvidia-the-cuda-moat-leaks-the-price-assumes-a-rupture?source=feed_symbol_NVDA) |
+| 中性 | NVDA・新聞・12/17 00:51 | [Lutnick's Senate testimony to reportedly focus on his AI oversight, Nvidia chip controls](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 中性 | NVDA・新聞・12/17 00:37 | [Goldman Sachs, Apollo mull $17B chip debt deal for Anthropic - report](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 中性 | NVDA・新聞・12/17 00:28 | [Lutnick insists Commerce Department 'shut down limitless' Nvidia chip sales in 2025](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 中性 | NVDA・新聞・12/16 23:29 | [Nvidia being investigated by NY AG over Huang affairs: report](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
 
 - 「新聞」= Seeking Alpha 新聞台；「分析」= 投稿作者的意見文章，方向只依標題關鍵字判斷。來源：Seeking Alpha 公開 RSS（個股 combined feed、Wall Street Breakfast、Market Outlook、Macro View）。
 
