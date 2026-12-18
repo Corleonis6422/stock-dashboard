@@ -1,6 +1,6 @@
 # 08 今日時事：過去 36 小時發生了什麼，對 SOXL 有什麼影響
 
-> 資料日 data_as_of **2026-12-16**（美股交易日）· 產生 2026-12-18 00:52:45 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-16**（美股交易日）· 產生 2026-12-18 01:18:30 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 給新手與 agent 的「今天最大的事」。關鍵字規則分類（不是 LLM 判讀），影響分 −2 到 +2，排序 = |影響| × 新鮮度 × 來源權重。它不改變 24 因子評級，只在交易計畫裡變成警語。
 
@@ -10,16 +10,16 @@
 
 ## 新聞氣壓
 
-- **中性**（淨影響 -0.14，−1 到 +1）；684 則相關標題；抓取 2026-12-18 08:52 台北；視窗 36 小時。
+- **中性**（淨影響 -0.16，−1 到 +1）；671 則相關標題；抓取 2026-12-18 09:18 台北；視窗 36 小時。
 
 | 類別 | 則數 | 利空 | 利多 |
 |---|---|---|---|
-| 🔧 半導體與 AI | 303 | 21 | 63 |
-| 🌍 地緣政治 | 179 | 64 | 2 |
-| 🏛️ 政策與關稅 | 68 | 18 | 5 |
-| 📉 市場波動 | 58 | 9 | 29 |
-| 🏦 聯準會與利率 | 53 | 16 | 3 |
-| 📊 經濟數據 | 23 | 2 | 3 |
+| 🔧 半導體與 AI | 294 | 20 | 63 |
+| 🌍 地緣政治 | 181 | 68 | 1 |
+| 🏛️ 政策與關稅 | 67 | 18 | 4 |
+| 📉 市場波動 | 55 | 9 | 28 |
+| 🏦 聯準會與利率 | 50 | 17 | 3 |
+| 📊 經濟數據 | 24 | 2 | 3 |
 
 ## 排名前八（每類最多 2 則）
 
@@ -37,7 +37,7 @@
 ## 其他有方向的標題
 
 - 🔴 🌍 地緣政治（12/18 00:04，CNBC）Oil prices surge 4% as Iran escalates attacks on Middle East tankers
-- 🔴 🌍 地緣政治（12/17 23:13，Bloomberg.com）Kremlin Polls Russians on Attitude to Nuclear Weapons Use
+- 🔴 🌍 地緣政治（12/17 23:13，Bloomberg）Kremlin Polls Russians on Attitude to Nuclear Weapons Use
 - 🔴 🌍 地緣政治（12/17 22:44，Reuters）Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv
 - 🔴 🌍 地緣政治（12/18 08:40，Seeking Alpha）Crude oil caps biggest two-day gain in three months as Iran ramps up attacks on shipping
 - 🔴 🌍 地緣政治（12/18 02:31，The Guardian）Russian attack on Ukrainian museum destroys three priceless 18th-century warships
@@ -46,8 +46,8 @@
 - 🔴 🌍 地緣政治（12/17 10:00，WSJ）Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats
 - 🔴 🌍 地緣政治（12/18 06:53，Fox Business）Oil prices CLIMB as Iran's tanker attacks fuel market uncertainty
 - 🟢 📉 市場波動（12/17 23:52，Yahoo Finance）Rigetti Soars 6% as Quantum Stocks Ride Chip Rally
-- 🔴 🌍 地緣政治（12/17 21:11，Yahoo Finance）Tanker Attacks Lift Oil Prices But These 3 Funds Diverge
-- 🔴 🌍 地緣政治（12/18 08:02，CNN）Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war
+- 🔴 🌍 地緣政治（12/18 08:53，NDTV Profit）Oil Prices Today: Brent Near $89 Despite Five Tanker Attacks, But 23 Million Barrels A Day Keep Supply Fears In Check
+- 🔴 🌍 地緣政治（12/18 08:53，The Independent）Ukraine-Russia war latest: Putin ramps up threat to Nato with pledge to expand military and nuclear forces
 
 ## 旗標（24 小時內、來源權重 ≥ 0.7 才會亮）
 

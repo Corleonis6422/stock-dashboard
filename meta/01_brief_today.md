@@ -1,11 +1,11 @@
 # 01 今日簡報
 
-> 資料日 data_as_of **2026-12-16**（美股交易日）· 產生 2026-12-18 00:52:45 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-16**（美股交易日）· 產生 2026-12-18 01:18:30 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 與 `feed/latest.md` 逐字相同；Muse 每天至少讀這一份。
 
 # SOXL 2026-12-16（三）收盤 · 🟡 觀望 / 持有不加碼 · $35.96（+19.31%）
-> 官方日線 · 產生 2026-12-18 00:52:45 台北 · 自動計算的研究參考，不是投資建議 · 三倍槓桿單日可 ±15%｜⚠️ 資料降級：options: HTTP Error 403: Forbidden
+> 官方日線 · 產生 2026-12-18 01:18:30 台北 · 自動計算的研究參考，不是投資建議 · 三倍槓桿單日可 ±15%｜⚠️ 資料降級：options: HTTP Error 403: Forbidden
 
 **TL;DR** 多空訊號打平：不開新倉；已持有者續抱但設好停損。 綜合 **-0.33**（−2 ~ +2）· 多/中/空 21%/43%/36% · 信心 低 · 倉位上限 **25%** · 底部檢核 4/8
 與前一交易日：評級改變：減碼 / 觀望 → 觀望 / 持有不加碼；綜合分數 -0.49 → -0.33（+0.16）；崩跌前兆 28 → 14
@@ -28,10 +28,10 @@
 | 崩跌指數 | 🟢 | 14 / 100（低） | 分數低不代表安全：價已在年線下，這個分數量的是「壓力持續度」，不是新頂部前兆。 |
 - 費半（SOXX）整體走向：5 日 +0.9%、20 日 -3.3%；距 20MA +1.4%、50MA -9.5%、200MA -15.7%；16 檔成分股站上 50MA 25.0%、200MA 31.2%；年線濾網：空手（出場線 $157.53）
 - 因子等級（借 Seeking Alpha 的 A+ … F 寫法，分數來自 24 因子評分表）：期權籌碼 **D** · 量能 **D** · 技術趨勢 **D-** · 廣度 **D** · 宏觀 **C+** · 情緒 **B** · 消息 **A** → 總評 **D**
-- 四個聲音：0 空 / 3 中性 / 1 多 → 分歧，等對齊再動：量化評級 中立 / 觀望（綜合 -0.33）；訊號驗證 買進訊號成立；時事 / 宏觀 中性（淨影響 -0.14）；費半趨勢 年線下方反彈
+- 四個聲音：0 空 / 3 中性 / 1 多 → 分歧，等對齊再動：量化評級 中立 / 觀望（綜合 -0.33）；訊號驗證 買進訊號成立；時事 / 宏觀 中性（淨影響 -0.16）；費半趨勢 年線下方反彈
 
 ## 今日時事（過去 36 小時，對 SOXL 的影響）
-- 新聞氣壓 **中性**（淨影響 -0.14，684 則，抓取 2026-12-18 08:52 台北）：🔧半導體與 AI 21空/63多、🌍地緣政治 64空/2多、🏛️政策與關稅 18空/5多、📉市場波動 9空/29多
+- 新聞氣壓 **中性**（淨影響 -0.16，671 則，抓取 2026-12-18 09:18 台北）：🔧半導體與 AI 20空/63多、🌍地緣政治 68空/1多、🏛️政策與關稅 18空/4多、📉市場波動 9空/28多
 - 🟢 📉 市場波動（12/18 05:44，Reuters）Stocks surge, Nasdaq leaps more than 4% as tech powers rally → 整體風險偏好改善
 - 🔴 🌍 地緣政治（12/18 05:30，WSJ）Iran Widens Geographic Reach of Attacks on Oil Tankers → 地緣風險升溫
 - 🔴 🌍 地緣政治（12/18 04:39，WSJ）Oil Extends Rally as Iran Steps Up Attacks on Shipping → 地緣風險升溫
@@ -111,10 +111,10 @@
 - CNN Fear & Greed 32.0（恐懼 Fear；前值 22.6）｜VIX 23.77 / VIX3M 22.01 → 1.080（backwardation）｜SKEW 139.5｜VVIX 93.0
 - 16 檔成分股站上 20MA 38% / 50MA 25% / 200MA 31%；權值加權日漲跌 +6.07%；RSI14 43、MACD 柱 +1.73、KD 26/24
 
-## 消息面（近 7 日 利多 175 / 利空 116，比值 1.51）
-- 主題：個股動能/買盤利多 ×20、獲利了結/基本面利空 ×16、殖利率/通膨/關稅宏觀利空 ×7、監管/地緣政治 ×5
+## 消息面（近 7 日 利多 176 / 利空 118，比值 1.49）
+- 主題：個股動能/買盤利多 ×22、獲利了結/基本面利空 ×16、殖利率/通膨/關稅宏觀利空 ×7、監管/地緣政治 ×5
 - 多 - Nvidia's Board Chair and Directors Summoned for Public Senate Hearing, and Its Stock Price Is… Soaring?（Gizmodo）
-- 多 - Stocks Settle Sharply Higher as Chipmakers Soar on AI Optimism（Nasdaq）
+- 多 - Why Nvidia, AMD and Broadcom Stocks Are Sliding After Hours Following Thursday’s Rally — and What Wall Street Sees Next（TipRanks）
 - 空 - Xiao K Morning Brief | The Philadelphia Semiconductor Index posted its largest two-day gain since 2002; Micron's Q1 fiscal revenue rose 366% year-on-year, but shares fell over 7% in after-hours trading.（Moomoo）
 - 空 - KOSPI opens lower as Micron's after-hours drop weighs on chip stocks（Chosunbiz）
 
