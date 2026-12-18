@@ -1,12 +1,12 @@
 # SOXL Quant → Meta AI（Muse）吸收包
 
 > 這個資料夾是給 AI agent 整包讀的。全部是純 Markdown 加一份 JSON，沒有程式碼、沒有圖片、沒有金鑰。
-> 每個美股交易日收盤後自動重建：GitHub Actions 在台北 06:15 更新公開網址（07:00、08:30 各重試一次），本機排程 07:30；資料日 **2026-12-16**，產生 2026-12-17 02:07:04 台北。
+> 每個美股交易日收盤後自動重建：GitHub Actions 在台北 06:15 更新公開網址（07:00、08:30 各重試一次），本機排程 07:30；資料日 **2026-12-16**，產生 2026-12-18 00:52:45 台北。
 
 ## 三十秒版
 
-今天：🔴 **減碼 / 觀望** · 收盤 $35.98（+19.36%）· 綜合 -0.40 · 倉位上限 25%
-計畫：**✅ 今日有驗證過的買進訊號成立：次日開盤進場，照計畫執行** · 停損 $26.52 · T1 $48.67 · T2 $56.69 · 加權風報比 1.77R
+今天：🟡 **觀望 / 持有不加碼** · 收盤 $35.96（+19.31%）· 綜合 -0.33 · 倉位上限 25%
+計畫：**✅ 今日有驗證過的買進訊號成立：次日開盤進場，照計畫執行** · 停損 $26.54 · T1 $48.67 · T2 $56.69 · 加權風報比 1.78R
 
 ## 怎麼餵給 Muse（擇一）
 
@@ -54,23 +54,23 @@ Muse 第一次吸收時請讓它讀 `06_rules_for_agents.md` 與 `05_glossary.md
 
 | 檔案 | 大小 |
 |---|---|
-| `01_brief_today.md` | 12.6 KB |
+| `01_brief_today.md` | 12.5 KB |
 | `02_trade_plan.md` | 3.5 KB |
 | `03_signals.md` | 10.8 KB |
 | `04_methodology.md` | 7.9 KB |
 | `05_glossary.md` | 4.5 KB |
-| `06_rules_for_agents.md` | 5.9 KB |
+| `06_rules_for_agents.md` | 5.8 KB |
 | `07_history.md` | 2.5 KB |
-| `08_today_news.md` | 8.8 KB |
-| `09_market_dashboard.md` | 8.3 KB |
+| `08_today_news.md` | 8.7 KB |
+| `09_market_dashboard.md` | 8.2 KB |
 | `llms.txt` | 2.1 KB |
 | `prompts/first_time.md` | 7.5 KB |
 | `prompts/daily_briefing.md` | 0.9 KB |
 | `prompts/holder_check.md` | 0.6 KB |
 | `prompts/weekly_review.md` | 0.5 KB |
-| `data/latest.json` | 104.6 KB |
+| `data/latest.json` | 103.2 KB |
 | `data/schema.json` | 17.9 KB |
-| `data/signals.json` | 10.9 KB |
+| `data/signals.json` | 11.1 KB |
 
 ## English summary
 
