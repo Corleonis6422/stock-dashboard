@@ -1,6 +1,6 @@
 # 08 今日時事：過去 36 小時發生了什麼，對 SOXL 有什麼影響
 
-> 資料日 data_as_of **2026-12-16**（美股交易日）· 產生 2026-12-18 01:18:30 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-16**（美股交易日）· 產生 2026-12-18 01:30:48 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 給新手與 agent 的「今天最大的事」。關鍵字規則分類（不是 LLM 判讀），影響分 −2 到 +2，排序 = |影響| × 新鮮度 × 來源權重。它不改變 24 因子評級，只在交易計畫裡變成警語。
 
@@ -10,15 +10,15 @@
 
 ## 新聞氣壓
 
-- **中性**（淨影響 -0.16，−1 到 +1）；671 則相關標題；抓取 2026-12-18 09:18 台北；視窗 36 小時。
+- **中性**（淨影響 -0.17，−1 到 +1）；675 則相關標題；抓取 2026-12-18 09:30 台北；視窗 36 小時。
 
 | 類別 | 則數 | 利空 | 利多 |
 |---|---|---|---|
-| 🔧 半導體與 AI | 294 | 20 | 63 |
-| 🌍 地緣政治 | 181 | 68 | 1 |
-| 🏛️ 政策與關稅 | 67 | 18 | 4 |
+| 🔧 半導體與 AI | 294 | 20 | 61 |
+| 🌍 地緣政治 | 185 | 69 | 2 |
+| 🏛️ 政策與關稅 | 66 | 20 | 2 |
 | 📉 市場波動 | 55 | 9 | 28 |
-| 🏦 聯準會與利率 | 50 | 17 | 3 |
+| 🏦 聯準會與利率 | 51 | 16 | 4 |
 | 📊 經濟數據 | 24 | 2 | 3 |
 
 ## 排名前八（每類最多 2 則）
@@ -32,7 +32,7 @@
 | 🟢 +2 | 🔧 半導體與 AI・12/18 05:07・Yahoo Finance | [Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5) | 龍頭財報、訂單或資本支出轉強 |
 | 🟢 +2 | 🔧 半導體與 AI・12/17 11:00・Yahoo Finance Australia | [Tech Bytes: Global chip stocks surge as US-China trade hopes revive AI rally](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTXNjalJJZXl3c1FoS0ZnM005Z2lZR3RmTmxvNTR3Mzk1RGJjUWxhOUdkVl9vYm5XRVg4MV9ibFlSa0xuSHRaZ1BfNUR4b0VvSGNPUzYwNk5YSmwxdWQtaHlzRHEydHhZSVloZ25WN2Y1RnpMa3V1N2hsMzVrQkwwa3RaeXU?oc=5) | 龍頭財報、訂單或資本支出轉強 |
 | 🔴 -1 | 📊 經濟數據・12/18 08:00・CNBC | [Japan core inflation surges to highest in a year as markets brace for BOJ decision](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html) | 數據偏熱或通膨黏著 |
-| 🟢 +1 | 🏦 聯準會與利率・12/18 06:16・Reuters | [Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt](https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5) | 聯準會偏鴿（降息、暫停、放鬆） |
+| 🟢 +1 | 🏦 聯準會與利率・12/18 03:08・Reuters | [Gold rises from two-week low as dollar eases, Fed outlook caps gains](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5) | 聯準會偏鴿（降息、暫停、放鬆） |
 
 ## 其他有方向的標題
 
@@ -46,8 +46,8 @@
 - 🔴 🌍 地緣政治（12/17 10:00，WSJ）Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats
 - 🔴 🌍 地緣政治（12/18 06:53，Fox Business）Oil prices CLIMB as Iran's tanker attacks fuel market uncertainty
 - 🟢 📉 市場波動（12/17 23:52，Yahoo Finance）Rigetti Soars 6% as Quantum Stocks Ride Chip Rally
+- 🔴 🏛️ 政策與關稅（12/18 09:16，The Malaysian Reserve）After Q3 GDP sprint, how will US tariffs and chip controls threaten Singapore growth?
 - 🔴 🌍 地緣政治（12/18 08:53，NDTV Profit）Oil Prices Today: Brent Near $89 Despite Five Tanker Attacks, But 23 Million Barrels A Day Keep Supply Fears In Check
-- 🔴 🌍 地緣政治（12/18 08:53，The Independent）Ukraine-Russia war latest: Putin ramps up threat to Nato with pledge to expand military and nuclear forces
 
 ## 旗標（24 小時內、來源權重 ≥ 0.7 才會亮）
 
