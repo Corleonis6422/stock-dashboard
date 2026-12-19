@@ -1,8 +1,8 @@
 {
- "fetched_at_tpe": "2026-12-19 09:16 台北",
- "fetched_at_et": "2026-12-18 20:16 ET",
+ "fetched_at_tpe": "2026-12-19 09:50 台北",
+ "fetched_at_et": "2026-12-18 20:50 ET",
  "market_status": "Global Trading Session",
- "one_liner": "SOXL $45.27（+0.38%），盤後 $45.42（+0.33%）｜市場狀態 Global Trading Session",
+ "one_liner": "SOXL $45.27（+0.38%），盤後 $45.79（+1.15%）｜市場狀態 Global Trading Session",
  "vix_term_ratio": null,
  "rows": [
   {
@@ -10,32 +10,32 @@
    "label": "SOXL 三倍做多半導體",
    "last": 45.27,
    "change_pct": 0.38,
-   "ext_last": 45.42,
-   "ext_change_pct": 0.33
+   "ext_last": 45.79,
+   "ext_change_pct": 1.15
   },
   {
    "symbol": "SOXS",
    "label": "SOXS 三倍做空半導體",
    "last": 32.47,
    "change_pct": 0.56,
-   "ext_last": 32.3,
-   "ext_change_pct": -0.52
+   "ext_last": 32.0001,
+   "ext_change_pct": -1.45
   },
   {
    "symbol": "SOXX",
    "label": "SOXX 費半 ETF",
    "last": 148.74,
    "change_pct": -0.03,
-   "ext_last": 148.9336,
-   "ext_change_pct": 0.13
+   "ext_last": 149.0,
+   "ext_change_pct": 0.17
   },
   {
    "symbol": "SPY",
    "label": "S&P 500",
    "last": 727.39,
    "change_pct": 1.48,
-   "ext_last": 728.2985,
-   "ext_change_pct": 0.12
+   "ext_last": 728.4418,
+   "ext_change_pct": 0.14
   },
   {
    "symbol": "QQQ",
@@ -50,8 +50,8 @@
    "label": "Nvidia",
    "last": 141.22,
    "change_pct": 2.5,
-   "ext_last": 141.63,
-   "ext_change_pct": 0.29
+   "ext_last": 141.75,
+   "ext_change_pct": 0.38
   },
   {
    "symbol": "AVGO",
@@ -66,40 +66,40 @@
    "label": "AMD",
    "last": 512.84,
    "change_pct": 1.12,
-   "ext_last": 513.79,
-   "ext_change_pct": 0.19
+   "ext_last": 514.8875,
+   "ext_change_pct": 0.4
   },
   {
    "symbol": "MU",
    "label": "Micron",
    "last": 806.37,
    "change_pct": -6.22,
-   "ext_last": 804.0,
-   "ext_change_pct": -0.29
+   "ext_last": 804.3,
+   "ext_change_pct": -0.26
   },
   {
    "symbol": "TSM",
    "label": "TSMC ADR",
    "last": 355.06,
    "change_pct": -0.56,
-   "ext_last": 357.6,
-   "ext_change_pct": 0.72
+   "ext_last": 357.5,
+   "ext_change_pct": 0.69
   },
   {
    "symbol": "AMAT",
    "label": "Applied Materials",
    "last": 328.26,
    "change_pct": 0.52,
-   "ext_last": 329.0,
-   "ext_change_pct": 0.23
+   "ext_last": 328.8785,
+   "ext_change_pct": 0.19
   },
   {
    "symbol": "LRCX",
    "label": "Lam Research",
    "last": 197.18,
    "change_pct": -1.24,
-   "ext_last": 195.8,
-   "ext_change_pct": -0.7
+   "ext_last": 196.01,
+   "ext_change_pct": -0.59
   }
  ]
 }
