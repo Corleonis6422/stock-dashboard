@@ -1,6 +1,6 @@
 # 09 市場儀表板：能不能加碼、宏觀、費半、大戶、Put/Call、崩跌指數
 
-> 資料日 data_as_of **2026-12-17**（美股交易日）· 產生 2026-12-19 00:46:58 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-17**（美股交易日）· 產生 2026-12-19 01:05:27 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 六個最常被問的問題，每個一格：讀數、燈號、一句話、細節、數字來源欄位。全部由 `data/latest.json` 既有欄位推導；燈號規則在 `soxl_quant/dashboard.py`。
 
@@ -19,8 +19,8 @@
 
 ### 🔴 現在的宏觀消息：偏空，有旗標
 
-- 讀數：偏空｜📉 Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound（CNBC）
-- 一句話：整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。
+- 讀數：偏空｜🌍 Russia accuses Ukraine of Black Sea escalation（Reuters）
+- 一句話：地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。
 - 細節：10Y 4.990%（+9.0 bps）；油 $58.53（+3.05%）；VIX 20.38（-14.26%）；美元 30.34（-0.52%）
 - 注意：時事是關鍵字規則分類（非 LLM）；宏觀數字為前一交易日收盤
 - 來源欄位：`flash.label`、`flash.top[0]`、`flash.flags`、`macro.kpis[TNX_10Y|BRENT|VIX|DXY]`、`events.upcoming`
@@ -73,7 +73,7 @@
 |---|---|---|
 | 量化評級（24 因子） | 中立 / 觀望（綜合 -0.09） | 🟡 中性 |
 | 訊號驗證（10 年回測） | 沒有驗證過的買點（不開新倉） | 🟡 中性 |
-| 時事 / 宏觀（36 小時） | 偏空（淨影響 -0.27） | 🔴 空 |
+| 時事 / 宏觀（36 小時） | 偏空（淨影響 -0.3） | 🔴 空 |
 | 費半趨勢（SOXX） | 年線下方反彈 | 🟡 中性 |
 
 - **四個聲音：1 空 / 3 中性 / 0 多 → 沒有任何多方聲音：不加碼、不開新倉**

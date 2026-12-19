@@ -1,43 +1,43 @@
 # 01 今日簡報
 
-> 資料日 data_as_of **2026-12-17**（美股交易日）· 產生 2026-12-19 00:46:58 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-17**（美股交易日）· 產生 2026-12-19 01:05:27 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 與 `feed/latest.md` 逐字相同；Muse 每天至少讀這一份。
 
 # SOXL 2026-12-17（四）收盤 · 🟡 觀望 / 持有不加碼 · $45.10（+25.42%）
-> 官方日線 · 產生 2026-12-19 00:46:58 台北 · 自動計算的研究參考，不是投資建議 · 三倍槓桿單日可 ±15%｜⚠️ 資料降級：options: HTTP Error 403: Forbidden
+> 官方日線 · 產生 2026-12-19 01:05:27 台北 · 自動計算的研究參考，不是投資建議 · 三倍槓桿單日可 ±15%｜⚠️ 資料降級：options: HTTP Error 403: Forbidden
 
 **TL;DR** 多空訊號打平：不開新倉；已持有者續抱但設好停損。 綜合 **-0.09**（−2 ~ +2）· 多/中/空 33%/37%/30% · 信心 低 · 倉位上限 **50%** · 底部檢核 6/8
 與前一交易日：評級不變（連續 2 個交易日 🟡觀望 / 持有不加碼）；綜合分數 -0.33 → -0.09（+0.24）；崩跌前兆 14 → 20
 
 ## 新手一眼看懂
 - **現在該不該買？** ⏸ **先別買，等確認**。評級「中立 / 觀望」：多空因子打平，沒有買訊。等 收盤站上 近 10 日最高 $45.73 且量能 RVOL ≥ 1.2 → 條件成立後次日開盤進場（反彈單） 再說。
-- **今天最大的事：** Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound（CNBC，12/19 05:39 台北）→ 📉 市場波動，對 SOXL 利多：整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。
+- **今天最大的事：** Russia accuses Ukraine of Black Sea escalation（Reuters，12/19 08:33 台北）→ 🌍 地緣政治，對 SOXL 利空：地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。
 - **已持有的人：** 硬停損 $36.15（1.2×ATR 停損）；移動停損 $28.75（距現價 -36.2%），每日隨 22 日高上移、不下移；反彈到 $45.73 / $48.50 先減碼
 - **明天只盯一個價：** $45.73（條件買點，收盤站上才算）
-- **48 小時內風險：** 地緣風險升溫（Reuters：Oil set for weekly gain on Middle East tanker attacks）；關稅 / 出口管制收緊（South China Morning Post：US defence bill stalls over Iran war, putting China chip curbs in jeop…）；聯準會偏鷹（Reuters：Gold set for second weekly fall as hawkish Fed keeps investors wary）
+- **48 小時內風險：** 地緣風險升溫（Reuters：Russia accuses Ukraine of Black Sea escalation）；關稅 / 出口管制收緊（South China Morning Post：US defence bill stalls over Iran war, putting China chip curbs in jeop…）；聯準會偏鷹（CNBC：Gold set for second weekly fall as hawkish Fed keeps investors wary）
 
 ## 六個儀表（能不能加碼、宏觀、費半、大戶、Put/Call、崩跌）
 | 儀表 | 燈 | 讀數 | 一句話 |
 |---|---|---|---|
 | SOXL 能不能加碼？ | 🔴 | 不能加碼 | VIX/VIX3M 1.00 倒掛：歷史上這種狀態加碼的賠率最差，只能減碼或空手。 |
-| 現在的宏觀消息 | 🔴 | 偏空｜📉 Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound（CNBC） | 整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。 |
+| 現在的宏觀消息 | 🔴 | 偏空｜🌍 Russia accuses Ukraine of Black Sea escalation（Reuters） | 地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。 |
 | 費半（SOXX）整體走向 | 🟡 | 年線下方反彈｜$148.78（+8.73%） | 費半在修正或反彈的半路：SOXL 的 3 倍槓桿會把這段震盪放大，只做有停損的單。 |
 | 大戶怎麼走 | ⚪ | 資料不足 | CBOE 選擇權鏈沒有大單資料。 |
 | Put/Call | 🟢 | SOXL 成交 None（n/a）｜全市場個股 0.58（1 年第 36 百分位） | 中性區：期權市場沒有極端恐慌，也沒有自滿。 |
 | 崩跌指數 | 🟢 | 20 / 100（低） | 分數低不代表安全：價已在年線下，這個分數量的是「壓力持續度」，不是新頂部前兆。 |
 - 費半（SOXX）整體走向：5 日 +15.6%、20 日 +4.9%；距 20MA +10.0%、50MA -1.0%、200MA -8.5%；16 檔成分股站上 50MA 43.8%、200MA 37.5%；年線濾網：空手（出場線 $157.70）
 - 因子等級（借 Seeking Alpha 的 A+ … F 寫法，分數來自 24 因子評分表）：期權籌碼 **D** · 量能 **C** · 技術趨勢 **D-** · 廣度 **A** · 宏觀 **C+** · 情緒 **C+** · 消息 **A** → 總評 **C**
-- 四個聲音：1 空 / 3 中性 / 0 多 → 沒有任何多方聲音：不加碼、不開新倉：量化評級 中立 / 觀望（綜合 -0.09）；訊號驗證 沒有驗證過的買點（不開新倉）；時事 / 宏觀 偏空（淨影響 -0.27）；費半趨勢 年線下方反彈
+- 四個聲音：1 空 / 3 中性 / 0 多 → 沒有任何多方聲音：不加碼、不開新倉：量化評級 中立 / 觀望（綜合 -0.09）；訊號驗證 沒有驗證過的買點（不開新倉）；時事 / 宏觀 偏空（淨影響 -0.3）；費半趨勢 年線下方反彈
 
 ## 今日時事（過去 36 小時，對 SOXL 的影響）
-- 新聞氣壓 **偏空**（淨影響 -0.27，585 則，抓取 2026-12-19 08:46 台北）：🔧半導體與 AI 23空/45多、🌍地緣政治 65空/5多、🏦聯準會與利率 10空/1多、📉市場波動 10空/23多
-- 🟢 📉 市場波動（12/19 05:39，CNBC）Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound → 整體風險偏好改善
+- 新聞氣壓 **偏空**（淨影響 -0.30，579 則，抓取 2026-12-19 09:05 台北）：🔧半導體與 AI 23空/44多、🌍地緣政治 67空/4多、🏦聯準會與利率 10空/1多、🏛️政策與關稅 13空/6多
+- 🔴 🌍 地緣政治（12/19 08:33，Reuters）Russia accuses Ukraine of Black Sea escalation → 地緣風險升溫
 - 🔴 🌍 地緣政治（12/19 04:23，Reuters）Oil set for weekly gain on Middle East tanker attacks → 地緣風險升溫
-- 🔴 🌍 地緣政治（12/19 01:33，Reuters）Eight nations call for end to attacks on commercial shipping after talks in Berlin → 地緣風險升溫
 - 🟢 📉 市場波動（12/18 19:11，Reuters）Stocks surge, Nasdaq leaps more than 4% as tech powers rally → 整體風險偏好改善
 - 🔴 🏛️ 政策與關稅（12/19 07:17，South China Morning Post）US defence bill stalls over Iran war, putting China chip curbs in jeopardy → 關稅或出口管制收緊
 - 🟢 🔧 半導體與 AI（12/19 08:26，Reuters）Stocks close higher for third day but Micron weighs on chip rally → 龍頭財報、訂單或資本支出轉強
+- 🔴 🔧 半導體與 AI（12/19 07:23，Reuters）EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe → 龍頭財報、訂單或資本支出轉弱
 - Seeking Alpha（SOXL / SOXX / NVDA 近 72 小時；連結在 JSON `flash.seeking_alpha[].link`）：中性「Commerce Department adds 47 new names to Entity List, including Megaspeed Indonesia」（新聞）；中性「Nvidia tells Congress it had to reinstate CEO Huang amid interactions with Trump administration - report」（新聞）；利空「Nvidia joins an unwelcome club of fallen S&P 500 leaders」（新聞）
 - ⚠️ 地緣風險 24 小時內升溫：進場前先看開盤 30 分鐘與 VIX/VIX3M，倒掛（≥ 1.0）就不進。
 - ⚠️ 關稅 / 出口管制收緊：半導體是直接受害者，當天的反彈單勝率沒有歷史依據，寧可晚一天。
@@ -112,10 +112,10 @@
 - CNN Fear & Greed 40.4（恐懼 Fear；前值 32.0）｜VIX 20.38 / VIX3M 20.29 → 1.004（flat）｜SKEW 141.0｜VVIX 87.6
 - 16 檔成分股站上 20MA 94% / 50MA 44% / 200MA 38%；權值加權日漲跌 +8.69%；RSI14 50、MACD 柱 +2.55、KD 49/32
 
-## 消息面（近 7 日 利多 157 / 利空 135，比值 1.16）
-- 主題：個股動能/買盤利多 ×23、獲利了結/基本面利空 ×18、監管/地緣政治 ×5、殖利率/通膨/關稅宏觀利空 ×5
+## 消息面（近 7 日 利多 161 / 利空 135，比值 1.19）
+- 主題：個股動能/買盤利多 ×25、獲利了結/基本面利空 ×18、監管/地緣政治 ×5、殖利率/通膨/關稅宏觀利空 ×5
+- 多 - Nvidia Stock’s Recovery Is an Uphill Battle（Barron's）
 - 多 - Stocks Finish Sharply Higher on AI Exuberance（Nasdaq）
-- 多 - Stocks close higher for third day but Micron weighs on chip rally（Reuters）
 - 空 - ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?（MarketWatch）
 - 空 - Micron (MU) Stock Sinks As Q1 Earnings Meet Cycle Peak Fears（Yahoo Finance Singapore）
 

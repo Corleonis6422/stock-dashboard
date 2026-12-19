@@ -5,6 +5,6 @@ SOXL 2026-12-17 收盤 $45.10（+25.42%）
 ⛔ 不開新倉｜守 $36.15 → 看 $56.69 → $65.59（加權 1.6R）
 Put 牆 n/a / Call 牆 n/a / Gamma 翻正 n/a
 F&G 40（恐懼 Fear）｜VIX 20.4（VIX/VIX3M 1.00）｜崩跌前兆 20/100
-時事（偏空）：利多「Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound」（CNBC）
+時事（偏空）：利空「Russia accuses Ukraine of Black Sea escalation」（Reuters）
 變化：評級不變（連續 2 個交易日 🟡觀望 / 持有不加碼）；綜合分數 -0.33 → -0.09（+0.24）
 事件：12/24（四） 週選擇權到期；12/25（五） 美股休市（NYSE 假日）；12/31（四） 週選擇權到期

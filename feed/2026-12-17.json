@@ -1,6 +1,6 @@
 {
  "schema": "soxl-quant-brief/2",
- "generated_at": "2026-12-19 00:46:58",
+ "generated_at": "2026-12-19 01:05:27",
  "generated_at_tz": "Asia/Taipei",
  "data_as_of": "2026-12-17",
  "data_as_of_zh": "12/17（四）",
@@ -989,7 +989,7 @@
    {
     "category": "7. 消息面 (News Sentiment)",
     "metric": "近 7 日利多 / 利空新聞比",
-    "value": "利多 157 則 vs 利空 135 則 (1.16x)",
+    "value": "利多 161 則 vs 利空 135 則 (1.19x)",
     "score": 1,
     "weight": 6,
     "kind": "trend"
@@ -1004,9 +1004,9 @@
    },
    {
     "metric": "近 7 日利多 / 利空新聞比",
-    "value": "利多 157 則 vs 利空 135 則 (1.16x)",
+    "value": "利多 161 則 vs 利空 135 則 (1.19x)",
     "pts": 6,
-    "why": "主題：個股動能/買盤利多×23、獲利了結/基本面利空×18、監管/地緣政治×5、殖利率/通膨/關稅宏觀利空×5、宏觀緩和利多×4"
+    "why": "主題：個股動能/買盤利多×25、獲利了結/基本面利空×18、監管/地緣政治×5、殖利率/通膨/關稅宏觀利空×5、宏觀緩和利多×4"
    },
    {
     "metric": "籌碼位階：20D VWAP / VPVR POC / 價值區",
@@ -2407,7 +2407,7 @@
    "text": "評級「中立 / 觀望」：多空因子打平，沒有買訊。等 收盤站上 近 10 日最高 $45.73 且量能 RVOL ≥ 1.2 → 條件成立後次日開盤進場（反彈單） 再說。",
    "basis": "trade_plan.side=no_trade, rating_5=3, rr_blend=1.6"
   },
-  "biggest_thing": "今天最大的事：Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound（CNBC，12/19 05:39 台北）→ 📉 市場波動，對 SOXL 利多：整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。",
+  "biggest_thing": "今天最大的事：Russia accuses Ukraine of Black Sea escalation（Reuters，12/19 08:33 台北）→ 🌍 地緣政治，對 SOXL 利空：地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。",
   "flash_label": "偏空",
   "holder": "硬停損 $36.15（1.2×ATR 停損）；移動停損 $28.75（距現價 -36.2%），每日隨 22 日高上移、不下移；反彈到 $45.73 / $48.50 先減碼",
   "watch": {
@@ -2415,54 +2415,43 @@
    "price": 45.73
   },
   "risk_48h": [
-   "地緣風險升溫（Reuters：Oil set for weekly gain on Middle East tanker attacks）",
+   "地緣風險升溫（Reuters：Russia accuses Ukraine of Black Sea escalation）",
    "關稅 / 出口管制收緊（South China Morning Post：US defence bill stalls over Iran war, putting China chip curbs in jeop…）",
-   "聯準會偏鷹（Reuters：Gold set for second weekly fall as hawkish Fed keeps investors wary）"
+   "聯準會偏鷹（CNBC：Gold set for second weekly fall as hawkish Fed keeps investors wary）"
   ],
   "lines": [
    "現在該不該買？⏸ 先別買，等確認。評級「中立 / 觀望」：多空因子打平，沒有買訊。等 收盤站上 近 10 日最高 $45.73 且量能 RVOL ≥ 1.2 → 條件成立後次日開盤進場（反彈單） 再說。",
-   "今天最大的事：Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound（CNBC，12/19 05:39 台北）→ 📉 市場波動，對 SOXL 利多：整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。",
+   "今天最大的事：Russia accuses Ukraine of Black Sea escalation（Reuters，12/19 08:33 台北）→ 🌍 地緣政治，對 SOXL 利空：地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。",
    "已持有的人：硬停損 $36.15（1.2×ATR 停損）；移動停損 $28.75（距現價 -36.2%），每日隨 22 日高上移、不下移；反彈到 $45.73 / $48.50 先減碼。",
    "明天只盯一個價：$45.73（條件買點，收盤站上才算）。",
-   "48 小時內風險：地緣風險升溫（Reuters：Oil set for weekly gain on Middle East tanker attacks）；關稅 / 出口管制收緊（South China Morning Post：US defence bill stalls over Iran war, putting China chip curbs in jeop…）；聯準會偏鷹（Reuters：Gold set for second weekly fall as hawkish Fed keeps investors wary）。"
+   "48 小時內風險：地緣風險升溫（Reuters：Russia accuses Ukraine of Black Sea escalation）；關稅 / 出口管制收緊（South China Morning Post：US defence bill stalls over Iran war, putting China chip curbs in jeop…）；聯準會偏鷹（CNBC：Gold set for second weekly fall as hawkish Fed keeps investors wary）。"
   ]
  },
  "flash": {
-  "as_of_tpe": "2026-12-19 08:46",
+  "as_of_tpe": "2026-12-19 09:05",
   "window_h": 36,
   "label": "偏空",
-  "net": -0.27,
-  "n_relevant": 585,
-  "beginner_line": "今天最大的事：Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound（CNBC，12/19 05:39 台北）→ 📉 市場波動，對 SOXL 利多：整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。",
+  "net": -0.3,
+  "n_relevant": 579,
+  "beginner_line": "今天最大的事：Russia accuses Ukraine of Black Sea escalation（Reuters，12/19 08:33 台北）→ 🌍 地緣政治，對 SOXL 利空：地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。",
   "top": [
    {
-    "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
-    "publisher": "CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
-    "time_tpe": "12/19 05:39",
-    "age_h": 3.1,
-    "category": "市場波動",
-    "emoji": "📉",
-    "impact": 2,
-    "why_zh": "整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。"
-   },
-   {
-    "title": "Oil set for weekly gain on Middle East tanker attacks",
+    "title": "Russia accuses Ukraine of Black Sea escalation",
     "publisher": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-    "time_tpe": "12/19 04:23",
-    "age_h": 4.4,
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
+    "time_tpe": "12/19 08:33",
+    "age_h": 0.5,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
     "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
    },
    {
-    "title": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
+    "title": "Oil set for weekly gain on Middle East tanker attacks",
     "publisher": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
-    "time_tpe": "12/19 01:33",
-    "age_h": 7.2,
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+    "time_tpe": "12/19 04:23",
+    "age_h": 4.7,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -2473,7 +2462,7 @@
     "publisher": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
     "time_tpe": "12/18 19:11",
-    "age_h": 13.6,
+    "age_h": 13.9,
     "category": "市場波動",
     "emoji": "📉",
     "impact": 2,
@@ -2484,7 +2473,7 @@
     "publisher": "South China Morning Post",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXd6M0xLbEg3R194cEdhRFNPZXA2SXVDWVEySFA4WkJvbTVnaGV0M3ZlWUdzLUpqM2ZLekZCRVVBeldObkIxNFBxdUxyUy0zTWZ4aHU4N0R2bmcxRkViQnF1VTJDTFdCckdtR3ZnX3J2d2JrMThlWVVLNVBNVm15RDhNS0hYS0s0VnJQeE9hUEp4NUtuYWdlaENya3E3eU8tcjN5Yl9aQXZLUDlueDN5OUxvRU5mdFZ0MzJSYm1faXlWUdIBwgFBVV95cUxQaThEeFdIX2ZiN2ZJOTZSOENaeWRzNF9YQ1IxRDFWNi1na0NGczZhTzg3a19MRWxQZ3FKSk1KZTh4Qm1Qcmw2TWcwNm1TMkZKRmFob2xlUDhJZHl1SXZ0Tm40SXRuX296OXY0dU5vbmdCbWNManZrU0dOU1o2VkhzVzFQeldQVEhidjY2X3VHS2dqOUJQY1l5UEtfTno4cVpqYXU5Wi1iRlFILURSUGxTMlFmdHNyc2d1cUVhMzczdk9XZw?oc=5",
     "time_tpe": "12/19 07:17",
-    "age_h": 1.5,
+    "age_h": 1.8,
     "category": "政策與關稅",
     "emoji": "🏛️",
     "impact": -2,
@@ -2495,7 +2484,7 @@
     "publisher": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
     "time_tpe": "12/19 08:26",
-    "age_h": 0.3,
+    "age_h": 0.6,
     "category": "半導體與 AI",
     "emoji": "🔧",
     "impact": 1,
@@ -2506,42 +2495,64 @@
     "publisher": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
     "time_tpe": "12/19 07:23",
-    "age_h": 1.4,
+    "age_h": 1.7,
     "category": "半導體與 AI",
     "emoji": "🔧",
     "impact": -1,
     "why_zh": "龍頭財報、訂單或資本支出轉弱：AI 資本支出是這輪半導體行情的核心，轉弱會壓低整個 SOXX。"
    },
    {
-    "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-    "publisher": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-    "time_tpe": "12/19 03:21",
-    "age_h": 5.4,
-    "category": "聯準會與利率",
-    "emoji": "🏦",
+    "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+    "publisher": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+    "time_tpe": "12/19 05:37",
+    "age_h": 3.5,
+    "category": "市場波動",
+    "emoji": "📉",
     "impact": -1,
-    "why_zh": "聯準會偏鷹（升息、延後降息、利率維持高檔）：殖利率上升壓縮高估值成長股，半導體首當其衝。"
+    "why_zh": "整體風險偏好惡化：SOXL 的 Beta 約是大盤的 3 到 4 倍，大盤跌 1% 它常跌 3% 以上。"
+   },
+   {
+    "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+    "publisher": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+    "time_tpe": "12/18 11:58",
+    "age_h": 21.1,
+    "category": "經濟數據",
+    "emoji": "📊",
+    "impact": -1,
+    "why_zh": "數據偏熱或通膨黏著：市場把降息往後推、殖利率上升，對成長股不利。"
    }
   ],
   "more": [
    {
-    "title": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks",
+    "title": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
     "publisher": "Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
-    "time_tpe": "12/18 21:34",
-    "age_h": 11.2,
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
+    "time_tpe": "12/19 01:33",
+    "age_h": 7.5,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
     "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
    },
    {
-    "title": "Oil prices mixed Friday after ending week higher on Middle East attacks (USO:NYSEARCA)",
-    "publisher": "Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTjBhZlA5RnpITjVQeVR3NllJM04takVKM2poTUJQbVgyaHNyd25pYzZ3UDBsc1FiRjRreTV0NWlLTzVDdEZXUFR4OUZqSldvanJWUGN1bjBxUXJ3aENpZ2ZCbWNuTTY0YXJ4YWZ4eU1BN3I5aWx4LTNaQnVyZTZYbmZGZ01qZmNMR3VjcVZYYXhCdnp0eFF5NVlVaVlWUmVRWWQ2VGlVc1RBMjlUUnRTSWcwTkFYd0tzWWxWYUFMSmVNeDI3REhj?oc=5",
-    "time_tpe": "12/19 08:40",
-    "age_h": 0.1,
+    "title": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks",
+    "publisher": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
+    "time_tpe": "12/18 21:34",
+    "age_h": 11.5,
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "impact": -2,
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+   },
+   {
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "publisher": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTGhqQndydTNTVzlvUGVTbndfbEh5WE1CVWNUNU82NkZHUG5GOTRpQUIzVWtwTjJEWHp4RlhzSF9UbExQd1dDVDdKNGFXN2VwODY1RnlFaFg0Qm8?oc=5",
+    "time_tpe": "12/19 05:45",
+    "age_h": 3.3,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -2552,7 +2563,7 @@
     "publisher": "CNBC",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?oc=5",
     "time_tpe": "12/18 17:54",
-    "age_h": 14.9,
+    "age_h": 15.2,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -2563,7 +2574,7 @@
     "publisher": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcnVlN1NqY0E5N1F2ZkpDQ19IYWxMdVFpTmNXRmJwMGpjWkt5c3dOTDRRWUZubGdKUURScmRlMi0zNlI4b3ZfTXk2MjMzQWJEUTJ1WVNNMDRwSlZUanhXVWplT3pvd0ROUnVhSGVzdXMxZ2lmMFJmbGV1Qk1PRVpxYlZlc3JFOVdHUHk2VEh3bHNNMzdNVk5oUExyT3pXZnhtbDNHajBCMlY4UE9ZMy1kQkF6b0NMMXdqSGc4a1Z4Q1JhM0ZK?oc=5",
     "time_tpe": "12/18 17:33",
-    "age_h": 15.2,
+    "age_h": 15.5,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -2574,7 +2585,7 @@
     "publisher": "CNBC",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QMUJKaVdOeEdpYVdBaGRhWjdKN2dsa0RQYTZhaFVBZ1NVSUlPTEJ0SnJUbmRveXBjRTdGTktsYjZaZWRjVUhlNEJRdnZrSHBleXFtLUZNUGxUai0tczBOVWxSUy1sQU1UVkJjazR2RUpIVjdrQTJuWdIBfkFVX3lxTE5WazFOd1AxZXpLMUtRRDZSS2tzaGx4bWJTaTZmNV85dTNLWV9OdWVFVGZWamRHTllwYnZlTmhNem9Ed2VnNWwyWk1SQTBqZnVqTEVKbUVIX3JNU3JxY1A3eE5EbFJlb2N1T3ZvZThEN2VFVzBKRGpZZjlmSjVGQQ?oc=5",
     "time_tpe": "12/18 10:11",
-    "age_h": 22.6,
+    "age_h": 22.9,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -2585,7 +2596,29 @@
     "publisher": "The Hill",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPazNlUTJtTFZuU1N5a2xYLXRIRllLUEZSYmZhaXpoWkpiN2hraHp5NHItRTRiYXRINzRsR080YzByQ1JsX0E1WFotOUZuenFnMUtwc2QzUFhQYkFLUUswQmdIUUpJc2x3UnJZeGlxUGszb2k5N1ROVzZ1MlFBOFNqS1VrRmJFNGRiZ3Z1eENWOWtlZGZ1QUJSdFhISUJpNV9HTzFMU1VDLUhNVkdMZTVfMzVfTnpWVF9IcUhDLU03ZFV0eTlrUnc0eXpGc3pLUEI3M29xYVhKYi02dkHSAeABQVVfeXFMUFRCZWRYMWNpcGF4bDNUemxsczVkcUVGdkp1LXpFbnBDUk92ZDhRaXBYbmxsSWw3Y3lTRTZIay13ZnlEU3J0aC1nRlA4dFNKRVVZUUx1eUpTZVFRTGZhM0J4ZDQxcmVnS0IyZXBWeU5OYUJjeGN0b2lmLUxBNENWdzNXanlZLUVfQlVFTFdUbGk2dWhpd3U0eWg0M0dqOGNkbmN4VEFZaE9fX3A3WHA2WVk5OFhESjQ4SXFlQUVzSlhxamxTeTZGcFBaaHpZZm9Mal9rWTRrMkRoNDdnR0tERkg?oc=5",
     "time_tpe": "12/19 00:46",
-    "age_h": 8.0,
+    "age_h": 8.3,
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "impact": -2,
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+   },
+   {
+    "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
+    "publisher": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaUd0enpTdU04SEsxMTEyTFhQd3FPa3c4SFE4cjJ2V0VvdHdqV0JqalhxNUlFVzhqbE5MNm1Hcm02ZWtKQm9UWkNSUnRmMkFIb2FUZUNxbl9VZVh2OERFRU5HVmRzS3BEQ21kcFJXa0J2emtNWWw4TUtWTHQ3NUVOVEczcnU4ckdwdC1LQTVNUXMyeEhidlE?oc=5",
+    "time_tpe": "12/19 00:00",
+    "age_h": 9.1,
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "impact": -2,
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+   },
+   {
+    "title": "Oil prices mixed Friday after ending week higher on Middle East attacks",
+    "publisher": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOGMtcGo4QkZpZWZ3NmItNXgweXRjRXNLd1BhQk5yT1phRTI5Uk9YcEpzODhLRFJlUmVXX1RGdmtQLTlPUzM0bmU1R0gxcExjaWRlYmRSZG9WbVk1ek5uQzYzbkpFNG9tQU5GVFpNcS1fTXlZdXRmZXNLVWpSMGVjU0ZRcGxYbDZ2Tl9NbE5iblNKN051ekpiaXBsSEpBa3BDUUFXTDdERS1uX1lQT1A5bDlaSjhjQWg4RklLYUxuVkpfRmMwcmd5SW5RMk9tNGM?oc=5",
+    "time_tpe": "12/19 08:40",
+    "age_h": 0.4,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -2596,7 +2629,7 @@
     "publisher": "Oil & Gas Journal",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMWwyV0RjYXNaVVJpT2F3REs2T0NGM0FoQlhLLVR3Q3JpeExtX2piRVNDaTJTWk1ENGdJODdKY2ZxMUJZUE9VY1NaN2tnb0EyOGZKTXYtRmFxcWFGd2NGNWhDMmQ0V0dXTEtXTlZZNUduZjFZNXp2VkRCVVhBR1hndW54YmhxTmxRTFh6MVQ1QzlQdjUtY0xkLTU2TnQya3JIOUlxUU9uM19wU1F2V0ROczRTNlJxRU4yWkZXLU94Zm9CUDJ2VGpJRA?oc=5",
     "time_tpe": "12/19 08:37",
-    "age_h": 0.2,
+    "age_h": 0.5,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -2607,18 +2640,7 @@
     "publisher": "Mediazona",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9POGxIWGd0V1JjX1NkbjhRT0ZsRHVmOXhHNjh6d2dQbzViOFhnMEY4N1hHcHAwdWpYb0ktQnVMUS1TUmo0SkdlZF9keUp1aEVTQnpnV1lXa0ZBZDIzdHp0aTR1Y3Z0QS1xdUQw?oc=5",
     "time_tpe": "12/19 08:33",
-    "age_h": 0.2,
-    "category": "地緣政治",
-    "emoji": "🌍",
-    "impact": -2,
-    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
-   },
-   {
-    "title": "Russia Accuses Ukraine of Black Sea Escalation",
-    "publisher": "U.S. News & World Report",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVF3MFF3RHdkZURlZWVPU3FrOTJLTXEwTWRCN2laOERqQ1JqRUw4UHpXZkhwRGNTUWVjVU1uZXAzV1RQRkhiZnRHU3NqaEdBYzZWUlYySkRIaVQ1cUJ4SW5HMWZNVERGYVFkWjNQMXVkcFlEZXlpSUtpSHpUaXZ1Tm9LcUpIaENTUFNSdzhWdmpodnFhNnZ6OWRYbTU1SHdacHc?oc=5",
-    "time_tpe": "12/19 08:26",
-    "age_h": 0.3,
+    "age_h": 0.5,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -2629,29 +2651,7 @@
     "publisher": "Rich Picks Daily",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3NfTGV0WUd4ZG0yY0otdndnRnlVUjdaWTNKb1ZjTE5QUHBFV0VPOGpIcVBib05pS19WMHFLZzFqbDg3VmJGVTRVR25aT3dwQzU1anV4U0RYTVVnS0txclFPVWo3Z2lOeU0za0NTMDJ3elh3NlZXVEVjNnpmdU1lRG5KeHJOVzZGdDJIcS1HWFljVTZpemo0Tzk2dkI?oc=5",
     "time_tpe": "12/19 08:00",
-    "age_h": 0.8,
-    "category": "市場波動",
-    "emoji": "📉",
-    "impact": 2,
-    "why_zh": "整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。"
-   },
-   {
-    "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-    "publisher": "Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzFHdVVNaDZ3X3c4S1Z3dnhiRkRvbXg1elg3QUI2ZmdRY1oySjluWGY4cVB5LVctX3o1QzE0QzAwbno3cEZkRlBub2wyNmJpc2RWREs1d283TkNxQ1JGUzY0bDJuWW80ZWd2OHpUNmpRM0JFMmc0dWhHNzB1S2c2MVNJZTNfNFVXM1VQcmRueUYzd3dYZEVUNjEtbWtqRVhaOFJVaGoyRWZYVTNB0gGyAUFVX3lxTE5QVzZXTWlxa1I0Vk1xQWRqUjNPWDE0OGN6dmtCa252dDI5a2x2Ymw4RjZGUDVlLTVMZFNGUVlfWFZFNGNXNmdfejF5d0U2T1YwSVlHWVVwRnlicmlPUm0ySHdmZ09Zc09pUHZwMUJQY2FRS2pMbkNiekdJTkpFM3JRNXM0cWNUdDA5NmI1U0F3cUtLd2h0RjVUNGdjeVJIcWNsQ3hFRy1aVkJRWDRUYlJ3S2c?oc=5",
-    "time_tpe": "12/19 07:01",
-    "age_h": 1.7,
-    "category": "政策與關稅",
-    "emoji": "🏛️",
-    "impact": -2,
-    "why_zh": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。"
-   },
-   {
-    "title": "S&P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week",
-    "publisher": "CEO Economy",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5YzhXSnZiOVZiQkVpbzhHLTE1cXB5elZicFlHYlFvOVVYU2dQSi1LS21nSjBxM1NXcFltTm5jdkNkMnpkenpqWUtiNTB1OTNWWUoyT1NyR1htWTZGR0hnQUQxZVJZVFdMamJZ?oc=5",
-    "time_tpe": "12/19 06:30",
-    "age_h": 2.3,
+    "age_h": 1.1,
     "category": "市場波動",
     "emoji": "📉",
     "impact": 2,
@@ -2667,9 +2667,9 @@
   },
   "flag_evidence": {
    "geo_escalation_24h": {
-    "title": "Oil set for weekly gain on Middle East tanker attacks",
+    "title": "Russia accuses Ukraine of Black Sea escalation",
     "publisher": "Reuters",
-    "time_tpe": "12/19 04:23"
+    "time_tpe": "12/19 08:33"
    },
    "tariff_shock_24h": {
     "title": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
@@ -2678,8 +2678,8 @@
    },
    "fed_hawkish_24h": {
     "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-    "publisher": "Reuters",
-    "time_tpe": "12/19 03:21"
+    "publisher": "CNBC",
+    "time_tpe": "12/18 11:26"
    }
   },
   "cautions": [
@@ -2687,9 +2687,9 @@
     "flag": "geo_escalation_24h",
     "text": "地緣風險 24 小時內升溫：進場前先看開盤 30 分鐘與 VIX/VIX3M，倒掛（≥ 1.0）就不進。",
     "evidence": {
-     "title": "Oil set for weekly gain on Middle East tanker attacks",
+     "title": "Russia accuses Ukraine of Black Sea escalation",
      "publisher": "Reuters",
-     "time_tpe": "12/19 04:23"
+     "time_tpe": "12/19 08:33"
     }
    },
    {
@@ -2706,8 +2706,8 @@
     "text": "聯準會偏鷹的消息在 24 小時內：殖利率若續升，成長股反彈空間受限。",
     "evidence": {
      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-     "publisher": "Reuters",
-     "time_tpe": "12/19 03:21"
+     "publisher": "CNBC",
+     "time_tpe": "12/18 11:26"
     }
    }
   ],
@@ -2715,16 +2715,16 @@
    {
     "category": "半導體與 AI",
     "emoji": "🔧",
-    "n": 225,
+    "n": 220,
     "neg": 23,
-    "pos": 45
+    "pos": 44
    },
    {
     "category": "地緣政治",
     "emoji": "🌍",
-    "n": 178,
-    "neg": 65,
-    "pos": 5
+    "n": 177,
+    "neg": 67,
+    "pos": 4
    },
    {
     "category": "聯準會與利率",
@@ -2734,18 +2734,18 @@
     "pos": 1
    },
    {
-    "category": "市場波動",
-    "emoji": "📉",
-    "n": 52,
-    "neg": 10,
-    "pos": 23
-   },
-   {
     "category": "政策與關稅",
     "emoji": "🏛️",
-    "n": 52,
+    "n": 53,
     "neg": 13,
     "pos": 6
+   },
+   {
+    "category": "市場波動",
+    "emoji": "📉",
+    "n": 51,
+    "neg": 10,
+    "pos": 22
    },
    {
     "category": "經濟數據",
@@ -2762,7 +2762,7 @@
     "symbol": "NVDA",
     "kind": "新聞",
     "time_tpe": "12/19 02:21",
-    "age_h": 6.4,
+    "age_h": 6.7,
     "category": "政策與關稅",
     "impact": 0,
     "tone": "中性"
@@ -2773,7 +2773,7 @@
     "symbol": "NVDA",
     "kind": "新聞",
     "time_tpe": "12/19 01:54",
-    "age_h": 6.9,
+    "age_h": 7.2,
     "category": "半導體與 AI",
     "impact": 0,
     "tone": "中性"
@@ -2784,7 +2784,7 @@
     "symbol": "NVDA",
     "kind": "新聞",
     "time_tpe": "12/19 01:53",
-    "age_h": 6.9,
+    "age_h": 7.2,
     "category": "半導體與 AI",
     "impact": -1,
     "tone": "利空"
@@ -2795,7 +2795,7 @@
     "symbol": "NVDA",
     "kind": "新聞",
     "time_tpe": "12/19 00:26",
-    "age_h": 8.3,
+    "age_h": 8.6,
     "category": "半導體與 AI",
     "impact": 0,
     "tone": "中性"
@@ -2806,7 +2806,7 @@
     "symbol": "NVDA",
     "kind": "新聞",
     "time_tpe": "12/18 23:13",
-    "age_h": 9.6,
+    "age_h": 9.9,
     "category": "半導體與 AI",
     "impact": 1,
     "tone": "利多"
@@ -2817,7 +2817,7 @@
     "symbol": "NVDA",
     "kind": "分析",
     "time_tpe": "12/18 22:52",
-    "age_h": 9.9,
+    "age_h": 10.2,
     "category": "半導體與 AI",
     "impact": 1,
     "tone": "利多"
@@ -2828,7 +2828,7 @@
     "symbol": "NVDA",
     "kind": "分析",
     "time_tpe": "12/18 22:07",
-    "age_h": 10.7,
+    "age_h": 11.0,
     "category": "半導體與 AI",
     "impact": 0,
     "tone": "中性"
@@ -2839,7 +2839,7 @@
     "symbol": "SOXX",
     "kind": "分析",
     "time_tpe": "12/18 22:00",
-    "age_h": 10.8,
+    "age_h": 11.1,
     "category": null,
     "impact": 0,
     "tone": "中性"
@@ -2874,11 +2874,11 @@
    {
     "key": "macro",
     "title": "現在的宏觀消息",
-    "value": "偏空｜📉 Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound（CNBC）",
+    "value": "偏空｜🌍 Russia accuses Ukraine of Black Sea escalation（Reuters）",
     "short": "偏空，有旗標",
     "light": "red",
     "emoji": "🔴",
-    "meaning": "整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。",
+    "meaning": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。",
     "detail": "10Y 4.990%（+9.0 bps）；油 $58.53（+3.05%）；VIX 20.38（-14.26%）；美元 30.34（-0.52%）",
     "fields": [
      "flash.label",
@@ -3032,7 +3032,7 @@
     },
     {
      "voice": "時事 / 宏觀（36 小時）",
-     "reading": "偏空（淨影響 -0.27）",
+     "reading": "偏空（淨影響 -0.3）",
      "tone": "bear",
      "field": "flash.label"
     },
@@ -3153,19 +3153,19 @@
   "崩跌前兆分數 20 → 回落 <60"
  ],
  "news": {
-  "articles_total": 1214,
+  "articles_total": 1226,
   "sources": {
    "yahoo": 0,
-   "google": 961,
+   "google": 973,
    "rss": 253
   },
-  "bull_7d": 157,
+  "bull_7d": 161,
   "bear_7d": 135,
-  "bull_bear_ratio": 1.16,
+  "bull_bear_ratio": 1.19,
   "themes_7d": [
    {
     "tag": "個股動能/買盤利多",
-    "count": 23
+    "count": 25
    },
    {
     "tag": "獲利了結/基本面利空",
@@ -3191,33 +3191,33 @@
   "by_day": [
    {
     "date": "2026-12-19",
-    "bull_count": 2,
+    "bull_count": 4,
     "bear_count": 0,
-    "neutral_count": 4,
+    "neutral_count": 5,
     "net_sentiment_ratio": 1.0,
     "soxl_perf": "非交易日 / 尚未收盤"
    },
    {
     "date": "2026-12-18",
     "bull_count": 56,
-    "bear_count": 54,
-    "neutral_count": 127,
-    "net_sentiment_ratio": 0.02,
+    "bear_count": 53,
+    "neutral_count": 129,
+    "net_sentiment_ratio": 0.03,
     "soxl_perf": "非交易日 / 尚未收盤"
    },
    {
     "date": "2026-12-17",
-    "bull_count": 53,
-    "bear_count": 31,
-    "neutral_count": 89,
-    "net_sentiment_ratio": 0.26,
+    "bull_count": 55,
+    "bear_count": 33,
+    "neutral_count": 90,
+    "net_sentiment_ratio": 0.25,
     "soxl_perf": "$45.10 (+25.42%)"
    },
    {
     "date": "2026-12-16",
     "bull_count": 37,
     "bear_count": 12,
-    "neutral_count": 59,
+    "neutral_count": 58,
     "net_sentiment_ratio": 0.51,
     "soxl_perf": "$35.96 (+19.31%)"
    },
@@ -3225,16 +3225,16 @@
     "date": "2026-12-15",
     "bull_count": 3,
     "bear_count": 23,
-    "neutral_count": 31,
+    "neutral_count": 32,
     "net_sentiment_ratio": -0.77,
     "soxl_perf": "$30.14 (-1.86%)"
    },
    {
     "date": "2026-12-14",
     "bull_count": 6,
-    "bear_count": 14,
+    "bear_count": 13,
     "neutral_count": 21,
-    "net_sentiment_ratio": -0.4,
+    "net_sentiment_ratio": -0.37,
     "soxl_perf": "$30.71 (-8.95%)"
    },
    {
@@ -3247,6 +3247,13 @@
    }
   ],
   "top_bull": [
+   {
+    "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
+    "publisher": "Barron's",
+    "tag": "個股動能/買盤利多",
+    "time_utc": "00:49",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX3FmZHJHYjd1OVBLNzlFYTJsa2txWHFjclNKMld2NXlWRHV5LVRydG9waWx4TDFaczh2QzRiTDE5cEJnX29XODhoRGdrWnYzLWJybEVXLWFFSnpqUzlWSVNFd1FNNl85bkVHN3NBeW96dUoyYUo2QWF3SElWZnM2QWVsMA?oc=5"
+   },
    {
     "title": "Stocks Finish Sharply Higher on AI Exuberance",
     "publisher": "Nasdaq",
@@ -3262,6 +3269,13 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5"
    },
    {
+    "title": "US stocks close higher for third day but Micron weighs on chip rally",
+    "publisher": "The Business Times",
+    "tag": "個股動能/買盤利多",
+    "time_utc": "00:19",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOWEtdlpGclBkSmJ0Uk84ZFhsVXhUbjBIdXFaS25OQnpseVlEMnRodDBOSnlaZGFpN0I0WXFLYm4wUHNWTkwtUjduTVhUQXhUX3RZTGtQZk5vOElNenJ3eEhLWHl5dGtiLWotSERsdmNLRmJZNzNfTUtWYzBUWk1Fci01RkZjN2lCWHlZUTBOb0N6SmpmMXg3TXU4VjRuYTQxQnFLa1cxRHh2dDNjODZHZktzU3pzVEtPLWNqejFoOEx3TWlCVVYtTmlhWVlWYTVx?oc=5"
+   },
+   {
     "title": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
     "publisher": "Nasdaq",
     "tag": "個股動能/買盤利多",
@@ -3274,20 +3288,6 @@
     "tag": "個股動能/買盤利多",
     "time_utc": "22:33",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHRDbWVmVF9BZW53dlpLak1yQzF6N2VqV0dPSmN0cWw1OWg2MGhGd0I3YlFvQmJ3ZHA1MHByUTdRbHJVTDRVSHJzNFdOeFYzV1NTdEVfeUNwQlRyVmxBSW5VRnZxWUd0UUVOOHNiNFA1Tk4wZUpnanpPQVg3dzNTZ3p3aG5jVHJMeEJmeGUwa0lJU3lrWkRlZ1ptLVVmVTBkb3BYc1h2dlk1M19UdW5TY0Z5TmV4MTg?oc=5"
-   },
-   {
-    "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
-    "publisher": "The Motley Fool",
-    "tag": "個股動能/買盤利多",
-    "time_utc": "21:55",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc1VKSkN6LTdiaERFUW03czlCTG0zS3ZGTG5kazF2TklLWkxaQ0cxTUN6U0poMWJUMDFmWGdVc2tUTU5LNko0VC1WYkhvU1hoVHlWY0hSNm5jUVlnRGRNaHk3M0dHemxQUG51ZUo5TnpVNUhIdFFpcWR6X0h0c3h3d2xIS19VY2ZGM2FGaF9fWXdxMUtwcWpZX0NJTV9zM0hWOEFfQTRNSHJQcTNXNXRRb1lXY05VZ21palVZRldvYXk1OFBETFJwUHJzTzF2eHJXZUpF?oc=5"
-   },
-   {
-    "title": "US Stocks Surge for Third Day as Confidence in AI Trade Returns",
-    "publisher": "Bloomberg",
-    "tag": "個股動能/買盤利多",
-    "time_utc": "21:41",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjNILVVMTGVRQkRYaV9pcHRlMndjMlEtUEduRlpNMUJwdDd3TlUwQVBkZGhsSEdCcGxhMjZLZjJLUVZEdXItRlRiNHJEY2dZV05hRkhpZ1l2bnZMb0x4a1JVZzBsUnQ0YmxOME5BSHdrRlE2N2R2bmRKQVl6RDQtaTVsZVlrb19RRHc0eU9URGpSOVBGNVRZd3NVUWN1bGxJN05WS3J4ek5Cc3BfSXBkdS13?oc=5"
    }
   ],
   "top_bear": [
@@ -3391,10 +3391,10 @@
   }
  },
  "quotes": {
-  "fetched_at_tpe": "2026-12-19 08:46 台北",
-  "fetched_at_et": "2026-12-18 19:46 ET",
+  "fetched_at_tpe": "2026-12-19 09:05 台北",
+  "fetched_at_et": "2026-12-18 20:05 ET",
   "market_status": "Global Trading Session",
-  "one_liner": "SOXL $45.27（+0.38%），盤後 $45.75（+1.06%）｜市場狀態 Global Trading Session",
+  "one_liner": "SOXL $45.27（+0.38%），盤後 $45.50（+0.51%）｜市場狀態 Global Trading Session",
   "vix_term_ratio": null,
   "rows": [
    {
@@ -3402,48 +3402,48 @@
     "label": "SOXL 三倍做多半導體",
     "last": 45.27,
     "change_pct": 0.38,
-    "ext_last": 45.7497,
-    "ext_change_pct": 1.06
+    "ext_last": 45.5,
+    "ext_change_pct": 0.51
    },
    {
     "symbol": "SOXS",
     "label": "SOXS 三倍做空半導體",
     "last": 32.47,
     "change_pct": 0.56,
-    "ext_last": 32.0994,
-    "ext_change_pct": -1.14
+    "ext_last": 32.3479,
+    "ext_change_pct": -0.38
    },
    {
     "symbol": "SOXX",
     "label": "SOXX 費半 ETF",
     "last": 148.74,
     "change_pct": -0.03,
-    "ext_last": 149.05,
-    "ext_change_pct": 0.21
+    "ext_last": 148.75,
+    "ext_change_pct": 0.01
    },
    {
     "symbol": "SPY",
     "label": "S&P 500",
     "last": 727.39,
     "change_pct": 1.48,
-    "ext_last": 728.5,
-    "ext_change_pct": 0.15
+    "ext_last": 728.3915,
+    "ext_change_pct": 0.14
    },
    {
     "symbol": "QQQ",
     "label": "Nasdaq 100",
     "last": 677.9,
     "change_pct": 1.57,
-    "ext_last": 679.8516,
-    "ext_change_pct": 0.29
+    "ext_last": 678.86,
+    "ext_change_pct": 0.14
    },
    {
     "symbol": "NVDA",
     "label": "Nvidia",
     "last": 141.22,
     "change_pct": 2.5,
-    "ext_last": 141.7475,
-    "ext_change_pct": 0.37
+    "ext_last": 141.7628,
+    "ext_change_pct": 0.38
    },
    {
     "symbol": "AVGO",
@@ -3458,32 +3458,32 @@
     "label": "AMD",
     "last": 512.84,
     "change_pct": 1.12,
-    "ext_last": 514.6,
-    "ext_change_pct": 0.34
+    "ext_last": 514.8,
+    "ext_change_pct": 0.38
    },
    {
     "symbol": "MU",
     "label": "Micron",
     "last": 806.37,
     "change_pct": -6.22,
-    "ext_last": 805.25,
-    "ext_change_pct": -0.14
+    "ext_last": 804.0,
+    "ext_change_pct": -0.29
    },
    {
     "symbol": "TSM",
     "label": "TSMC ADR",
     "last": 355.06,
     "change_pct": -0.56,
-    "ext_last": 357.4,
-    "ext_change_pct": 0.66
+    "ext_last": 357.4709,
+    "ext_change_pct": 0.68
    },
    {
     "symbol": "AMAT",
     "label": "Applied Materials",
     "last": 328.26,
     "change_pct": 0.52,
-    "ext_last": 328.5,
-    "ext_change_pct": 0.07
+    "ext_last": 329.0,
+    "ext_change_pct": 0.23
    },
    {
     "symbol": "LRCX",
