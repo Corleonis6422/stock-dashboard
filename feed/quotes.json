@@ -1,8 +1,8 @@
 {
- "fetched_at_tpe": "2026-12-19 09:05 台北",
- "fetched_at_et": "2026-12-18 20:05 ET",
+ "fetched_at_tpe": "2026-12-19 09:16 台北",
+ "fetched_at_et": "2026-12-18 20:16 ET",
  "market_status": "Global Trading Session",
- "one_liner": "SOXL $45.27（+0.38%），盤後 $45.50（+0.51%）｜市場狀態 Global Trading Session",
+ "one_liner": "SOXL $45.27（+0.38%），盤後 $45.42（+0.33%）｜市場狀態 Global Trading Session",
  "vix_term_ratio": null,
  "rows": [
   {
@@ -10,64 +10,64 @@
    "label": "SOXL 三倍做多半導體",
    "last": 45.27,
    "change_pct": 0.38,
-   "ext_last": 45.5,
-   "ext_change_pct": 0.51
+   "ext_last": 45.42,
+   "ext_change_pct": 0.33
   },
   {
    "symbol": "SOXS",
    "label": "SOXS 三倍做空半導體",
    "last": 32.47,
    "change_pct": 0.56,
-   "ext_last": 32.3479,
-   "ext_change_pct": -0.38
+   "ext_last": 32.3,
+   "ext_change_pct": -0.52
   },
   {
    "symbol": "SOXX",
    "label": "SOXX 費半 ETF",
    "last": 148.74,
    "change_pct": -0.03,
-   "ext_last": 148.75,
-   "ext_change_pct": 0.01
+   "ext_last": 148.9336,
+   "ext_change_pct": 0.13
   },
   {
    "symbol": "SPY",
    "label": "S&P 500",
    "last": 727.39,
    "change_pct": 1.48,
-   "ext_last": 728.3915,
-   "ext_change_pct": 0.14
+   "ext_last": 728.2985,
+   "ext_change_pct": 0.12
   },
   {
    "symbol": "QQQ",
    "label": "Nasdaq 100",
    "last": 677.9,
    "change_pct": 1.57,
-   "ext_last": 678.86,
-   "ext_change_pct": 0.14
+   "ext_last": 679.47,
+   "ext_change_pct": 0.23
   },
   {
    "symbol": "NVDA",
    "label": "Nvidia",
    "last": 141.22,
    "change_pct": 2.5,
-   "ext_last": 141.7628,
-   "ext_change_pct": 0.38
+   "ext_last": 141.63,
+   "ext_change_pct": 0.29
   },
   {
    "symbol": "AVGO",
    "label": "Broadcom",
    "last": 391.05,
    "change_pct": 0.51,
-   "ext_last": 391.4,
-   "ext_change_pct": 0.09
+   "ext_last": 390.8343,
+   "ext_change_pct": -0.06
   },
   {
    "symbol": "AMD",
    "label": "AMD",
    "last": 512.84,
    "change_pct": 1.12,
-   "ext_last": 514.8,
-   "ext_change_pct": 0.38
+   "ext_last": 513.79,
+   "ext_change_pct": 0.19
   },
   {
    "symbol": "MU",
@@ -82,8 +82,8 @@
    "label": "TSMC ADR",
    "last": 355.06,
    "change_pct": -0.56,
-   "ext_last": 357.4709,
-   "ext_change_pct": 0.68
+   "ext_last": 357.6,
+   "ext_change_pct": 0.72
   },
   {
    "symbol": "AMAT",
@@ -98,8 +98,8 @@
    "label": "Lam Research",
    "last": 197.18,
    "change_pct": -1.24,
-   "ext_last": 196.0,
-   "ext_change_pct": -0.6
+   "ext_last": 195.8,
+   "ext_change_pct": -0.7
   }
  ]
 }
