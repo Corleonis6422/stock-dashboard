@@ -1,12 +1,12 @@
 # 09 市場儀表板：能不能加碼、宏觀、費半、大戶、Put/Call、崩跌指數
 
-> 資料日 data_as_of **2026-12-21**（美股交易日）· 產生 2026-12-22 02:47:44 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-21**（美股交易日）· 產生 2026-12-23 01:32:31 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 六個最常被問的問題，每個一格：讀數、燈號、一句話、細節、數字來源欄位。全部由 `data/latest.json` 既有欄位推導；燈號規則在 `soxl_quant/dashboard.py`。
 
 ## 一行版
 
-加碼：🟡 先不加碼｜宏觀：🔴 偏空，有旗標｜費半：🟡 年線下方反彈 +20%/20日｜大戶：⚪ 資料不足｜P/C：🟡 SOXL None，個股第 8 百分位（自滿）｜崩跌：🟢 29/100 低
+加碼：🟡 先不加碼｜宏觀：🔴 偏空，有旗標｜費半：🟡 年線下方反彈 +20%/20日｜大戶：⚪ 資料不足｜P/C：🟢 SOXL None，個股第 28 百分位｜崩跌：🟢 28/100 低
 
 ## 六個儀表
 
@@ -19,7 +19,7 @@
 
 ### 🔴 現在的宏觀消息：偏空，有旗標
 
-- 讀數：偏空｜🏛️ Trump announces 100% tariff on US anthracite coal imports on national security grounds（Reuters）
+- 讀數：偏空｜🏛️ Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap（Bloomberg.com）
 - 一句話：關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。
 - 細節：10Y 5.020%（+4.0 bps）；油 $59.38（+0.47%）；VIX 17.00（-2.24%）；美元 29.69（-2.62%）
 - 注意：時事是關鍵字規則分類（非 LLM）；宏觀數字為前一交易日收盤
@@ -38,16 +38,16 @@
 - 一句話：CBOE 選擇權鏈沒有大單資料。
 - 來源欄位：`options.whale`
 
-### 🟡 Put/Call：SOXL None，個股第 8 百分位（自滿）
+### 🟢 Put/Call：SOXL None，個股第 28 百分位
 
-- 讀數：SOXL 成交 None（n/a）｜全市場個股 0.52（1 年第 8 百分位）
-- 一句話：自滿區：期權市場偏樂觀，對 3 倍槓桿不是好事。P/C 越低代表買 Put 避險越少。
-- 細節：SOXL 未平倉 P/C None；全市場總 P/C 0.74（偏樂觀 (＜0.75)）；個股 P/C 讀法 自滿/追多 (＜0.55)
+- 讀數：SOXL 成交 None（n/a）｜全市場個股 0.57（1 年第 28 百分位）
+- 一句話：中性區：期權市場沒有極端恐慌，也沒有自滿。P/C 越高代表買 Put 避險越多。
+- 細節：SOXL 未平倉 P/C None；全市場總 P/C 0.76（中性 (0.75-0.9)）；個股 P/C 讀法 中性 (0.55-0.70)
 - 來源欄位：`options.pc_vol_ratio`、`options.pc_oi_ratio`、`sentiment.market_put_call.equity_pc`、`sentiment.market_put_call.equity_pc_percentile`、`sentiment.market_put_call.total_pc`
 
-### 🟢 崩跌指數：29/100 低
+### 🟢 崩跌指數：28/100 低
 
-- 讀數：29 / 100（低）
+- 讀數：28 / 100（低）
 - 一句話：分數低不代表安全：價已在年線下，這個分數量的是「壓力持續度」，不是新頂部前兆。
 - 細節：成立中的症狀：拋物線噴出：20 日漲幅 ＞20%~60%、短線過熱：價格高於 20 日均線 ＞8%~20%；分數 ≥ 80 的歷史命中率 11.3%（基準 9.0%）；低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆
 - 來源欄位：`crash_risk.score`、`crash_risk.zone`、`crash_risk.active_signals`、`crash_risk.event_study`
@@ -61,19 +61,19 @@
 | 技術趨勢 | 26 | -1.00 | **D-** |
 | 廣度 | 10 | +1.40 | **A** |
 | 宏觀 | 10 | -0.40 | **D** |
-| 情緒 | 15 | +0.20 | **C+** |
-| 消息 | 6 | +1.00 | **A** |
+| 情緒 | 15 | +0.40 | **B** |
+| 消息 | 6 | -2.00 | **F** |
 
-- 總評 **C**（綜合分 -0.02）。對照表：A+ ≥ +1.5、A ≥ +1.0、B+ ≥ +0.6、B ≥ +0.3、C+ ≥ +0.1、C ≥ −0.1、C− ≥ −0.3、D ≥ −0.6、D− ≥ −1.0、F < −1.0。
+- 總評 **C-**（綜合分 -0.18）。對照表：A+ ≥ +1.5、A ≥ +1.0、B+ ≥ +0.6、B ≥ +0.3、C+ ≥ +0.1、C ≥ −0.1、C− ≥ −0.3、D ≥ −0.6、D− ≥ −1.0、F < −1.0。
 - 這不是 Seeking Alpha 的量化評級；只是用同樣的字母等級呈現本 repo 的 24 因子評分表，讓看慣 SA 的人一眼看懂。
 
 ## 四個聲音（借 Seeking Alpha 的 Ratings Summary 寫法）
 
 | 聲音 | 讀數 | 方向 |
 |---|---|---|
-| 量化評級（24 因子） | 中立 / 觀望（綜合 -0.02） | 🟡 中性 |
+| 量化評級（24 因子） | 中立 / 觀望（綜合 -0.18） | 🟡 中性 |
 | 訊號驗證（10 年回測） | 沒有驗證過的買點（不開新倉） | 🟡 中性 |
-| 時事 / 宏觀（36 小時） | 偏空（淨影響 -0.6） | 🔴 空 |
+| 時事 / 宏觀（36 小時） | 偏空（淨影響 -0.76） | 🔴 空 |
 | 費半趨勢（SOXX） | 年線下方反彈 | 🟡 中性 |
 
 - **四個聲音：1 空 / 3 中性 / 0 多 → 沒有任何多方聲音：不加碼、不開新倉**
@@ -95,14 +95,14 @@
 
 | 方向 | 標的・類型・時間 | 標題 |
 |---|---|---|
-| 中性 | NVDA・新聞・12/22 06:53 | [U.S. House approves legislation to restrict AI chip exports - CNBC](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 利空 | NVDA・分析・12/22 04:58 | [Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade](https://seekingalpha.com/article/4979514-nvidia-the-selloff-of-a-lifetime-the-opportunity-of-a-decade?source=feed_symbol_NVDA) |
-| 中性 | NVDA・新聞・12/22 02:53 | [Nvidia's Huang tells staff, 'I let you down', vows tighter controls: report](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 中性 | SOXX・分析・12/21 21:40 | [A Major Market Reversal Just Happened: My Big Bet For 2027](https://seekingalpha.com/article/4979409-a-major-market-reversal-just-happened-my-big-bet-for-2027?source=feed_symbol_SOXX) |
-| 中性 | NVDA・新聞・12/21 21:32 | [AI giants recruit energy specialists as data centers strain power supply](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 中性 | NVDA・新聞・12/21 20:05 | [Nvidia activist investors file proposals targeting board accountability: report](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 中性 | NVDA・新聞・12/21 06:05 | [SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model?](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
-| 中性 | NVDA・新聞・12/21 00:59 | [Microsoft’s Nadella warns AI cyberattacks threaten to impose ‘permanent tax’ on global economy](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 利空 | NVDA・新聞・12/23 05:53 | [Nvidia chips found in Iranian drones, demonstrating extent of smuggling: report](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 中性 | NVDA・分析・12/23 04:02 | [Nvidia: Forget About The P/E](https://seekingalpha.com/article/4979778-nvidia-forget-about-the-pe?source=feed_symbol_NVDA) |
+| 中性 | SOXX・分析・12/23 02:00 | [Chip Export Bill: The Market Is Wrong To Sell All Chip Stocks Equally](https://seekingalpha.com/article/4979751-chip-export-bill-market-is-wrong-to-sell-all-chip-stocks-equally?source=feed_symbol_SOXX) |
+| 中性 | NVDA・新聞・12/23 01:31 | [Nvidia rating lowered to 'AA-' due to management and governance risk: S&P](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 中性 | NVDA・新聞・12/23 00:50 | [Ming-Chi Kuo flags stock market risk as chip export bill heads to Trump](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 中性 | NVDA・新聞・12/23 00:39 | [Nvidia's Huang signals shift from selling AI chips to renting them out](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 中性 | NVDA・新聞・12/22 22:42 | [US export controls act places rare earth minerals at risk: Ives](https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA) |
+| 中性 | SOXL・新聞・12/22 22:08 | [Citi turns defensive on semiconductors as cycle enters late innings](https://seekingalpha.com/symbol/SOXL/news?source=feed_symbol_SOXL) |
 
 - 「新聞」= Seeking Alpha 新聞台；「分析」= 投稿作者的意見文章，方向只依標題關鍵字判斷。來源：Seeking Alpha 公開 RSS（個股 combined feed、Wall Street Breakfast、Market Outlook、Macro View）。
 

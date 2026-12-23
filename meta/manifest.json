@@ -2,9 +2,9 @@
  "pack": "soxl-quant-meta-pack/1",
  "schema": "soxl-quant-brief/2",
  "data_as_of": "2026-12-21",
- "generated_at": "2026-12-22 02:47:44",
+ "generated_at": "2026-12-23 01:32:31",
  "generated_at_tz": "Asia/Taipei",
- "built_at": "2026-12-22 02:47:56",
+ "built_at": "2026-12-23 01:32:42",
  "base_url": "https://corleonis6422.github.io/stock-dashboard/meta/",
  "read_order": [
   "06_rules_for_agents.md",
@@ -25,7 +25,7 @@
   },
   {
    "name": "01_brief_today.md",
-   "bytes": 13267,
+   "bytes": 13166,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/01_brief_today.md"
   },
   {
@@ -35,7 +35,7 @@
   },
   {
    "name": "03_signals.md",
-   "bytes": 11078,
+   "bytes": 11081,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/03_signals.md"
   },
   {
@@ -50,7 +50,7 @@
   },
   {
    "name": "06_rules_for_agents.md",
-   "bytes": 6136,
+   "bytes": 6164,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/06_rules_for_agents.md"
   },
   {
@@ -60,12 +60,12 @@
   },
   {
    "name": "08_today_news.md",
-   "bytes": 9315,
+   "bytes": 9464,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/08_today_news.md"
   },
   {
    "name": "09_market_dashboard.md",
-   "bytes": 8574,
+   "bytes": 8432,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/09_market_dashboard.md"
   },
   {
@@ -95,7 +95,7 @@
   },
   {
    "name": "data/latest.json",
-   "bytes": 106627,
+   "bytes": 106873,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/data/latest.json"
   },
   {
@@ -105,11 +105,11 @@
   },
   {
    "name": "data/signals.json",
-   "bytes": 11394,
+   "bytes": 11396,
    "url": "https://corleonis6422.github.io/stock-dashboard/meta/data/signals.json"
   }
  ],
- "total_bytes": 221862,
+ "total_bytes": 222047,
  "verdict": "觀望 / 持有不加碼",
  "plan_side": "no_trade",
  "disclaimer": "本簡報由公開資料自動計算，僅供研究參考，不構成投資建議；SOXL 為三倍槓桿 ETF，單日波動可達 ±15%，請自行評估風險。"
