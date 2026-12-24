@@ -1,0 +1,3759 @@
+{
+ "schema": "soxl-quant-brief/2",
+ "generated_at": "2026-12-24 02:19:19",
+ "generated_at_tz": "Asia/Taipei",
+ "data_as_of": "2026-12-23",
+ "data_as_of_zh": "12/23（三）",
+ "data_status": {
+  "label": "官方日線",
+  "provisional": false,
+  "final": true,
+  "note": ""
+ },
+ "warnings": [
+  "options: HTTP Error 403: Forbidden"
+ ],
+ "verdict": {
+  "label": "觀望 / 持有不加碼",
+  "emoji": "🟡",
+  "color": "neutral",
+  "rating_5": 3,
+  "rating_label": "中立 / 觀望",
+  "composite": -0.18,
+  "trend_score": -0.15,
+  "contrarian_score": 0.0,
+  "confidence": "低",
+  "agreement_pct": 14.0,
+  "regime": "中性震盪 → 區間操作",
+  "one_liner": "多空訊號打平：不開新倉；已持有者續抱但設好停損。",
+  "headline": "多空拉鋸：區間操作，等待方向表態",
+  "consensus": {
+   "buy_pct": 26.8,
+   "hold_pct": 38.1,
+   "sell_pct": 35.1,
+   "n_buy": 6,
+   "n_hold": 10,
+   "n_sell": 7
+  },
+  "size_pct": 50,
+  "size_note": "多數確認條件成立：先建到 50%，站穩後再加",
+  "checklist": "7/8",
+  "checklist_verdict": "✅ 條件充分：可開始分批建立趨勢部位",
+  "tldr": [
+   "🟡 結論：觀望 / 持有不加碼（綜合 -0.18，35% 權重偏空 / 38% 中性 / 27% 偏多，信心低）。",
+   "最大空方理由：均線結構 (20 / 50 / 200MA)（空頭排列 (Bearish Alignment) | 距 20MA +5.7% / 50MA -31.2% / 200MA -66.9%）；最大多方理由：資金流 CMF(20) / OBV / MFI(14)（CMF +0.274 | OBV 多 | MFI 51）。",
+   "計畫：守 $39.29、看 $40.22 → $44.43；10 日內反彈 ≥10% 機率 42%、續跌 ≥10% 機率 21%（歷史同類情境）。"
+  ],
+  "q_no_position": "⏸ 先別急。等價格站回 20 日均線 $37.89 或檢核表 ≥6 項成立再分批進場；想先佈局也只用 ≤50%。",
+  "q_holder": "✋ 續抱但不加碼；停損設在 $39.29，站回 $40.22 之前不要有「回本就好」的期待。",
+  "q_when": "最先要看到這幾件事：5 日上漲/下跌量能比 > 1（目前 20D U/D 0.96x）。目前 7/8 項成立。"
+ },
+ "price": {
+  "close": 40.05,
+  "open": 36.51,
+  "high": 40.48,
+  "low": 36.1,
+  "volume": 185915900,
+  "ret_1d": 4.98,
+  "ret_5d": 11.37,
+  "ret_20d": 22.85,
+  "ret_60d": -72.76,
+  "high_52w": 302.0,
+  "low_52w": 24.61,
+  "drawdown_52w_pct": -86.7,
+  "rvol20": 0.66,
+  "atr_pct": 18.36,
+  "realized_vol_20d_pct": 195.0,
+  "consec_down_days": 0
+ },
+ "levels": {
+  "sma20": 37.89,
+  "sma50": 58.18,
+  "sma200": 121.05,
+  "ema5": 40.22,
+  "ema10": 39.29,
+  "dist_sma20_pct": 5.7,
+  "dist_sma50_pct": -31.2,
+  "dist_sma200_pct": -66.9,
+  "ma_structure": "空頭排列 (Bearish Alignment)",
+  "pivot": {
+   "p": 38.88,
+   "r1": 41.65,
+   "s1": 37.27,
+   "r2": 43.26,
+   "s2": 34.5
+  },
+  "fib": {
+   "fib_236": 44.43,
+   "fib_382": 56.69,
+   "fib_500": 66.6,
+   "fib_618": 76.51,
+   "fib_786": 90.63
+  },
+  "swing": {
+   "kind": "down",
+   "low_price": 24.605,
+   "low_date": "2026-11-25",
+   "high_price": 108.6,
+   "high_date": "2026-10-28"
+  },
+  "bollinger": {
+   "upper": 48.85,
+   "mid": 37.89,
+   "lower": 26.92,
+   "pct_b": 0.6
+  },
+  "volume_profile": {
+   "poc": 29.76,
+   "vah": 107.07,
+   "val": 24.61
+  },
+  "ladder": [
+   {
+    "price": 66.6,
+    "label": "Fib 50% 反彈位",
+    "kind": "res",
+    "note": "反彈中線關卡"
+   },
+   {
+    "price": 58.18,
+    "label": "50MA 季線",
+    "kind": "res",
+    "note": "中期趨勢線"
+   },
+   {
+    "price": 56.69,
+    "label": "Fib 38.2% 反彈位",
+    "kind": "res",
+    "note": "反彈第二道關卡（收復才算像樣反彈）"
+   },
+   {
+    "price": 45.73,
+    "label": "近 10 日最高",
+    "kind": "res",
+    "note": "短線反彈第一道關卡"
+   },
+   {
+    "price": 44.43,
+    "label": "Fib 23.6% 反彈位",
+    "kind": "res",
+    "note": "反彈第一道技術關卡"
+   },
+   {
+    "price": 40.22,
+    "label": "EMA5",
+    "kind": "res",
+    "note": "極短線均線（5 日）"
+   },
+   {
+    "price": 40.05,
+    "label": "現價",
+    "kind": "cur",
+    "note": "2026-12-23 收盤"
+   },
+   {
+    "price": 39.29,
+    "label": "EMA10",
+    "kind": "sup",
+    "note": "短線均線（10 日）"
+   },
+   {
+    "price": 37.89,
+    "label": "20MA 月線",
+    "kind": "sup",
+    "note": "多空停損線：站回才算止跌"
+   },
+   {
+    "price": 36.92,
+    "label": "20D VWAP",
+    "kind": "sup",
+    "note": "近 20 日平均成本（套牢盤）"
+   },
+   {
+    "price": 30.12,
+    "label": "近 10 日最低 / VPVR POC 籌碼峰",
+    "kind": "sup",
+    "note": "跌破 = 續跌確認"
+   },
+   {
+    "price": 26.92,
+    "label": "布林下軌",
+    "kind": "sup",
+    "note": "統計上的超跌邊界（2σ）"
+   }
+  ]
+ },
+ "technicals": {
+  "rsi14": 46.1,
+  "rsi6": 52.2,
+  "macd": -4.98,
+  "macd_signal": -7.63,
+  "macd_hist": 2.65,
+  "k9": 65.3,
+  "d9": 60.1,
+  "j9": 75.7,
+  "adx14": 22.4,
+  "pdi14": 23.9,
+  "ndi14": 27.2,
+  "cci20": 21.5,
+  "will_r14": -36.4,
+  "mfi14": 51.3,
+  "cmf20": 0.274,
+  "obv_bullish": true,
+  "supertrend": 48.6,
+  "supertrend_bull": false,
+  "sar": 46.55,
+  "ichimoku": {
+   "tenkan": 37.92,
+   "kijun": 40.48,
+   "cloud_top": 105.21,
+   "cloud_bot": 72.75
+  },
+  "up_down_vol_ratio_20d": 0.96,
+  "tech_avg_score": -0.45,
+  "table": [
+   {
+    "group": "均線系統",
+    "name": "均線結構 (SMA 20/50/200, EMA 5/10)",
+    "reading": "20MA $37.89 | 50MA $58.18 | 200MA $121.05",
+    "score": -2,
+    "signal": "空頭排列 (Bearish Alignment)"
+   },
+   {
+    "group": "趨勢指標",
+    "name": "MACD (12, 26, 9)",
+    "reading": "DIF -4.98 | DEA -7.63 | Hist +2.65",
+    "score": 0,
+    "signal": "零軸下金叉反彈"
+   },
+   {
+    "group": "擺盪指標",
+    "name": "KD / KDJ (9, 3, 3)",
+    "reading": "K=65.3 | D=60.1 | J=75.7 (RSV 63.6)",
+    "score": 1,
+    "signal": "K > D 偏多"
+   },
+   {
+    "group": "擺盪指標",
+    "name": "慢速 KD (14, 3, 3)",
+    "reading": "Slow K=59.3 | Slow D=54.8",
+    "score": 0,
+    "signal": "中軸區"
+   },
+   {
+    "group": "動能指標",
+    "name": "多週期 RSI (6/14/24) & StochRSI",
+    "reading": "RSI6=52.2 | RSI14=46.1 | RSI24=43.1 | StochRSI=72",
+    "score": -1,
+    "signal": "中空偏弱 (<50)"
+   },
+   {
+    "group": "趨向指標",
+    "name": "ADX / DMI (14)",
+    "reading": "ADX=22.5 | +DI=23.8 | -DI=27.3",
+    "score": 0,
+    "signal": "空方略佔優 (趨勢弱)"
+   },
+   {
+    "group": "趨勢追蹤",
+    "name": "Supertrend (10, 3) & Parabolic SAR",
+    "reading": "ST $48.60 (空) | SAR $46.55",
+    "score": -1,
+    "signal": "空頭壓制 (價在線下)"
+   },
+   {
+    "group": "雲圖指標",
+    "name": "一目均衡表 (9, 26, 52)",
+    "reading": "轉換線 $37.92 | 基準線 $40.48 | 雲帶 $72.75~$105.21",
+    "score": -2,
+    "signal": "雲下空頭"
+   },
+   {
+    "group": "通道指標",
+    "name": "布林通道 (20, 2)",
+    "reading": "上軌 $48.85 | 中軌 $37.89 | 下軌 $26.92 | %B=0.60",
+    "score": 1,
+    "signal": "中軌上方偏多"
+   },
+   {
+    "group": "黃金分割",
+    "name": "斐波那契反彈 ($108.60 2026-10-28 → $24.61 2026-11-25)",
+    "reading": "382%=$56.69 | 500%=$66.60 | 618%=$76.51",
+    "score": -2,
+    "signal": "弱勢反彈 (<23.6%)"
+   },
+   {
+    "group": "擺盪指標",
+    "name": "Williams %R (14) / CCI (20) / ROC (12)",
+    "reading": "%R=-36.4 | CCI=+21.5 | ROC12=+20.1%",
+    "score": 1,
+    "signal": "中性"
+   }
+  ]
+ },
+ "options": {
+  "chain_timestamp": null,
+  "cboe_spot": 40.05,
+  "total_contracts": 0,
+  "pc_vol_ratio": null,
+  "pc_oi_ratio": null,
+  "cp_prem_ratio": null,
+  "net_gex_m": 0.0,
+  "gamma_flip": null,
+  "call_wall": null,
+  "call_wall_oi": null,
+  "put_wall": null,
+  "put_wall_oi": null,
+  "near_max_pain": null,
+  "monthly_max_pain": null,
+  "monthly_expiration": null,
+  "iv30_pct": null,
+  "iv30_change": null,
+  "iv_skew_25d": null,
+  "expected_move": {
+   "weekly": null,
+   "monthly": null,
+   "quarterly": null
+  },
+  "whale": {
+   "whale_count": null,
+   "whale_call_prem_m": null,
+   "whale_put_prem_m": null,
+   "whale_net_score": null,
+   "whale_bull_prem_m": null,
+   "whale_bear_prem_m": null,
+   "retail_cp_ratio": null
+  },
+  "nearest_expirations": []
+ },
+ "sentiment": {
+  "fear_greed": {
+   "score": 48.7,
+   "rating": "neutral",
+   "rating_zh": "中性 Neutral",
+   "previous_close": 44.1,
+   "week_ago": 28.2,
+   "month_ago": 14.9
+  },
+  "vix": {
+   "date": "2026-12-22",
+   "vix": 17.35,
+   "vix9d": 12.75,
+   "vix3m": 19.16,
+   "vix6m": 21.53,
+   "vvix": 81.53,
+   "skew": 152.34,
+   "ratio_vix_3m": 0.906,
+   "term_state": "contango",
+   "term_zh": "正價差 (遠月 > 近月)：常態、風險偏好穩定",
+   "vix_regime": "溫和警戒 (16-20)",
+   "vvix_regime": "平穩 (<95)",
+   "skew_regime": "極高尾部風險定價 (>150)",
+   "vix_percentile_1y": 46.0,
+   "vix_5d_chg_pct": -31.7
+  },
+  "market_put_call": {
+   "date": "2026-12-22",
+   "total_pc": 0.89,
+   "equity_pc": 0.57,
+   "index_pc": 1.04,
+   "equity_pc_percentile": 29.0,
+   "equity_read": "中性 (0.55-0.70)",
+   "total_read": "中性 (0.75-0.9)"
+  },
+  "flows": {
+   "date": "2026-12-23",
+   "soxl_dollar_vol_m": 7445.9,
+   "soxs_dollar_vol_m": 3509.5,
+   "ratio": 2.12
+  },
+  "pulse": {
+   "score": 60.0,
+   "rating_zh": "貪婪 Greed"
+  },
+  "cross_asset": [
+   {
+    "symbol": "HYG",
+    "label": "HYG 高收益債 (風險偏好)",
+    "last": 76.2,
+    "chg_5d_pct": 0.16,
+    "chg_20d_pct": -0.3,
+    "percentile_1y": 4.0
+   },
+   {
+    "symbol": "TLT",
+    "label": "TLT 20年期美債 (避險)",
+    "last": 79.89,
+    "chg_5d_pct": -2.14,
+    "chg_20d_pct": -1.96,
+    "percentile_1y": 10.0
+   },
+   {
+    "symbol": "DX-Y.NYB",
+    "label": "美元指數 (UUP ETF 代理)",
+    "last": 29.75,
+    "chg_5d_pct": -2.46,
+    "chg_20d_pct": 0.4,
+    "percentile_1y": 94.0
+   },
+   {
+    "symbol": "HG=F",
+    "label": "銅 (CPER ETF 代理)",
+    "last": 32.62,
+    "chg_5d_pct": 3.06,
+    "chg_20d_pct": 0.37,
+    "percentile_1y": 4.0
+   },
+   {
+    "symbol": "GC=F",
+    "label": "黃金 (GLD ETF 代理)",
+    "last": 331.31,
+    "chg_5d_pct": -1.13,
+    "chg_20d_pct": 1.8,
+    "percentile_1y": 3.0
+   },
+   {
+    "symbol": "BTC-USD",
+    "label": "比特幣 (IBIT ETF 代理)",
+    "last": 26.67,
+    "chg_5d_pct": 7.71,
+    "chg_20d_pct": -21.0,
+    "percentile_1y": 4.0
+   }
+  ]
+ },
+ "breadth": {
+  "above_sma20_pct": 75.0,
+  "above_sma50_pct": 37.5,
+  "above_sma200_pct": 31.2,
+  "oversold_pct": 0.0,
+  "weighted_ret_1d": 1.81,
+  "weighted_ret_5d": 5.14,
+  "weighted_ret_20d": 10.43,
+  "avg_rsi14": 50.9,
+  "constituents": [
+   {
+    "ticker": "NVDA",
+    "weight": 10.2,
+    "close": 140.81,
+    "ret_1d": 4.36,
+    "ret_5d": 14.22,
+    "ret_20d": -9.38,
+    "rsi14": 46.7,
+    "above_sma20": true,
+    "above_sma50": false,
+    "above_sma200": false
+   },
+   {
+    "ticker": "AVGO",
+    "weight": 9.8,
+    "close": 399.65,
+    "ret_1d": 2.75,
+    "ret_5d": 10.8,
+    "ret_20d": 32.74,
+    "rsi14": 66.9,
+    "above_sma20": true,
+    "above_sma50": true,
+    "above_sma200": true
+   },
+   {
+    "ticker": "AMD",
+    "weight": 8.4,
+    "close": 487.62,
+    "ret_1d": 2.52,
+    "ret_5d": 7.3,
+    "ret_20d": 17.99,
+    "rsi14": 53.1,
+    "above_sma20": true,
+    "above_sma50": true,
+    "above_sma200": true
+   },
+   {
+    "ticker": "MU",
+    "weight": 7.6,
+    "close": 771.03,
+    "ret_1d": -0.37,
+    "ret_5d": -3.84,
+    "ret_20d": 22.43,
+    "rsi14": 51.1,
+    "above_sma20": true,
+    "above_sma50": false,
+    "above_sma200": false
+   },
+   {
+    "ticker": "QCOM",
+    "weight": 6.8,
+    "close": 164.19,
+    "ret_1d": 1.48,
+    "ret_5d": 4.44,
+    "ret_20d": -0.47,
+    "rsi14": 50.7,
+    "above_sma20": true,
+    "above_sma50": false,
+    "above_sma200": false
+   },
+   {
+    "ticker": "TXN",
+    "weight": 6.5,
+    "close": 293.7,
+    "ret_1d": 0.63,
+    "ret_5d": 7.48,
+    "ret_20d": 13.64,
+    "rsi14": 53.8,
+    "above_sma20": true,
+    "above_sma50": true,
+    "above_sma200": true
+   },
+   {
+    "ticker": "AMAT",
+    "weight": 6.1,
+    "close": 302.12,
+    "ret_1d": 0.73,
+    "ret_5d": -0.91,
+    "ret_20d": -6.68,
+    "rsi14": 42.7,
+    "above_sma20": false,
+    "above_sma50": false,
+    "above_sma200": false
+   },
+   {
+    "ticker": "LRCX",
+    "weight": 5.6,
+    "close": 181.28,
+    "ret_1d": 0.67,
+    "ret_5d": -1.94,
+    "ret_20d": -7.59,
+    "rsi14": 42.5,
+    "above_sma20": false,
+    "above_sma50": false,
+    "above_sma200": false
+   },
+   {
+    "ticker": "KLAC",
+    "weight": 5.2,
+    "close": 140.57,
+    "ret_1d": 1.57,
+    "ret_5d": -0.24,
+    "ret_20d": 5.18,
+    "rsi14": 47.1,
+    "above_sma20": false,
+    "above_sma50": false,
+    "above_sma200": false
+   },
+   {
+    "ticker": "INTC",
+    "weight": 4.8,
+    "close": 58.0,
+    "ret_1d": 1.99,
+    "ret_5d": 8.11,
+    "ret_20d": 5.84,
+    "rsi14": 47.8,
+    "above_sma20": true,
+    "above_sma50": false,
+    "above_sma200": false
+   },
+   {
+    "ticker": "ADI",
+    "weight": 4.6,
+    "close": 362.62,
+    "ret_1d": 1.69,
+    "ret_5d": 6.89,
+    "ret_20d": 15.87,
+    "rsi14": 51.6,
+    "above_sma20": true,
+    "above_sma50": false,
+    "above_sma200": false
+   },
+   {
+    "ticker": "MRVL",
+    "weight": 4.4,
+    "close": 164.58,
+    "ret_1d": 1.89,
+    "ret_5d": 3.41,
+    "ret_20d": 25.09,
+    "rsi14": 51.7,
+    "above_sma20": true,
+    "above_sma50": false,
+    "above_sma200": false
+   },
+   {
+    "ticker": "NXPI",
+    "weight": 4.1,
+    "close": 269.74,
+    "ret_1d": 1.77,
+    "ret_5d": 6.76,
+    "ret_20d": 12.67,
+    "rsi14": 55.4,
+    "above_sma20": true,
+    "above_sma50": true,
+    "above_sma200": true
+   },
+   {
+    "ticker": "MPWR",
+    "weight": 3.8,
+    "close": 1449.62,
+    "ret_1d": 2.21,
+    "ret_5d": 4.84,
+    "ret_20d": 21.8,
+    "rsi14": 54.8,
+    "above_sma20": true,
+    "above_sma50": true,
+    "above_sma200": true
+   },
+   {
+    "ticker": "ON",
+    "weight": 3.5,
+    "close": 69.32,
+    "ret_1d": 1.85,
+    "ret_5d": 7.22,
+    "ret_20d": 12.73,
+    "rsi14": 52.8,
+    "above_sma20": true,
+    "above_sma50": true,
+    "above_sma200": false
+   },
+   {
+    "ticker": "TER",
+    "weight": 3.2,
+    "close": 226.39,
+    "ret_1d": 1.1,
+    "ret_5d": -4.75,
+    "ret_20d": 6.18,
+    "rsi14": 45.4,
+    "above_sma20": false,
+    "above_sma50": false,
+    "above_sma200": false
+   }
+  ]
+ },
+ "macro": {
+  "latest_date": "2026-12-22",
+  "kpis": [
+   {
+    "key": "TNX_10Y",
+    "name": "美國 10 年期公債殖利率 (^TNX)",
+    "latest": "5.020%",
+    "chg_1d": "+0.0 bps",
+    "chg_20d": "+10.0 bps",
+    "corr_20d": 0.476,
+    "corr_60d": 0.518,
+    "regime": "高檔 (4.6-5.2%)"
+   },
+   {
+    "key": "TYX_30Y",
+    "name": "美國 30 年期公債殖利率 (^TYX)",
+    "latest": "5.410%",
+    "chg_1d": "+0.0 bps",
+    "chg_20d": "+12.0 bps",
+    "corr_20d": 0.454,
+    "corr_60d": 0.416,
+    "regime": "高檔 (4.9-5.5%)"
+   },
+   {
+    "key": "BRENT",
+    "name": "Brent 原油 (BNO ETF 代理)",
+    "latest": "$61.21",
+    "chg_1d": "+3.08%",
+    "chg_20d": "+8.03%",
+    "corr_20d": 0.096,
+    "corr_60d": -0.111,
+    "regime": "20 日 +8.0%"
+   },
+   {
+    "key": "VIX",
+    "name": "CBOE 恐慌指數 (VIX)",
+    "latest": "17.35",
+    "chg_1d": "+2.06%",
+    "chg_20d": "-34.82%",
+    "corr_20d": -0.69,
+    "corr_60d": -0.776,
+    "regime": "溫和 (16-20)"
+   },
+   {
+    "key": "DXY",
+    "name": "美元指數 (UUP ETF 代理)",
+    "latest": "29.68",
+    "chg_1d": "-0.03%",
+    "chg_20d": "-0.34%",
+    "corr_20d": 0.08,
+    "corr_60d": 0.154,
+    "regime": ""
+   },
+   {
+    "key": "HYG",
+    "name": "高收益債 HYG",
+    "latest": "76.12",
+    "chg_1d": "-0.05%",
+    "chg_20d": "-0.52%",
+    "corr_20d": 0.308,
+    "corr_60d": 0.362,
+    "regime": ""
+   },
+   {
+    "key": "GOLD",
+    "name": "黃金 (GLD ETF 代理)",
+    "latest": "329.68",
+    "chg_1d": "-0.49%",
+    "chg_20d": "-1.00%",
+    "corr_20d": 0.442,
+    "corr_60d": 0.364,
+    "regime": ""
+   },
+   {
+    "key": "COPPER",
+    "name": "銅 (CPER ETF 代理)",
+    "latest": "32.54",
+    "chg_1d": "-0.31%",
+    "chg_20d": "-3.76%",
+    "corr_20d": 0.699,
+    "corr_60d": 0.622,
+    "regime": ""
+   },
+   {
+    "key": "BTC",
+    "name": "比特幣 (IBIT ETF 代理)",
+    "latest": "26.59",
+    "chg_1d": "+5.22%",
+    "chg_20d": "-23.19%",
+    "corr_20d": 0.217,
+    "corr_60d": 0.421,
+    "regime": ""
+   }
+  ],
+  "beta_tnx_10bps": 5.41,
+  "beta_vix_20d": -0.87,
+  "beta_brent_20d": 0.52,
+  "missing": []
+ },
+ "crash_risk": {
+  "score": 2.0,
+  "raw": 1.2,
+  "zone": "低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆",
+  "n_active": 0,
+  "above_200ma": false,
+  "active_signals": [
+   {
+    "label": "拋物線噴出：20 日漲幅 >20%~60%",
+    "family": "A 過熱",
+    "points": 0.6
+   },
+   {
+    "label": "10Y 殖利率 20 日急升 >20bps 且 >4.5%",
+    "family": "D 宏觀",
+    "points": 0.3
+   }
+  ],
+  "event_study": {
+   "n_episodes": 22,
+   "stats_top_80": {
+    "threshold": 80.0,
+    "flag_days": 177,
+    "precision_pct": 11.3,
+    "recall_pct": 33.3,
+    "base_rate_pct": 9.0,
+    "lift": 1.25
+   }
+  },
+  "analog_h10": {
+   "median": 6.3,
+   "p25": -8.9,
+   "p75": 20.1,
+   "pct_positive": 61.0,
+   "pct_up10": 42.0,
+   "pct_down10": 21.0,
+   "worst": -59.9,
+   "best": 59.2
+  },
+  "analog_reference": "跌破 200 日均線 >10% (趨勢受損)"
+ },
+ "scorecard": {
+  "categories": [
+   {
+    "category": "1. 期權籌碼 (Options Flow)",
+    "weight": 16,
+    "avg_score": -0.5
+   },
+   {
+    "category": "2. 量能結構 (Volume)",
+    "weight": 14,
+    "avg_score": 0.93
+   },
+   {
+    "category": "3. 技術趨勢 (Technicals)",
+    "weight": 26,
+    "avg_score": -1.0
+   },
+   {
+    "category": "4. 板塊廣度 (Heat Map Breadth)",
+    "weight": 10,
+    "avg_score": 1.4
+   },
+   {
+    "category": "5. 宏觀跨資產 (Macro)",
+    "weight": 10,
+    "avg_score": -0.7
+   },
+   {
+    "category": "6. 市場情緒 (Sentiment, 逆勢指標)",
+    "weight": 15,
+    "avg_score": 0.2
+   },
+   {
+    "category": "7. 消息面 (News Sentiment)",
+    "weight": 6,
+    "avg_score": -1.0
+   }
+  ],
+  "factors": [
+   {
+    "category": "1. 期權籌碼 (Options Flow)",
+    "metric": "Call/Put 成交量比 (今日)",
+    "value": "0.00x (Call 0 / Put 0)",
+    "score": -2,
+    "weight": 4,
+    "kind": "flow"
+   },
+   {
+    "category": "1. 期權籌碼 (Options Flow)",
+    "metric": "淨 Gamma 曝險 & Gamma 翻正位",
+    "value": "GEX +0.0M | 無明確 Gamma 翻正位",
+    "score": 0,
+    "weight": 5,
+    "kind": "flow"
+   },
+   {
+    "category": "1. 期權籌碼 (Options Flow)",
+    "metric": "25Δ IV 偏度 (Put IV − Call IV)",
+    "value": "+0.0% (Put 0% / Call 0%)",
+    "score": 0,
+    "weight": 3,
+    "kind": "flow"
+   },
+   {
+    "category": "1. 期權籌碼 (Options Flow)",
+    "metric": "大戶 (Whale) 期權淨方向",
+    "value": "淨分數 n/a | 大單 Call $0.0M vs Put $0.0M (C/P n/a)",
+    "score": 0,
+    "weight": 4,
+    "kind": "flow"
+   },
+   {
+    "category": "2. 量能結構 (Volume)",
+    "metric": "20 日上漲/下跌量能比",
+    "value": "0.96x (漲 10 天 / 跌 10 天；RVOL 0.66x)",
+    "score": 0,
+    "weight": 5,
+    "kind": "trend"
+   },
+   {
+    "category": "2. 量能結構 (Volume)",
+    "metric": "資金流 CMF(20) / OBV / MFI(14)",
+    "value": "CMF +0.274 | OBV 多 | MFI 51",
+    "score": 2,
+    "weight": 4,
+    "kind": "trend"
+   },
+   {
+    "category": "2. 量能結構 (Volume)",
+    "metric": "籌碼位階：20D VWAP / VPVR POC / 價值區",
+    "value": "現價 $40.05 | VWAP $36.92 | POC $29.76 | 價值區 $24.61~$107.07",
+    "score": 1,
+    "weight": 5,
+    "kind": "trend"
+   },
+   {
+    "category": "3. 技術趨勢 (Technicals)",
+    "metric": "均線結構 (20 / 50 / 200MA)",
+    "value": "空頭排列 (Bearish Alignment) | 距 20MA +5.7% / 50MA -31.2% / 200MA -66.9%",
+    "score": -2,
+    "weight": 8,
+    "kind": "trend"
+   },
+   {
+    "category": "3. 技術趨勢 (Technicals)",
+    "metric": "MACD (12, 26, 9)",
+    "value": "DIF -4.98 | DEA -7.63 | Hist +2.65",
+    "score": 0,
+    "weight": 5,
+    "kind": "trend"
+   },
+   {
+    "category": "3. 技術趨勢 (Technicals)",
+    "metric": "KD / KDJ (9, 3, 3)",
+    "value": "K=65.3 | D=60.1 | J=75.7 (RSV 63.6)",
+    "score": 1,
+    "weight": 4,
+    "kind": "contrarian"
+   },
+   {
+    "category": "3. 技術趨勢 (Technicals)",
+    "metric": "多週期 RSI (6/14/24) & StochRSI",
+    "value": "RSI6=52.2 | RSI14=46.1 | RSI24=43.1 | StochRSI=72",
+    "score": -1,
+    "weight": 4,
+    "kind": "contrarian"
+   },
+   {
+    "category": "3. 技術趨勢 (Technicals)",
+    "metric": "斐波那契 / 一目均衡表 / Supertrend 共振",
+    "value": "弱勢反彈 (<23.6%) | 雲下空頭 | 空頭壓制 (價在線下)",
+    "score": -2,
+    "weight": 5,
+    "kind": "trend"
+   },
+   {
+    "category": "4. 板塊廣度 (Heat Map Breadth)",
+    "metric": "成分股站上 20 / 50 / 200MA 比例",
+    "value": "75% / 38% / 31% | RSI<30 佔 0%",
+    "score": 1,
+    "weight": 6,
+    "kind": "trend"
+   },
+   {
+    "category": "4. 板塊廣度 (Heat Map Breadth)",
+    "metric": "權值股加權動能 (1D / 5D / 20D)",
+    "value": "+1.81% / +5.14% / +10.43%",
+    "score": 2,
+    "weight": 4,
+    "kind": "trend"
+   },
+   {
+    "category": "5. 宏觀跨資產 (Macro)",
+    "metric": "10Y / 30Y 美債殖利率",
+    "value": "10Y 5.02% | 30Y 5.41% | 10Y 20 日 +10.0 bps",
+    "score": -1,
+    "weight": 4,
+    "kind": "trend"
+   },
+   {
+    "category": "5. 宏觀跨資產 (Macro)",
+    "metric": "原油走勢 (通膨/利率傳導，ETF 代理)",
+    "value": "Brent 原油 (BNO ETF 代理) 20 日 +8.03% | 20D 相關 +0.10",
+    "score": -1,
+    "weight": 3,
+    "kind": "trend"
+   },
+   {
+    "category": "5. 宏觀跨資產 (Macro)",
+    "metric": "VIX 水位 (趨勢面)",
+    "value": "VIX 17.35 | 溫和警戒 (16-20) | 1 年百分位 46% | 5 日 -32%",
+    "score": 0,
+    "weight": 3,
+    "kind": "trend"
+   },
+   {
+    "category": "6. 市場情緒 (Sentiment, 逆勢指標)",
+    "metric": "CNN Fear & Greed (逆勢)",
+    "value": "49 中性 Neutral | 一週前 28 | 一月前 15",
+    "score": 0,
+    "weight": 4,
+    "kind": "contrarian"
+   },
+   {
+    "category": "6. 市場情緒 (Sentiment, 逆勢指標)",
+    "metric": "VIX 期限結構 (VIX / VIX3M)",
+    "value": "0.91 → contango | VIX9D 12.75 / VIX 17.35 / VIX3M 19.16",
+    "score": 0,
+    "weight": 3,
+    "kind": "contrarian"
+   },
+   {
+    "category": "6. 市場情緒 (Sentiment, 逆勢指標)",
+    "metric": "CBOE 個股 Put/Call (5 日均, 逆勢)",
+    "value": "0.59 (單日 0.57) | 全市場 0.89 | SPX None",
+    "score": 0,
+    "weight": 3,
+    "kind": "contrarian"
+   },
+   {
+    "category": "6. 市場情緒 (Sentiment, 逆勢指標)",
+    "metric": "SOXL / SOXS 資金流 (散戶行為)",
+    "value": "成交金額比 2.12 (20 日均 2.05)",
+    "score": 0,
+    "weight": 2,
+    "kind": "contrarian"
+   },
+   {
+    "category": "6. 市場情緒 (Sentiment, 逆勢指標)",
+    "metric": "崩跌前兆分數 (Crash Risk Score, 歷史百分位)",
+    "value": "2 / 100 → 低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆 | 觸發訊號 0 項",
+    "score": 1,
+    "weight": 3,
+    "kind": "trend"
+   },
+   {
+    "category": "7. 消息面 (News Sentiment)",
+    "metric": "近 7 日利多 / 利空新聞比",
+    "value": "利多 96 則 vs 利空 151 則 (0.64x)",
+    "score": -1,
+    "weight": 6,
+    "kind": "trend"
+   }
+  ],
+  "bull_case": [
+   {
+    "metric": "資金流 CMF(20) / OBV / MFI(14)",
+    "value": "CMF +0.274 | OBV 多 | MFI 51",
+    "pts": 8,
+    "why": "資金淨流入。"
+   },
+   {
+    "metric": "權值股加權動能 (1D / 5D / 20D)",
+    "value": "+1.81% / +5.14% / +10.43%",
+    "pts": 8,
+    "why": "領跌：NVDA -9%、LRCX -8%、AMAT -7%、QCOM -0%；相對抗跌：AVGO +33%、MRVL +25%、MU +22%"
+   },
+   {
+    "metric": "成分股站上 20 / 50 / 200MA 比例",
+    "value": "75% / 38% / 31% | RSI<30 佔 0%",
+    "pts": 6,
+    "why": "75% 成分股站上月線，板塊結構健康。"
+   },
+   {
+    "metric": "籌碼位階：20D VWAP / VPVR POC / 價值區",
+    "value": "現價 $40.05 | VWAP $36.92 | POC $29.76 | 價值區 $24.61~$107.07",
+    "pts": 5,
+    "why": "現價位於價值區內/上方，籌碼結構尚可。"
+   }
+  ],
+  "bear_case": [
+   {
+    "metric": "均線結構 (20 / 50 / 200MA)",
+    "value": "空頭排列 (Bearish Alignment) | 距 20MA +5.7% / 50MA -31.2% / 200MA -66.9%",
+    "pts": -16,
+    "why": "50MA($58.18) 已下穿 200MA($121.05) 形成死亡交叉，現價位於所有均線之下，為標準空頭排列。"
+   },
+   {
+    "metric": "斐波那契 / 一目均衡表 / Supertrend 共振",
+    "value": "弱勢反彈 (<23.6%) | 雲下空頭 | 空頭壓制 (價在線下)",
+    "pts": -10,
+    "why": "反彈尚未收復 23.6%($44.43)，空方完全主導。 現價跌破雲帶下緣($72.75)，一目均衡表轉為空頭格局，雲底成為反壓。 Supertrend(10,3) 已翻空，壓力線位於 $48.60；SAR $46.55 位於價格上方，需站回才轉多。"
+   },
+   {
+    "metric": "Call/Put 成交量比 (今日)",
+    "value": "0.00x (Call 0 / Put 0)",
+    "pts": -8,
+    "why": "今日 Put 成交 0 口 vs Call 0 口；Put/Call = 0.00。"
+   },
+   {
+    "metric": "近 7 日利多 / 利空新聞比",
+    "value": "利多 96 則 vs 利空 151 則 (0.64x)",
+    "pts": -6,
+    "why": "主題：個股動能/買盤利多×30、獲利了結/基本面利空×17、內部人/機構減持×6、訂單/資本支出利多×6、AI 估值/融資疑慮×6"
+   }
+  ]
+ },
+ "plan": {
+  "entry": "站回 $40.22 且量能比 >1 時第一批；或在 $39.29 上方分批試單（僅限反彈單）",
+  "stop": "收盤跌破 $39.29（EMA10）",
+  "target": "$40.22（EMA5） → $44.43（Fib 23.6% 反彈位）",
+  "risk_reward": 0.2,
+  "max_size_pct": 50,
+  "stop_price": 39.29,
+  "stop_label": "EMA10",
+  "stop_dist_pct": -1.9,
+  "target1_price": 40.22,
+  "target1_label": "EMA5",
+  "target1_dist_pct": 0.4,
+  "target2_price": 44.43,
+  "target2_label": "Fib 23.6% 反彈位",
+  "target2_dist_pct": 10.9
+ },
+ "trade_plan": {
+  "side": "no_trade",
+  "tradeable": false,
+  "rating_5": 3,
+  "headline": "⛔ 不開新倉：沒有驗證過的買點成立；下面是觸發後才執行的條件計畫",
+  "entry": {
+   "type": "conditional",
+   "price": 40.22,
+   "rule": "收盤站上 EMA5 $40.22 且量能 RVOL ≥ 1.2 → 條件成立後次日開盤進場（反彈單）",
+   "signal": null
+  },
+  "stop": {
+   "price": 31.6,
+   "dist_pct": -21.4,
+   "k_atr": 1.2,
+   "atr14": 7.18,
+   "kind": "atr",
+   "basis": "1.2×ATR14（ATR $7.18）；結構支撐 EMA10 $39.29 太近（< 0.8×ATR）不採用"
+  },
+  "t1": {
+   "price": 48.85,
+   "label": "布林上軌",
+   "rr": 1.0,
+   "synthetic": false
+  },
+  "t2": {
+   "price": 58.18,
+   "label": "50MA 季線",
+   "rr": 2.08,
+   "synthetic": false
+  },
+  "rr_t1": 1.0,
+  "rr_t2": 2.08,
+  "rr_blend": 1.54,
+  "min_rr": 1.5,
+  "trade_if_entry": null,
+  "size": {
+   "pct": 0.0,
+   "if_triggered_pct": 4.7,
+   "risk_based_pct": 4.7,
+   "verdict_cap_pct": 50.0,
+   "risk_per_trade_pct": 1.0,
+   "three_stops_pct": -3.0
+  },
+  "time_stop": {
+   "days": 10,
+   "rule": "10 個交易日內未觸及 T1 即平倉（訊號的驗證期）",
+   "kind": "fixed"
+  },
+  "invalidation": [
+   "收盤 < $31.60（停損，唯一的出場價）",
+   "VIX/VIX3M ≥ 1.0（目前 0.906）",
+   "崩跌前兆分數 ≥ 80（目前 2）"
+  ],
+  "signals_fired": [],
+  "signals_pending": [],
+  "holder": {
+   "hard_stop": 31.6,
+   "hard_stop_label": "1.2×ATR 停損",
+   "trail_stop": 22.94,
+   "trail_rule": "吊燈出場：22 日高 $48.67 − 3×ATR22 $8.58",
+   "trail_breached": false,
+   "trail_note": "移動停損 $22.94（距現價 -42.7%），每日隨 22 日高上移、不下移",
+   "reduce_into": [
+    {
+     "price": 40.22,
+     "label": "EMA5"
+    },
+    {
+     "price": 44.43,
+     "label": "Fib 23.6% 反彈位"
+    }
+   ],
+   "exit_signals_fired": [],
+   "exit_signals_recent": [
+    "拋物線噴出",
+    "VIX首次倒掛"
+   ],
+   "edge_note": "歷史上沒有任何賣出訊號的命中率顯著高於基準，停損是保險不是預測；賣出訊號只用來決定減碼節奏。",
+   "verdict_action": "✋ 續抱但不加碼；停損設在 $39.29，站回 $40.22 之前不要有「回本就好」的期待。"
+  },
+  "regime": {
+   "soxl_own": {
+    "in_market": false,
+    "sma200": 121.05,
+    "dist_pct": -66.9,
+    "cagr_pct": 9.8,
+    "switches": 91
+   },
+   "underlying": {
+    "series": "SOXX",
+    "in_market": false,
+    "sma200": null,
+    "signal_close": null,
+    "dist_pct": null,
+    "exit_below": null,
+    "enter_above": null,
+    "cagr_pct": 19.0,
+    "max_dd_pct": -86.4,
+    "switches": 15,
+    "rule": "SOXX 收盤連續 2 日在 200 日線 ±3% 帶外才切換"
+   },
+   "agree": true
+  },
+  "explain": [
+   "今天沒有任何 A/B 級買進訊號成立，也沒有觸發價在 8% 內的待觸發訊號：不開新倉。下面的計畫是『如果觸發才執行』的條件單。",
+   "停損 $31.60（-21.4%）：1.2×ATR14（ATR $7.18）；結構支撐 EMA10 $39.29 太近（< 0.8×ATR）不採用。這是唯一的出場價，新倉與舊倉都用它；勝利交易 75% 的最大逆向波動在 1.2×ATR 以內，比這更緊會砍掉贏家。",
+   "目標：T1 布林上軌 $48.85（1.0R）、T2 50MA 季線 $58.18（2.08R），加權 1.54R。",
+   "倉位：每筆只冒 1.0% 帳戶風險 ÷ 停損距離 21.4% = 4.7% 帳戶；評級上限 50% → 觸發後採 4.7%。連續 3 次停損 = −3% 帳戶。"
+  ],
+  "method": "停損 = 進場下方最近的結構支撐（需 ≥ 0.8×ATR），太近則用 1.2×ATR（或訊號校準 k）；同一價位也是持有者的硬停損。T1/T2 = 進場上方首個 ≥1R / ≥2R 的壓力；加權風報比 ≥ 1.5 才算可交易；倉位 = 1.0% 帳戶風險 ÷ 停損距離，受評級上限約束。"
+ },
+ "signals": [
+  {
+   "key": "rsi2_lt10_above200",
+   "short_name": "RSI2<10 年線上",
+   "name": "RSI(2) < 10 且價在 200 日線上（Connors）",
+   "family": "反轉買點",
+   "side": "long",
+   "horizon": 5,
+   "rule": "RSI(2) 跌破 10，且收盤仍在 200 日均線之上；5 個交易日後結算",
+   "n": 59,
+   "win_pct": 52.5,
+   "ci": [
+    40.0,
+    64.7
+   ],
+   "base_win_pct": 54.4,
+   "edge_pts": -1.9,
+   "mean": -0.02,
+   "pf": 0.99,
+   "p_value": 0.6627,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 45.2,
+   "oos_win_pct": 60.7,
+   "oos_n": 28,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": 1.2,
+   "sim_oos": {
+    "n": 28,
+    "win_pct": 53.6,
+    "expectancy_r": 0.21
+   },
+   "dyn": {
+    "n": 56,
+    "win_pct": 66.1,
+    "base_win_pct": 63.4,
+    "mean": -0.15,
+    "avg_bars": 4.1,
+    "p_value": 0.3958,
+    "exit_rule": "首次收盤站上 5 日線出場（最多 10 日）"
+   },
+   "dd15": null,
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-10-08",
+    "ret": -27.6
+   }
+  },
+  {
+   "key": "rsi2_lt5_any",
+   "short_name": "RSI2<5",
+   "name": "RSI(2) < 5（極度超賣，不分多空）",
+   "family": "反轉買點",
+   "side": "long",
+   "horizon": 5,
+   "rule": "RSI(2) 跌破 5；不看均線；5 個交易日後結算",
+   "n": 62,
+   "win_pct": 45.2,
+   "ci": [
+    33.4,
+    57.5
+   ],
+   "base_win_pct": 54.4,
+   "edge_pts": -9.2,
+   "mean": 1.0,
+   "pf": 1.19,
+   "p_value": 0.9436,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 43.2,
+   "oos_win_pct": 48.0,
+   "oos_n": 25,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": 1.2,
+   "sim_oos": {
+    "n": 25,
+    "win_pct": 44.0,
+    "expectancy_r": 0.04
+   },
+   "dyn": {
+    "n": 58,
+    "win_pct": 62.1,
+    "base_win_pct": 63.4,
+    "mean": 1.91,
+    "avg_bars": 4.2,
+    "p_value": 0.6395,
+    "exit_rule": "首次收盤站上 5 日線出場（最多 10 日）"
+   },
+   "dd15": null,
+   "state": "pending",
+   "fired": false,
+   "recent_dates": [],
+   "pending": {
+    "price": 16.15,
+    "op": "<=",
+    "dist_pct": -59.7,
+    "needs": null
+   },
+   "last_signal": {
+    "date": "2026-11-20",
+    "ret": -11.6
+   }
+  },
+  {
+   "key": "rsi14_lt25",
+   "short_name": "RSI14<25",
+   "name": "RSI(14) < 25（極度超賣）",
+   "family": "反轉買點",
+   "side": "long",
+   "horizon": 10,
+   "rule": "RSI(14) 跌破 25；10 個交易日後結算",
+   "n": 3,
+   "win_pct": 66.7,
+   "ci": [
+    20.8,
+    93.9
+   ],
+   "base_win_pct": 55.9,
+   "edge_pts": 10.8,
+   "mean": 4.72,
+   "pf": 1.61,
+   "p_value": 0.5881,
+   "q_value": null,
+   "significant": false,
+   "is_win_pct": 50.0,
+   "oos_win_pct": 100.0,
+   "oos_n": 1,
+   "grade": "—",
+   "grade_zh": "樣本不足",
+   "stop_k_atr": 2.0,
+   "sim_oos": {
+    "n": 1,
+    "win_pct": 100.0,
+    "expectancy_r": 0.19
+   },
+   "dyn": {
+    "n": 3,
+    "win_pct": 100.0,
+    "base_win_pct": 63.4,
+    "mean": 26.45,
+    "avg_bars": 3.7,
+    "p_value": 0.2548,
+    "exit_rule": "首次收盤站上 5 日線出場（最多 10 日）"
+   },
+   "dd15": null,
+   "state": "pending",
+   "fired": false,
+   "recent_dates": [],
+   "pending": {
+    "price": -11.7,
+    "op": "<=",
+    "dist_pct": -129.2,
+    "needs": null
+   },
+   "last_signal": {
+    "date": "2025-04-04",
+    "ret": 10.5
+   }
+  },
+  {
+   "key": "bb_lower_reentry",
+   "short_name": "布林下軌回收",
+   "name": "布林下軌回收（昨收在下軌外、今收回軌內）",
+   "family": "反轉買點",
+   "side": "long",
+   "horizon": 10,
+   "rule": "昨日收盤 < 下軌，今日收盤 > 下軌；10 個交易日後結算",
+   "n": 45,
+   "win_pct": 53.3,
+   "ci": [
+    39.1,
+    67.1
+   ],
+   "base_win_pct": 55.9,
+   "edge_pts": -2.6,
+   "mean": -0.3,
+   "pf": 0.96,
+   "p_value": 0.6917,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 55.6,
+   "oos_win_pct": 50.0,
+   "oos_n": 18,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": 1.6,
+   "sim_oos": {
+    "n": 18,
+    "win_pct": 38.9,
+    "expectancy_r": -0.24
+   },
+   "dyn": {
+    "n": 48,
+    "win_pct": 60.4,
+    "base_win_pct": 63.4,
+    "mean": 0.81,
+    "avg_bars": 3.2,
+    "p_value": 0.7215,
+    "exit_rule": "首次收盤站上 5 日線出場（最多 10 日）"
+   },
+   "dd15": null,
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-11-06",
+    "ret": -35.7
+   }
+  },
+  {
+   "key": "three_down_sma5",
+   "short_name": "連3黑收5MA下",
+   "name": "連 3 黑且收在 5 日線下、價在 200 日線上（Connors）",
+   "family": "反轉買點",
+   "side": "long",
+   "horizon": 5,
+   "rule": "連續 3 日收黑、收盤 < 5MA、收盤 > 200MA；5 個交易日後結算",
+   "n": 62,
+   "win_pct": 64.5,
+   "ci": [
+    52.1,
+    75.3
+   ],
+   "base_win_pct": 54.4,
+   "edge_pts": 10.1,
+   "mean": 2.5,
+   "pf": 1.83,
+   "p_value": 0.0696,
+   "q_value": 0.6264,
+   "significant": false,
+   "is_win_pct": 63.2,
+   "oos_win_pct": 66.7,
+   "oos_n": 24,
+   "grade": "B",
+   "grade_zh": "尚可",
+   "stop_k_atr": 1.2,
+   "sim_oos": {
+    "n": 24,
+    "win_pct": 50.0,
+    "expectancy_r": 0.18
+   },
+   "dyn": {
+    "n": 60,
+    "win_pct": 75.0,
+    "base_win_pct": 63.4,
+    "mean": 1.3,
+    "avg_bars": 3.7,
+    "p_value": 0.039,
+    "exit_rule": "首次收盤站上 5 日線出場（最多 10 日）"
+   },
+   "dd15": null,
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-10-08",
+    "ret": -27.6
+   }
+  },
+  {
+   "key": "double7_above200",
+   "short_name": "7日新低年線上",
+   "name": "7 日新低、價在 200 日線上（Double 7s）",
+   "family": "反轉買點",
+   "side": "long",
+   "horizon": 7,
+   "rule": "收盤創 7 日新低且仍在 200MA 之上；7 個交易日後結算",
+   "n": 92,
+   "win_pct": 56.5,
+   "ci": [
+    46.3,
+    66.2
+   ],
+   "base_win_pct": 53.8,
+   "edge_pts": 2.7,
+   "mean": 2.02,
+   "pf": 1.41,
+   "p_value": 0.3385,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 53.6,
+   "oos_win_pct": 61.1,
+   "oos_n": 36,
+   "grade": "B",
+   "grade_zh": "尚可",
+   "stop_k_atr": 1.2,
+   "sim_oos": {
+    "n": 36,
+    "win_pct": 47.2,
+    "expectancy_r": 0.08
+   },
+   "dyn": {
+    "n": 99,
+    "win_pct": 65.7,
+    "base_win_pct": 63.4,
+    "mean": 1.73,
+    "avg_bars": 3.8,
+    "p_value": 0.3619,
+    "exit_rule": "首次收盤站上 5 日線出場（最多 10 日）"
+   },
+   "dd15": null,
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-10-08",
+    "ret": -33.4
+   }
+  },
+  {
+   "key": "capitulation_reversal",
+   "short_name": "投降量反轉",
+   "name": "投降量反轉（爆量長黑後 3 日內收復該日高點）",
+   "family": "反轉買點",
+   "side": "long",
+   "horizon": 10,
+   "rule": "某日量 ≥ 2 倍 20 日均量且跌 ≥ 8%，之後 3 日內收盤站上該日最高價；10 個交易日後結算",
+   "n": 6,
+   "win_pct": 66.7,
+   "ci": [
+    30.0,
+    90.3
+   ],
+   "base_win_pct": 55.9,
+   "edge_pts": 10.8,
+   "mean": -2.19,
+   "pf": 0.78,
+   "p_value": 0.4598,
+   "q_value": null,
+   "significant": false,
+   "is_win_pct": 100.0,
+   "oos_win_pct": 50.0,
+   "oos_n": 4,
+   "grade": "—",
+   "grade_zh": "樣本不足",
+   "stop_k_atr": 2.0,
+   "sim_oos": {
+    "n": 4,
+    "win_pct": 50.0,
+    "expectancy_r": -0.18
+   },
+   "dyn": {
+    "n": 7,
+    "win_pct": 42.9,
+    "base_win_pct": 63.4,
+    "mean": -1.41,
+    "avg_bars": 1.4,
+    "p_value": 0.933,
+    "exit_rule": "首次收盤站上 5 日線出場（最多 10 日）"
+   },
+   "dd15": null,
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-11-23",
+    "ret": -12.9
+   }
+  },
+  {
+   "key": "ftd",
+   "short_name": "IBD跟進日",
+   "name": "IBD 跟進日（反彈第 4 日起單日 ≥ +4% 且量增）",
+   "family": "反轉買點",
+   "side": "long",
+   "horizon": 20,
+   "rule": "20 日新低後反彈嘗試第 4 日起，單日收漲 ≥ 4% 且成交量 > 前一日；20 個交易日後結算",
+   "n": 41,
+   "win_pct": 46.3,
+   "ci": [
+    32.1,
+    61.3
+   ],
+   "base_win_pct": 55.4,
+   "edge_pts": -9.1,
+   "mean": 3.31,
+   "pf": 1.27,
+   "p_value": 0.9069,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 47.8,
+   "oos_win_pct": 44.4,
+   "oos_n": 18,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": 3.0,
+   "sim_oos": {
+    "n": 18,
+    "win_pct": 44.4,
+    "expectancy_r": 0.1
+   },
+   "dyn": null,
+   "dd15": null,
+   "state": "pending",
+   "fired": false,
+   "recent_dates": [],
+   "pending": {
+    "price": 41.65,
+    "op": ">=",
+    "dist_pct": 4.0,
+    "needs": "反彈嘗試第 7 日，量需 > 186M"
+   },
+   "last_signal": {
+    "date": "2026-11-11",
+    "ret": -48.9
+   }
+  },
+  {
+   "key": "reclaim_sma20",
+   "short_name": "站回20MA",
+   "name": "站回 20 日線（之前連續 ≥ 10 日在線下）",
+   "family": "趨勢買點",
+   "side": "long",
+   "horizon": 20,
+   "rule": "收盤站回 20MA，且先前至少 10 個交易日都收在 20MA 之下；20 個交易日後結算",
+   "n": 39,
+   "win_pct": 64.1,
+   "ci": [
+    48.4,
+    77.3
+   ],
+   "base_win_pct": 55.4,
+   "edge_pts": 8.7,
+   "mean": 9.37,
+   "pf": 2.35,
+   "p_value": 0.1759,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 72.7,
+   "oos_win_pct": 52.9,
+   "oos_n": 17,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": 1.9,
+   "sim_oos": {
+    "n": 17,
+    "win_pct": 41.2,
+    "expectancy_r": -0.05
+   },
+   "dyn": null,
+   "dd15": null,
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-09-08",
+    "ret": 35.5
+   }
+  },
+  {
+   "key": "vix_term_normalize",
+   "short_name": "VIX倒掛回正",
+   "name": "VIX 期限結構由倒掛回正（10 日內曾 ≥ 1.0，今 < 0.95）",
+   "family": "反轉買點",
+   "side": "long",
+   "horizon": 20,
+   "rule": "VIX/VIX3M 過去 10 日曾 ≥ 1.0（恐慌），今日首次回到 < 0.95；20 個交易日後結算",
+   "n": 26,
+   "win_pct": 46.2,
+   "ci": [
+    28.8,
+    64.5
+   ],
+   "base_win_pct": 55.4,
+   "edge_pts": -9.2,
+   "mean": 3.88,
+   "pf": 1.39,
+   "p_value": 0.8738,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 50.0,
+   "oos_win_pct": 40.0,
+   "oos_n": 10,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": 2.9,
+   "sim_oos": {
+    "n": 10,
+    "win_pct": 40.0,
+    "expectancy_r": 0.04
+   },
+   "dyn": null,
+   "dd15": null,
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-11-10",
+    "ret": -43.8
+   }
+  },
+  {
+   "key": "vix_spike_fade",
+   "short_name": "VIX高峰回落",
+   "name": "VIX 高峰回落 20%（10 日高 ≥ 30）",
+   "family": "反轉買點",
+   "side": "long",
+   "horizon": 20,
+   "rule": "VIX 10 日最高 ≥ 30，今日 VIX ≤ 該高點的 80%（首日）；20 個交易日後結算",
+   "n": 19,
+   "win_pct": 57.9,
+   "ci": [
+    36.3,
+    76.9
+   ],
+   "base_win_pct": 55.4,
+   "edge_pts": 2.5,
+   "mean": 10.22,
+   "pf": 2.07,
+   "p_value": 0.5082,
+   "q_value": null,
+   "significant": false,
+   "is_win_pct": 53.3,
+   "oos_win_pct": 75.0,
+   "oos_n": 4,
+   "grade": "—",
+   "grade_zh": "樣本不足",
+   "stop_k_atr": 2.1,
+   "sim_oos": {
+    "n": 4,
+    "win_pct": 75.0,
+    "expectancy_r": 0.49
+   },
+   "dyn": null,
+   "dd15": null,
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-11-23",
+    "ret": 1.8
+   }
+  },
+  {
+   "key": "macd_cross_up_below200",
+   "short_name": "MACD翻正年線下",
+   "name": "MACD 柱翻正、價在 200 日線下（空頭反彈）",
+   "family": "反轉買點",
+   "side": "long",
+   "horizon": 10,
+   "rule": "MACD 柱由負翻正，且收盤 < 200MA；10 個交易日後結算",
+   "n": 27,
+   "win_pct": 51.9,
+   "ci": [
+    34.0,
+    69.3
+   ],
+   "base_win_pct": 55.9,
+   "edge_pts": -4.0,
+   "mean": 4.21,
+   "pf": 1.68,
+   "p_value": 0.7327,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 60.0,
+   "oos_win_pct": 41.7,
+   "oos_n": 12,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": 1.2,
+   "sim_oos": {
+    "n": 12,
+    "win_pct": 50.0,
+    "expectancy_r": 0.32
+   },
+   "dyn": {
+    "n": 30,
+    "win_pct": 63.3,
+    "base_win_pct": 63.4,
+    "mean": 0.17,
+    "avg_bars": 2.0,
+    "p_value": 0.5843,
+    "exit_rule": "首次收盤站上 5 日線出場（最多 10 日）"
+   },
+   "dd15": null,
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-11-13",
+    "ret": -22.5
+   }
+  },
+  {
+   "key": "kd_golden_low",
+   "short_name": "KD低檔金叉",
+   "name": "KD 低檔金叉（K < 20 上穿 D）",
+   "family": "反轉買點",
+   "side": "long",
+   "horizon": 10,
+   "rule": "K 值在 20 以下由下往上穿越 D；10 個交易日後結算",
+   "n": 36,
+   "win_pct": 63.9,
+   "ci": [
+    47.6,
+    77.5
+   ],
+   "base_win_pct": 55.9,
+   "edge_pts": 8.0,
+   "mean": 3.55,
+   "pf": 1.5,
+   "p_value": 0.2135,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 65.0,
+   "oos_win_pct": 62.5,
+   "oos_n": 16,
+   "grade": "B",
+   "grade_zh": "尚可",
+   "stop_k_atr": 1.2,
+   "sim_oos": {
+    "n": 16,
+    "win_pct": 56.2,
+    "expectancy_r": 0.17
+   },
+   "dyn": {
+    "n": 38,
+    "win_pct": 65.8,
+    "base_win_pct": 63.4,
+    "mean": 0.48,
+    "avg_bars": 1.6,
+    "p_value": 0.4514,
+    "exit_rule": "首次收盤站上 5 日線出場（最多 10 日）"
+   },
+   "dd15": null,
+   "state": "recent",
+   "fired": false,
+   "recent_dates": [
+    "2026-12-16"
+   ],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-11-27",
+    "ret": -13.6
+   }
+  },
+  {
+   "key": "golden_cross_20_50",
+   "short_name": "20MA上穿50MA",
+   "name": "20 日線上穿 50 日線",
+   "family": "趨勢買點",
+   "side": "long",
+   "horizon": 20,
+   "rule": "SMA20 由下往上穿越 SMA50；20 個交易日後結算",
+   "n": 24,
+   "win_pct": 54.2,
+   "ci": [
+    35.1,
+    72.1
+   ],
+   "base_win_pct": 55.4,
+   "edge_pts": -1.2,
+   "mean": 4.04,
+   "pf": 1.49,
+   "p_value": 0.6303,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 46.7,
+   "oos_win_pct": 66.7,
+   "oos_n": 9,
+   "grade": "B",
+   "grade_zh": "尚可",
+   "stop_k_atr": 2.0,
+   "sim_oos": {
+    "n": 9,
+    "win_pct": 66.7,
+    "expectancy_r": 0.67
+   },
+   "dyn": null,
+   "dd15": null,
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-10-01",
+    "ret": -38.1
+   }
+  },
+  {
+   "key": "breakout20_above200",
+   "short_name": "帶量破20日高",
+   "name": "帶量突破 20 日高、價在 200 日線上",
+   "family": "趨勢買點",
+   "side": "long",
+   "horizon": 20,
+   "rule": "收盤 > 前 20 日最高價、收盤 > 200MA、成交量 ≥ 1.2 倍 20 日均量；20 個交易日後結算",
+   "n": 23,
+   "win_pct": 82.6,
+   "ci": [
+    62.9,
+    93.0
+   ],
+   "base_win_pct": 55.4,
+   "edge_pts": 27.2,
+   "mean": 11.96,
+   "pf": 6.3,
+   "p_value": 0.0061,
+   "q_value": 0.1098,
+   "significant": true,
+   "is_win_pct": 75.0,
+   "oos_win_pct": 100.0,
+   "oos_n": 7,
+   "grade": "B*",
+   "grade_zh": "顯著但樣本薄",
+   "stop_k_atr": 3.0,
+   "sim_oos": {
+    "n": 7,
+    "win_pct": 85.7,
+    "expectancy_r": 0.83
+   },
+   "dyn": null,
+   "dd15": null,
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-01-15",
+    "ret": 5.6
+   }
+  },
+  {
+   "key": "first_close_below_sma20",
+   "short_name": "首破20MA",
+   "name": "首次跌破 20 日線（之前連續 ≥ 10 日在線上）",
+   "family": "賣出 / 出場",
+   "side": "exit",
+   "horizon": 10,
+   "rule": "收盤跌破 20MA，且先前至少 10 個交易日都收在 20MA 之上；看 10 個交易日後是否更低",
+   "n": 47,
+   "win_pct": 40.4,
+   "ci": [
+    27.6,
+    54.7
+   ],
+   "base_win_pct": 44.1,
+   "edge_pts": -3.7,
+   "mean": 1.73,
+   "pf": 1.28,
+   "p_value": 0.7422,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 46.7,
+   "oos_win_pct": 29.4,
+   "oos_n": 17,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": null,
+   "sim_oos": null,
+   "dyn": null,
+   "dd15": {
+    "rate_pct": 44.7,
+    "base_pct": 51.4,
+    "p_value": 0.8571,
+    "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
+   },
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-10-09",
+    "ret": -37.8
+   }
+  },
+  {
+   "key": "chandelier_3atr",
+   "short_name": "吊燈3ATR",
+   "name": "吊燈出場（收盤 < 22 日高 − 3×ATR）",
+   "family": "賣出 / 出場",
+   "side": "exit",
+   "horizon": 10,
+   "rule": "收盤首次跌破『22 日最高 − 3 倍 ATR(22)』；看 10 個交易日後是否更低",
+   "n": 75,
+   "win_pct": 45.3,
+   "ci": [
+    34.6,
+    56.6
+   ],
+   "base_win_pct": 44.1,
+   "edge_pts": 1.2,
+   "mean": 4.09,
+   "pf": 1.66,
+   "p_value": 0.4589,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 44.7,
+   "oos_win_pct": 46.4,
+   "oos_n": 28,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": null,
+   "sim_oos": null,
+   "dyn": null,
+   "dd15": {
+    "rate_pct": 50.7,
+    "base_pct": 51.4,
+    "p_value": 0.5961,
+    "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
+   },
+   "state": "pending",
+   "fired": false,
+   "recent_dates": [],
+   "pending": {
+    "price": 23.28,
+    "op": "<",
+    "dist_pct": -41.9,
+    "needs": null
+   },
+   "last_signal": {
+    "date": "2026-12-04",
+    "ret": 34.1
+   }
+  },
+  {
+   "key": "distribution_4in25",
+   "short_name": "派發日第4個",
+   "name": "25 日內第 4 個派發日（價在 50 日線上）",
+   "family": "賣出 / 出場",
+   "side": "exit",
+   "horizon": 20,
+   "rule": "25 個交易日內放量下跌日累計達 4 個且收盤仍在 50MA 之上（O'Neil）；看 20 個交易日後",
+   "n": 28,
+   "win_pct": 32.1,
+   "ci": [
+    17.9,
+    50.7
+   ],
+   "base_win_pct": 44.6,
+   "edge_pts": -12.5,
+   "mean": 9.78,
+   "pf": 2.73,
+   "p_value": 0.9372,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 29.4,
+   "oos_win_pct": 36.4,
+   "oos_n": 11,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": null,
+   "sim_oos": null,
+   "dyn": null,
+   "dd15": {
+    "rate_pct": 32.1,
+    "base_pct": 51.4,
+    "p_value": 0.9877,
+    "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
+   },
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-10-08",
+    "ret": -72.4
+   }
+  },
+  {
+   "key": "parabolic_blowoff",
+   "short_name": "拋物線噴出",
+   "name": "拋物線噴出（20 日漲 ≥ 40% 且高於 20MA ≥ 15%）",
+   "family": "賣出 / 出場",
+   "side": "exit",
+   "horizon": 10,
+   "rule": "20 日漲幅 ≥ 40% 且收盤高於 20MA 達 15% 以上；看 10 個交易日後",
+   "n": 38,
+   "win_pct": 39.5,
+   "ci": [
+    25.6,
+    55.3
+   ],
+   "base_win_pct": 44.1,
+   "edge_pts": -4.6,
+   "mean": 2.72,
+   "pf": 1.52,
+   "p_value": 0.7685,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 45.0,
+   "oos_win_pct": 33.3,
+   "oos_n": 18,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": null,
+   "sim_oos": null,
+   "dyn": null,
+   "dd15": {
+    "rate_pct": 47.4,
+    "base_pct": 51.4,
+    "p_value": 0.7452,
+    "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
+   },
+   "state": "recent",
+   "fired": false,
+   "recent_dates": [
+    "2026-12-21"
+   ],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-10-01",
+    "ret": -35.1
+   }
+  },
+  {
+   "key": "rsi14_gt80",
+   "short_name": "RSI14>80",
+   "name": "RSI(14) 突破 80（過熱）",
+   "family": "賣出 / 出場",
+   "side": "exit",
+   "horizon": 10,
+   "rule": "RSI(14) 由下往上穿越 80；看 10 個交易日後",
+   "n": 8,
+   "win_pct": 50.0,
+   "ci": [
+    21.5,
+    78.5
+   ],
+   "base_win_pct": 44.1,
+   "edge_pts": 5.9,
+   "mean": 3.81,
+   "pf": 2.03,
+   "p_value": 0.502,
+   "q_value": null,
+   "significant": false,
+   "is_win_pct": 66.7,
+   "oos_win_pct": 40.0,
+   "oos_n": 5,
+   "grade": "—",
+   "grade_zh": "樣本不足",
+   "stop_k_atr": null,
+   "sim_oos": null,
+   "dyn": null,
+   "dd15": {
+    "rate_pct": 62.5,
+    "base_pct": 51.4,
+    "p_value": 0.3943,
+    "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
+   },
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-06-03",
+    "ret": -3.4
+   }
+  },
+  {
+   "key": "kd_death_high",
+   "short_name": "KD高檔死叉",
+   "name": "KD 高檔死叉（D > 75）",
+   "family": "賣出 / 出場",
+   "side": "exit",
+   "horizon": 10,
+   "rule": "K 由上往下穿越 D 且 D > 75；看 10 個交易日後",
+   "n": 64,
+   "win_pct": 43.8,
+   "ci": [
+    32.3,
+    55.9
+   ],
+   "base_win_pct": 44.1,
+   "edge_pts": -0.3,
+   "mean": 2.34,
+   "pf": 1.38,
+   "p_value": 0.5703,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 50.0,
+   "oos_win_pct": 33.3,
+   "oos_n": 24,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": null,
+   "sim_oos": null,
+   "dyn": null,
+   "dd15": {
+    "rate_pct": 53.1,
+    "base_pct": 51.4,
+    "p_value": 0.4405,
+    "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
+   },
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-10-07",
+    "ret": -31.4
+   }
+  },
+  {
+   "key": "vix_term_invert_first",
+   "short_name": "VIX首次倒掛",
+   "name": "VIX 期限結構首次倒掛（VIX/VIX3M ≥ 1.0）",
+   "family": "賣出 / 出場",
+   "side": "exit",
+   "horizon": 10,
+   "rule": "VIX/VIX3M 首次升破 1.0（前 5 日皆 < 1.0）；看 10 個交易日後",
+   "n": 31,
+   "win_pct": 38.7,
+   "ci": [
+    23.7,
+    56.2
+   ],
+   "base_win_pct": 44.1,
+   "edge_pts": -5.4,
+   "mean": 3.52,
+   "pf": 1.54,
+   "p_value": 0.7828,
+   "q_value": 0.9436,
+   "significant": false,
+   "is_win_pct": 35.0,
+   "oos_win_pct": 45.5,
+   "oos_n": 11,
+   "grade": "C",
+   "grade_zh": "無優勢",
+   "stop_k_atr": null,
+   "sim_oos": null,
+   "dyn": null,
+   "dd15": {
+    "rate_pct": 61.3,
+    "base_pct": 51.4,
+    "p_value": 0.1784,
+    "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
+   },
+   "state": "recent",
+   "fired": false,
+   "recent_dates": [
+    "2026-12-10"
+   ],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-11-05",
+    "ret": -7.1
+   }
+  },
+  {
+   "key": "death_cross_50_200",
+   "short_name": "死亡交叉",
+   "name": "50 日線下穿 200 日線（死亡交叉）",
+   "family": "賣出 / 出場",
+   "side": "exit",
+   "horizon": 20,
+   "rule": "SMA50 由上往下穿越 SMA200；看 20 個交易日後",
+   "n": 7,
+   "win_pct": 42.9,
+   "ci": [
+    15.8,
+    75.0
+   ],
+   "base_win_pct": 44.6,
+   "edge_pts": -1.7,
+   "mean": -11.12,
+   "pf": 0.36,
+   "p_value": 0.6757,
+   "q_value": null,
+   "significant": false,
+   "is_win_pct": 50.0,
+   "oos_win_pct": 33.3,
+   "oos_n": 3,
+   "grade": "—",
+   "grade_zh": "樣本不足",
+   "stop_k_atr": null,
+   "sim_oos": null,
+   "dyn": null,
+   "dd15": {
+    "rate_pct": 42.9,
+    "base_pct": 51.4,
+    "p_value": 0.7958,
+    "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
+   },
+   "state": "off",
+   "fired": false,
+   "recent_dates": [],
+   "pending": null,
+   "last_signal": {
+    "date": "2026-10-27",
+    "ret": -68.6
+   }
+  }
+ ],
+ "validation": {
+  "method": {
+   "entry": "訊號日次一交易日開盤價",
+   "exit": "訊號後第 h 個交易日收盤價（h = 各訊號 horizon）",
+   "declustered": true,
+   "oos": "最近 40% 樣本（2023-04-25 起）",
+   "ci": "Wilson 95%",
+   "sample": "2017-10-26 ~ 2026-12-23",
+   "bars": 2512,
+   "data_as_of": "2026-12-23",
+   "grades": "A 可靠：N≥30、OOS N≥10、OOS 勝率≥60% 且 ≥ 基準+5、PF≥1.5、IS/OOS 差≤12、鄰近參數皆優於基準；B 尚可：OOS ≥ 基準+3 且 PF≥1.2；C 無優勢；— 樣本不足（N<20 或 OOS<8）"
+  },
+  "summary": {
+   "n_signals": 23,
+   "n_graded_a": 0,
+   "n_graded_b": 4,
+   "fired_today": [],
+   "pending": [
+    "rsi2_lt5_any",
+    "rsi14_lt25",
+    "ftd",
+    "chandelier_3atr"
+   ],
+   "fired_long_ab": [],
+   "fired_exit_ab": [],
+   "n_significant": 1,
+   "n_graded": 18,
+   "n_q_lt_10": 0,
+   "exits_predictive": [],
+   "dyn_base_win_pct": 63.4
+  },
+  "skipped": [
+   {
+    "key": "ews_ge80",
+    "reason": "缺少崩跌前兆分數歷史"
+   }
+  ],
+  "regime_grid": [
+   {
+    "series": "SOXL",
+    "band_pct": 0.0,
+    "confirm_days": 1,
+    "cagr_pct": 9.8,
+    "max_dd_pct": -76.6,
+    "switches": 91,
+    "time_in_market_pct": 64.0,
+    "in_market": false,
+    "dist_pct": -66.9
+   },
+   {
+    "series": "SOXL",
+    "band_pct": 3.0,
+    "confirm_days": 1,
+    "cagr_pct": 15.2,
+    "max_dd_pct": -75.9,
+    "switches": 45,
+    "time_in_market_pct": 64.0,
+    "in_market": false,
+    "dist_pct": -66.9
+   },
+   {
+    "series": "SOXL",
+    "band_pct": 3.0,
+    "confirm_days": 2,
+    "cagr_pct": 21.6,
+    "max_dd_pct": -74.3,
+    "switches": 29,
+    "time_in_market_pct": 64.0,
+    "in_market": false,
+    "dist_pct": -66.9
+   },
+   {
+    "series": "SOXX",
+    "band_pct": 0.0,
+    "confirm_days": 1,
+    "cagr_pct": 23.6,
+    "max_dd_pct": -79.2,
+    "switches": 61,
+    "time_in_market_pct": 77.0,
+    "in_market": false,
+    "dist_pct": null
+   },
+   {
+    "series": "SOXX",
+    "band_pct": 3.0,
+    "confirm_days": 1,
+    "cagr_pct": 16.6,
+    "max_dd_pct": -86.3,
+    "switches": 25,
+    "time_in_market_pct": 77.0,
+    "in_market": false,
+    "dist_pct": null
+   },
+   {
+    "series": "SOXX",
+    "band_pct": 5.0,
+    "confirm_days": 1,
+    "cagr_pct": 26.7,
+    "max_dd_pct": -77.8,
+    "switches": 11,
+    "time_in_market_pct": 77.0,
+    "in_market": false,
+    "dist_pct": null
+   },
+   {
+    "series": "SOXX",
+    "band_pct": 3.0,
+    "confirm_days": 2,
+    "cagr_pct": 19.0,
+    "max_dd_pct": -86.4,
+    "switches": 15,
+    "time_in_market_pct": 77.0,
+    "in_market": false,
+    "dist_pct": null
+   }
+  ],
+  "buy_hold": {
+   "cagr_pct": 18.0,
+   "max_dd_pct": -90.5,
+   "final_multiple": 4.53
+  },
+  "regime_note": "同一套 200 日線濾網，分別用 SOXL 自身與標的指數當訊號；無交易成本，帶寬敏感度高，請看整張表而非單一數字",
+  "atr14": 7.18,
+  "atr_pct": 17.91
+ },
+ "beginner": {
+  "buy": {
+   "answer": "先別買，等確認",
+   "emoji": "⏸",
+   "text": "評級「中立 / 觀望」：多空因子打平，沒有買訊。等 收盤站上 EMA5 $40.22 且量能 RVOL ≥ 1.2 → 條件成立後次日開盤進場（反彈單） 再說。",
+   "basis": "trade_plan.side=no_trade, rating_5=3, rr_blend=1.54"
+  },
+  "biggest_thing": "今天最大的事：EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say（Reuters，12/24 05:19 台北）→ 🏛️ 政策與關稅，對 SOXL 利空：關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。",
+  "flash_label": "偏空",
+  "holder": "硬停損 $31.60（1.2×ATR 停損）；移動停損 $22.94（距現價 -42.7%），每日隨 22 日高上移、不下移；反彈到 $40.22 / $44.43 先減碼",
+  "watch": {
+   "label": "條件買點，收盤站上才算",
+   "price": 40.22
+  },
+  "risk_48h": [
+   "12/25（五） 美股休市（NYSE 假日）",
+   "地緣風險升溫（Reuters：Russia strikes Kyiv offices of International Committee of the Red Cros…）",
+   "關稅 / 出口管制收緊（Reuters：EXCLUSIVE: China weighs broader rare earth export curbs in showdown ov…）",
+   "聯準會偏鷹（Reuters：Sticky US inflation keeps Fed on track for 2027 rate hikes）"
+  ],
+  "lines": [
+   "現在該不該買？⏸ 先別買，等確認。評級「中立 / 觀望」：多空因子打平，沒有買訊。等 收盤站上 EMA5 $40.22 且量能 RVOL ≥ 1.2 → 條件成立後次日開盤進場（反彈單） 再說。",
+   "今天最大的事：EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say（Reuters，12/24 05:19 台北）→ 🏛️ 政策與關稅，對 SOXL 利空：關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。",
+   "已持有的人：硬停損 $31.60（1.2×ATR 停損）；移動停損 $22.94（距現價 -42.7%），每日隨 22 日高上移、不下移；反彈到 $40.22 / $44.43 先減碼。",
+   "明天只盯一個價：$40.22（條件買點，收盤站上才算）。",
+   "48 小時內風險：12/25（五） 美股休市（NYSE 假日）；地緣風險升溫（Reuters：Russia strikes Kyiv offices of International Committee of the Red Cros…）；關稅 / 出口管制收緊（Reuters：EXCLUSIVE: China weighs broader rare earth export curbs in showdown ov…）；聯準會偏鷹（Reuters：Sticky US inflation keeps Fed on track for 2027 rate hikes）。"
+  ]
+ },
+ "flash": {
+  "as_of_tpe": "2026-12-24 10:18",
+  "window_h": 36,
+  "label": "偏空",
+  "net": -0.56,
+  "n_relevant": 748,
+  "beginner_line": "今天最大的事：EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say（Reuters，12/24 05:19 台北）→ 🏛️ 政策與關稅，對 SOXL 利空：關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。",
+  "top": [
+   {
+    "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+    "publisher": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+    "time_tpe": "12/24 05:19",
+    "age_h": 5.0,
+    "category": "政策與關稅",
+    "emoji": "🏛️",
+    "impact": -2,
+    "why_zh": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。"
+   },
+   {
+    "title": "Russia strikes Kyiv offices of International Committee of the Red Cross, Ukrainian minister says",
+    "publisher": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdmpkNmVHUDV1Q0hwZVFaTGRBNXNsU3pFdXItWnNabld4a213UGhoN2twZGhtZEdGeFhieFJPVVpnd1p6ZzRJSVNUXzlSQ1h0SG42cWt5T3hDY2N0TFVjMHpGVmNmQkFDU2lER3VRRU1sOXcwd2JweFpLNzJQNGNHdzlOUkNVUks5QjB1WFM1WnhkWmREWmRiSk1wN2xYZmUzbVdUeG9sTHZEQjVvNDI2WXRtZHlYVmlWOGUwbnVmSQ?oc=5",
+    "time_tpe": "12/24 03:15",
+    "age_h": 7.1,
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "impact": -2,
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+   },
+   {
+    "title": "Trump Signals Doubts Over Chip Curbs as China Weighs Retaliation",
+    "publisher": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNHhyLXB5aUV0bHY3TEVqRWtjcHozaU1OUWFFQkxXZGNmbFBQdkRkcjNHc3hUa1FzZEx2UzJPcVpIXy04dThwNjBoOXZxUUlMNWszVmx3andPdjB3Z2FJekVzY195VkxYZWdHNlVNZ1lMaC0zaEtVZG5xN3pBZGZQSGtHb2dRM2JQN3FoVGNyUFdka3dfMDFRa1lCR2RoT0lBbGlxbEh1WG9nMzdnMXV5Ym1WQWsydw?oc=5",
+    "time_tpe": "12/24 00:45",
+    "age_h": 9.6,
+    "category": "政策與關稅",
+    "emoji": "🏛️",
+    "impact": -2,
+    "why_zh": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。"
+   },
+   {
+    "title": "Russian drone damages Canadian building in Ukraine",
+    "publisher": "BNN Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZTgyanRDdThVS0ZUanZBa0pVRFM0VmRNMVkzWEhZMG1HY1JnZk9lR01CZ2hhSWRmRlZaSVFhOFdib25DSklTclZiVC1GQ1JrSXF3dUlKTmVPcGZ0SDNyZHFHZ3E3eVJOVndNTGVMNmMxTnBFNk1Kcl9rbUpOTE9SZC05UjJMak5PNl8teDZmYjhBYXpCd3ZIQ1k0ZGJONlc1ZlFla21JeDZtaDNnZVRsSm40SFp4Rkk?oc=5",
+    "time_tpe": "12/24 00:28",
+    "age_h": 9.8,
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "impact": -2,
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+   },
+   {
+    "title": "S&P Warns Nvidia Could Face Another Painful Downgrade",
+    "publisher": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmtTSDAtMzFiWW1CNVQ0RGlVWk1IRDl6NHNpVDl2UmtjdndkVGk1RXJ5dUdiZU8ycGRNa21FRl9rbmVSTGxuLWpKWVdwUVNSMTRWUjNwVjhGOVd2VWNqeFRPOWxydVIxVi1wV21OaktnM05GS2RBdlQya1YwXy1XOExMOFgwRDFxNnRXb2JXa1A0UU5J?oc=5",
+    "time_tpe": "12/24 04:13",
+    "age_h": 6.1,
+    "category": "半導體與 AI",
+    "emoji": "🔧",
+    "impact": -2,
+    "why_zh": "龍頭財報、訂單或資本支出轉弱：AI 資本支出是這輪半導體行情的核心，轉弱會壓低整個 SOXX。"
+   },
+   {
+    "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+    "publisher": "Reuters",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+    "time_tpe": "12/24 06:00",
+    "age_h": 4.3,
+    "category": "聯準會與利率",
+    "emoji": "🏦",
+    "impact": -1,
+    "why_zh": "聯準會偏鷹（升息、延後降息、利率維持高檔）：殖利率上升壓縮高估值成長股，半導體首當其衝。"
+   },
+   {
+    "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
+    "publisher": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
+    "time_tpe": "12/24 05:51",
+    "age_h": 4.5,
+    "category": "半導體與 AI",
+    "emoji": "🔧",
+    "impact": 1,
+    "why_zh": "龍頭財報、訂單或資本支出轉強：直接推升 SOXX 成分股。"
+   },
+   {
+    "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
+    "publisher": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+    "time_tpe": "12/24 05:40",
+    "age_h": 4.6,
+    "category": "經濟數據",
+    "emoji": "📊",
+    "impact": 1,
+    "why_zh": "數據降溫：降息預期升高、殖利率回落，對成長股有利。"
+   }
+  ],
+  "more": [
+   {
+    "title": "Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies",
+    "publisher": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2NqekdENGRXYzJFby1kVUlScVhINVRfLXVVMVMtWTFya211c1QydjZuNXRNYmVLRkIwZDFiUjNoZ3dmWGJnQ1JnTWJicXFiQUZYRGcwUGpFbWtadnVIdy1RUElIdHEyVFdXS2NzdWN1b3pQVE1aTVlwYkxhNl9tbmk2LWZMb1pWcG4td1dpLWFlRFgwUTBxSDhXSUZDSTRudnprYnpHVFdHMHRjOWRpQkRXcw?oc=5",
+    "time_tpe": "12/23 22:31",
+    "age_h": 11.8,
+    "category": "政策與關稅",
+    "emoji": "🏛️",
+    "impact": -2,
+    "why_zh": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。"
+   },
+   {
+    "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+    "publisher": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1YTg2MmM1cHNFTERhU1o5OXRST2FtNERNNWJCb3E0MFhGckFrNlR3YzFxZzR3UENHcUJnSlFXTDVaenZxWnpxNHltRjAtS1Nhc21Od3laUFNzbE9pX3huT29oOXJDY1cyczdpU3BUeV9maWJLYllVQlVBVlE1OXc?oc=5",
+    "time_tpe": "12/24 01:22",
+    "age_h": 8.9,
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "impact": -2,
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+   },
+   {
+    "title": "Oil prices slide after Trump rules out near-term strikes on Iran (USO:NYSEARCA)",
+    "publisher": "Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR2JzU3FzMXdILUZVRHRQUkRHbU5ZSXlCajkxWWdQVFZKeVNpbThNdTEzVWNzOEFMaW1uYzFWY0lUSkM4bFhoUFlydjc1b0syV2dKaEZ1Q2pud09vRXJJNDF2M1FiOFczY0syQ3NxZjlfQ0NLQzFfRHlrV0xGLXlmb2hQNHg3bm9lZjI1OEpqTVBmWWM4Xzl6TG03ZGtVVDVSZWxZXw?oc=5",
+    "time_tpe": "12/24 08:10",
+    "age_h": 2.1,
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "impact": -2,
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+   },
+   {
+    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "publisher": "BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5VVBhT21nN2paU2lsNHQ5QV9MN3UxVENLaGhzbERObUs2R3JGR21RaHlCbktTMG1VenBRbUZ0ZHlPZjlJZ19MT2NCOWpaTWV1UzNyUVpsZVNKTzg?oc=5",
+    "time_tpe": "12/24 07:54",
+    "age_h": 2.4,
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "impact": -2,
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+   },
+   {
+    "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
+    "publisher": "Axios",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
+    "time_tpe": "12/24 04:12",
+    "age_h": 6.1,
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "impact": -2,
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+   },
+   {
+    "title": "How Iraq’s new strongman is gaining from America’s war with Iran",
+    "publisher": "The Economist",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGJyWkJkU0N6dm96a3YyWWtrdV9YbnJPMzBpMFhiTjlJWW9IMzNLT2FRQkhXUUV4U0dRdGtGZXlBSFBINHBWSzN0YmMwTTVQZE5GQ0Z5RmlHWDI4NUlheHVNZ0k1RVZEYlByeTRUSUFIOEFQQjBxQkxfNEItcFFWVUFIYkFuQ1lQZ3VWbTNyTzA3VWpNM0REWXkzaHJ3dTNXT244TVRPN0FvSjNFQ2hHN2lPTGdDLVkxQ0RGR0tJMA?oc=5",
+    "time_tpe": "12/24 04:08",
+    "age_h": 6.2,
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "impact": -2,
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+   },
+   {
+    "title": "Broadcom Stock Fell on Chip Export Curbs. Why It Just Got Upgraded to Buy.",
+    "publisher": "Barron's",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTWhzeGpTZlpKWjVRYjhzZ3ltSWU5dmJLemFkcGNoWWI1Uy1VNWpIcmN0X2wzZm5rOTFTSFItdVcwODg2ZUI4TXRtMW5TOHZ4TXZfN2xpQ0YzUTRxNzFTbmJVQWtkRmhlYnlyZHVqSnBHUFZFYXJ1aVc5RG8xSGdxaVRrSEpGdi11VkdJ?oc=5",
+    "time_tpe": "12/24 03:26",
+    "age_h": 6.9,
+    "category": "政策與關稅",
+    "emoji": "🏛️",
+    "impact": -2,
+    "why_zh": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。"
+   },
+   {
+    "title": "MP Materials, USA Rare Earth Stocks Surge as China Weighs Rare-Earth Export Ban",
+    "publisher": "Barron's",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUIwdHRLNm5SZzRYZ2xZX0J5TlZMajNsSzBhWGZUUExpR0U1NEQwT3FQVnhOSll1Q1kzZ0dvdnR2LWJuNllucFJTbmhxS2hfN1RxbndPV0stbmZFWHRlTkVxUU5fQm5HZFdNaVJ1SE5ZQzgxS0JXa1BSeElIeTVzd1FaUHpmQjNob2pHS3N5N25MeDZ1N2Z4dg?oc=5",
+    "time_tpe": "12/24 03:20",
+    "age_h": 7.0,
+    "category": "政策與關稅",
+    "emoji": "🏛️",
+    "impact": -2,
+    "why_zh": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。"
+   },
+   {
+    "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+    "publisher": "Axios",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
+    "time_tpe": "12/24 03:16",
+    "age_h": 7.0,
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "impact": -2,
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+   },
+   {
+    "title": "Chip equipment stocks face biggest risk from tighter China export curbs (ASML)",
+    "publisher": "Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakhyTHhiWk9XNmJFRUxNc2JNTTA1TjgybERKRUdsYlhmbHpFcGxGQXVuQUVSZGk1Z3ctQ0ZvU0xPZkliLURESVZMNHJwM2Y2X05kU3k0cXdscGlrRF9Uc2xwXzhUZUZDQWx1M1E3aDlJV0JSWTQ1Sml6ck1sclJqNmg3M214SnZkMndBNWhFNlJXSWpHYy1Id0NWODF4OFMzbjI5RmdfMjRSa25ySUE?oc=5",
+    "time_tpe": "12/24 02:06",
+    "age_h": 8.2,
+    "category": "政策與關稅",
+    "emoji": "🏛️",
+    "impact": -2,
+    "why_zh": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。"
+   },
+   {
+    "title": "Chip stocks under pressure as export curbs weigh on equipment makers (NVDA)",
+    "publisher": "Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1MzZ29KNjFxWGRpZXBzNk1OOXprRjNEQVR5M0RGSHdQcmQ1VHBfeEU1NVRQQm5OR0Z5UDVIcWtGVDMxUFVRWkNJckFfZDJKSENHMG5FR3JuVFJrTXY4cVNFV1NEUWJqNWM5aWd6SHdDUElfdWpaUERFSDdYS0g3OWNRblFIak5nZ0dPblkzbm1lSnRyRG5XNjdzSHE?oc=5",
+    "time_tpe": "12/24 01:31",
+    "age_h": 8.8,
+    "category": "政策與關稅",
+    "emoji": "🏛️",
+    "impact": -2,
+    "why_zh": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。"
+   },
+   {
+    "title": "Rare earth stocks rally as China said to weigh retaliation for U.S. chip bill (USAR:NASDAQ)",
+    "publisher": "Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1A3Tk5OekJMb19ZWHVid2hMSUVwYlo0TE5RVWhHV1kwSXA4T1ByaThzM1NMMkRtOHdkYTc1UDlQTXZpSnktaC1hY3Z3bXdtX09QWFFFbFVhcklwa09FaFBHS3dVaUlvZEJBUDF6TVNSd0sxU1dBZjF2RGR5Yk1iVkJ5cklnZ2VnTVVQMExJS1dHcGUtRXFLYWl5WFhxMTk1bzRjQm5xNUp5Y2pqYXpiTWo5Tno?oc=5",
+    "time_tpe": "12/23 23:02",
+    "age_h": 11.3,
+    "category": "政策與關稅",
+    "emoji": "🏛️",
+    "impact": -2,
+    "why_zh": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。"
+   }
+  ],
+  "flags": {
+   "fed_statement_24h": false,
+   "geo_escalation_24h": true,
+   "tariff_shock_24h": true,
+   "capex_warning_24h": false,
+   "fed_hawkish_24h": true
+  },
+  "flag_evidence": {
+   "geo_escalation_24h": {
+    "title": "Russia strikes Kyiv offices of International Committee of the Red Cross, Ukrainian minister says",
+    "publisher": "Reuters",
+    "time_tpe": "12/24 03:15"
+   },
+   "tariff_shock_24h": {
+    "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+    "publisher": "Reuters",
+    "time_tpe": "12/24 05:19"
+   },
+   "fed_hawkish_24h": {
+    "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+    "publisher": "Reuters",
+    "time_tpe": "12/24 06:00"
+   }
+  },
+  "cautions": [
+   {
+    "flag": "geo_escalation_24h",
+    "text": "地緣風險 24 小時內升溫：進場前先看開盤 30 分鐘與 VIX/VIX3M，倒掛（≥ 1.0）就不進。",
+    "evidence": {
+     "title": "Russia strikes Kyiv offices of International Committee of the Red Cross, Ukrainian minister says",
+     "publisher": "Reuters",
+     "time_tpe": "12/24 03:15"
+    }
+   },
+   {
+    "flag": "tariff_shock_24h",
+    "text": "關稅 / 出口管制收緊：半導體是直接受害者，當天的反彈單勝率沒有歷史依據，寧可晚一天。",
+    "evidence": {
+     "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "publisher": "Reuters",
+     "time_tpe": "12/24 05:19"
+    }
+   },
+   {
+    "flag": "fed_hawkish_24h",
+    "text": "聯準會偏鷹的消息在 24 小時內：殖利率若續升，成長股反彈空間受限。",
+    "evidence": {
+     "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+     "publisher": "Reuters",
+     "time_tpe": "12/24 06:00"
+    }
+   }
+  ],
+  "by_category": [
+   {
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "n": 243,
+    "neg": 119,
+    "pos": 24
+   },
+   {
+    "category": "半導體與 AI",
+    "emoji": "🔧",
+    "n": 180,
+    "neg": 38,
+    "pos": 15
+   },
+   {
+    "category": "政策與關稅",
+    "emoji": "🏛️",
+    "n": 162,
+    "neg": 80,
+    "pos": 8
+   },
+   {
+    "category": "經濟數據",
+    "emoji": "📊",
+    "n": 75,
+    "neg": 7,
+    "pos": 8
+   },
+   {
+    "category": "聯準會與利率",
+    "emoji": "🏦",
+    "n": 48,
+    "neg": 19,
+    "pos": 1
+   },
+   {
+    "category": "市場波動",
+    "emoji": "📉",
+    "n": 40,
+    "neg": 10,
+    "pos": 7
+   }
+  ],
+  "seeking_alpha": [
+   {
+    "title": "Semiconductor valuations tumble below S&P 500 as Micron tops low P/E list",
+    "link": "https://seekingalpha.com/symbol/SOXL/news?source=feed_symbol_SOXL",
+    "symbol": "SOXL",
+    "kind": "新聞",
+    "time_tpe": "12/24 02:45",
+    "age_h": 7.6,
+    "category": "半導體與 AI",
+    "impact": -1,
+    "tone": "利空"
+   },
+   {
+    "title": "Chip equipment stocks face biggest risk from tighter China export curbs",
+    "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+    "symbol": "NVDA",
+    "kind": "新聞",
+    "time_tpe": "12/24 02:06",
+    "age_h": 8.2,
+    "category": "政策與關稅",
+    "impact": -2,
+    "tone": "利空"
+   },
+   {
+    "title": "Chip stocks under pressure as export curbs weigh on equipment makers",
+    "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+    "symbol": "NVDA",
+    "kind": "新聞",
+    "time_tpe": "12/24 01:31",
+    "age_h": 8.8,
+    "category": "政策與關稅",
+    "impact": -2,
+    "tone": "利空"
+   },
+   {
+    "title": "Nvidia: The Valuation Has Collapsed, But The Growth Story Remains Intact",
+    "link": "https://seekingalpha.com/article/4979988-nvidia-the-valuation-has-collapsed-but-the-growth-story-remains-intact?source=feed_symbol_NVDA",
+    "symbol": "NVDA",
+    "kind": "分析",
+    "time_tpe": "12/24 01:16",
+    "age_h": 9.0,
+    "category": "半導體與 AI",
+    "impact": 0,
+    "tone": "中性"
+   },
+   {
+    "title": "Nvidia chips in enemy drone report could increase regulatory scrutiny: analysts",
+    "link": "https://seekingalpha.com/symbol/NVDA/news?source=feed_symbol_NVDA",
+    "symbol": "NVDA",
+    "kind": "新聞",
+    "time_tpe": "12/24 01:09",
+    "age_h": 9.2,
+    "category": "半導體與 AI",
+    "impact": 0,
+    "tone": "中性"
+   },
+   {
+    "title": "Here's How Low The AI Trade Could Go",
+    "link": "https://seekingalpha.com/article/4979980-heres-how-low-the-ai-trade-could-go?source=feed_symbol_SOXX",
+    "symbol": "SOXX",
+    "kind": "分析",
+    "time_tpe": "12/24 00:39",
+    "age_h": 9.7,
+    "category": null,
+    "impact": 0,
+    "tone": "中性"
+   },
+   {
+    "title": "2 Chip Stocks To Ride AI's Storm",
+    "link": "https://seekingalpha.com/article/4979965-2-chip-stocks-to-ride-ais-storm?source=feed_symbol_SOXX",
+    "symbol": "SOXX",
+    "kind": "分析",
+    "time_tpe": "12/23 23:41",
+    "age_h": 10.6,
+    "category": "半導體與 AI",
+    "impact": 0,
+    "tone": "中性"
+   },
+   {
+    "title": "The New AI Chip Bill Just Saved The Memory Bulls' Christmas",
+    "link": "https://seekingalpha.com/article/4979953-the-new-ai-chip-bill-just-saved-the-memory-bulls-christmas?source=feed_symbol_SOXX",
+    "symbol": "SOXX",
+    "kind": "分析",
+    "time_tpe": "12/23 22:48",
+    "age_h": 11.5,
+    "category": null,
+    "impact": 0,
+    "tone": "中性"
+   }
+  ],
+  "method": "Google News RSS 搜尋 + Fed 新聞稿 + CNBC / MarketWatch + Seeking Alpha（Wall Street Breakfast、Market Outlook、Macro View、SOXL / SOXX / NVDA 個股）；關鍵字分類（整字比對，非 LLM）；影響分 −2…+2；排序 = |影響| × 新鮮度 × 來源權重；每類最多 2 則；旗標需 24 小時內且來源權重 ≥ 0.7。",
+  "errors": []
+ },
+ "dashboard": {
+  "as_of": "2026-12-23",
+  "gauges": [
+   {
+    "key": "add_on",
+    "title": "SOXL 能不能加碼？",
+    "value": "先不加碼",
+    "short": "先不加碼",
+    "light": "yellow",
+    "emoji": "🟡",
+    "meaning": "評級「觀望」：多空打平，沒有買訊。等收盤站回 20 日線 $37.89 或計畫的觸發條件成立再說。",
+    "detail": "既有部位守 $31.60",
+    "fields": [
+     "trade_plan.side",
+     "trade_plan.tradeable",
+     "verdict.rating_5",
+     "trade_plan.holder.trail_breached",
+     "crash_risk.score",
+     "sentiment.vix.ratio_vix_3m",
+     "levels.sma20"
+    ],
+    "caveat": ""
+   },
+   {
+    "key": "macro",
+    "title": "現在的宏觀消息",
+    "value": "偏空｜🏛️ EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say（Reuters）",
+    "short": "偏空，有旗標",
+    "light": "red",
+    "emoji": "🔴",
+    "meaning": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。",
+    "detail": "10Y 5.020%（+0.0 bps）；油 $61.21（+3.08%）；VIX 17.35（+2.06%）；美元 29.68（-0.03%）",
+    "fields": [
+     "flash.label",
+     "flash.top[0]",
+     "flash.flags",
+     "macro.kpis[TNX_10Y|BRENT|VIX|DXY]",
+     "events.upcoming"
+    ],
+    "caveat": "時事是關鍵字規則分類（非 LLM）；宏觀數字為前一交易日收盤"
+   },
+   {
+    "key": "soxx",
+    "title": "費半（SOXX）整體走向",
+    "value": "年線下方反彈｜$143.13（+1.79%）",
+    "short": "年線下方反彈 +11%/20日",
+    "light": "yellow",
+    "emoji": "🟡",
+    "meaning": "費半在修正或反彈的半路：SOXL 的 3 倍槓桿會把這段震盪放大，只做有停損的單。",
+    "detail": "5 日 +4.6%、20 日 +11.3%；距 20MA +3.9%、50MA -2.7%、200MA -12.3%；16 檔成分股站上 50MA 37.5%、200MA 31.2%；年線濾網：空手（出場線 n/a）",
+    "fields": [
+     "soxx_stats",
+     "breadth.above_sma50_pct",
+     "breadth.above_sma200_pct",
+     "trade_plan.regime.underlying"
+    ],
+    "caveat": ""
+   },
+   {
+    "key": "whales",
+    "title": "大戶怎麼走",
+    "value": "資料不足",
+    "short": "資料不足",
+    "light": "grey",
+    "emoji": "⚪",
+    "meaning": "CBOE 選擇權鏈沒有大單資料。",
+    "detail": "",
+    "fields": [
+     "options.whale"
+    ],
+    "caveat": ""
+   },
+   {
+    "key": "put_call",
+    "title": "Put/Call",
+    "value": "SOXL 成交 None（n/a）｜全市場個股 0.57（1 年第 29 百分位）",
+    "short": "SOXL None，個股第 29 百分位",
+    "light": "green",
+    "emoji": "🟢",
+    "meaning": "中性區：期權市場沒有極端恐慌，也沒有自滿。P/C 越高代表買 Put 避險越多。",
+    "detail": "SOXL 未平倉 P/C None；全市場總 P/C 0.89（中性 (0.75-0.9)）；個股 P/C 讀法 中性 (0.55-0.70)",
+    "fields": [
+     "options.pc_vol_ratio",
+     "options.pc_oi_ratio",
+     "sentiment.market_put_call.equity_pc",
+     "sentiment.market_put_call.equity_pc_percentile",
+     "sentiment.market_put_call.total_pc"
+    ],
+    "caveat": ""
+   },
+   {
+    "key": "crash",
+    "title": "崩跌指數",
+    "value": "2 / 100（低）",
+    "short": "2/100 低",
+    "light": "green",
+    "emoji": "🟢",
+    "meaning": "分數低不代表安全：價已在年線下，這個分數量的是「壓力持續度」，不是新頂部前兆。",
+    "detail": "沒有症狀成立；分數 ≥ 80 的歷史命中率 11.3%（基準 9.0%）；低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆",
+    "fields": [
+     "crash_risk.score",
+     "crash_risk.zone",
+     "crash_risk.active_signals",
+     "crash_risk.event_study"
+    ],
+    "caveat": ""
+   }
+  ],
+  "lights": {
+   "add_on": "yellow",
+   "macro": "red",
+   "soxx": "yellow",
+   "whales": "grey",
+   "put_call": "green",
+   "crash": "green"
+  },
+  "factor_grades": [
+   {
+    "category": "1. 期權籌碼 (Options Flow)",
+    "short": "期權籌碼",
+    "weight": 16,
+    "score": -0.5,
+    "grade": "D"
+   },
+   {
+    "category": "2. 量能結構 (Volume)",
+    "short": "量能",
+    "weight": 14,
+    "score": 0.93,
+    "grade": "B+"
+   },
+   {
+    "category": "3. 技術趨勢 (Technicals)",
+    "short": "技術趨勢",
+    "weight": 26,
+    "score": -1.0,
+    "grade": "D-"
+   },
+   {
+    "category": "4. 板塊廣度 (Heat Map Breadth)",
+    "short": "廣度",
+    "weight": 10,
+    "score": 1.4,
+    "grade": "A"
+   },
+   {
+    "category": "5. 宏觀跨資產 (Macro)",
+    "short": "宏觀",
+    "weight": 10,
+    "score": -0.7,
+    "grade": "D-"
+   },
+   {
+    "category": "6. 市場情緒 (Sentiment, 逆勢指標)",
+    "short": "情緒",
+    "weight": 15,
+    "score": 0.2,
+    "grade": "C+"
+   },
+   {
+    "category": "7. 消息面 (News Sentiment)",
+    "short": "消息",
+    "weight": 6,
+    "score": -1.0,
+    "grade": "D-"
+   }
+  ],
+  "overall_grade": "C-",
+  "voices": {
+   "rows": [
+    {
+     "voice": "量化評級（24 因子）",
+     "reading": "中立 / 觀望（綜合 -0.18）",
+     "tone": "neutral",
+     "field": "verdict"
+    },
+    {
+     "voice": "訊號驗證（10 年回測）",
+     "reading": "沒有驗證過的買點（不開新倉）",
+     "tone": "neutral",
+     "field": "trade_plan.side"
+    },
+    {
+     "voice": "時事 / 宏觀（36 小時）",
+     "reading": "偏空（淨影響 -0.56）",
+     "tone": "bear",
+     "field": "flash.label"
+    },
+    {
+     "voice": "費半趨勢（SOXX）",
+     "reading": "年線下方反彈",
+     "tone": "neutral",
+     "field": "dashboard.soxx_stats.trend"
+    }
+   ],
+   "n_bear": 1,
+   "n_neutral": 3,
+   "n_bull": 0,
+   "summary": "四個聲音：1 空 / 3 中性 / 0 多 → 沒有任何多方聲音：不加碼、不開新倉"
+  },
+  "soxx_stats": {
+   "available": true,
+   "source": "nasdaq_10y",
+   "date": "2026-12-23",
+   "close": 143.13,
+   "ret_1d": 1.79,
+   "ret_5d": 4.6,
+   "ret_20d": 11.28,
+   "sma20": 137.76,
+   "sma50": 147.11,
+   "sma200": 163.25,
+   "dist_sma20_pct": 3.9,
+   "dist_sma50_pct": -2.7,
+   "dist_sma200_pct": -12.3,
+   "above_sma20": true,
+   "above_sma50": false,
+   "above_sma200": false,
+   "high_20d": 148.78,
+   "low_20d": 127.98,
+   "drawdown_52w_pct": -34.4,
+   "trend": "年線下方反彈（站回 20 日線，年線仍在頭上）",
+   "light": "yellow"
+  },
+  "one_liner": "加碼：🟡 先不加碼｜宏觀：🔴 偏空，有旗標｜費半：🟡 年線下方反彈 +11%/20日｜大戶：⚪ 資料不足｜P/C：🟢 SOXL None，個股第 29 百分位｜崩跌：🟢 2/100 低",
+  "method": "六個儀表全部由既有欄位推導（欄位名在每個儀表的 fields）；燈號規則寫在 soxl_quant/dashboard.py；因子等級 = 24 因子評分表的 7 個類別平均分對應 A+（≥1.5）… F（<−1.0），借用 Seeking Alpha 因子等級的呈現方式，不是 Seeking Alpha 的評級。"
+ },
+ "scenarios": [
+  {
+   "key": "A",
+   "tone": "bull",
+   "title": "劇本 A：超跌反彈 (10 日內 ≥ +10%)",
+   "prob": 42,
+   "trigger": "收盤站回 EMA5 $40.22，並帶量突破 Fib 23.6% 反彈位 $44.43",
+   "target": "反彈目標 Fib 23.6% 反彈位 $44.43",
+   "action": "只做反彈、不做趨勢多單：分批小量 (≤1/3 部位)，反彈至第一道反壓減碼；守住進場日低點為停損。"
+  },
+  {
+   "key": "B",
+   "tone": "neutral",
+   "title": "劇本 B：區間築底 / 弱勢盤整 (±10% 以內)",
+   "prob": 37,
+   "trigger": "在 EMA10 $39.29 ~ EMA5 $40.22 之間來回",
+   "target": "等待 20MA $37.89 走平、崩跌前兆分數回落 <60、成分股站回月線比例 >40%",
+   "action": "觀望為主；可用賣出價外 Put (Put 牆附近) 收高 IV 權利金，或等底部型態 (W 底 / 突破下降趨勢線) 再進場。"
+  },
+  {
+   "key": "C",
+   "tone": "bear",
+   "title": "劇本 C：續跌 (10 日內 ≤ -10%)",
+   "prob": 21,
+   "trigger": "收盤跌破 EMA10 $39.29 → 下探 20MA 月線 $37.89",
+   "target": "",
+   "action": "嚴守停損、不攤平 3x 槓桿；留意 SOXS/避險 Put 成本已高 (IV 極高)，避免在恐慌高點追買避險。"
+  }
+ ],
+ "checklist": [
+  {
+   "item": "收盤站回 20 日均線 (多頭停損線)",
+   "ok": true,
+   "now": "現價 $40.05 vs 20MA $37.89"
+  },
+  {
+   "item": "崩跌前兆分數 < 60 (症狀負荷回到歷史中位數以下)",
+   "ok": true,
+   "now": "2/100"
+  },
+  {
+   "item": "VIX 期限結構回到正價差 (VIX/VIX3M < 0.92)",
+   "ok": true,
+   "now": "0.906"
+  },
+  {
+   "item": "成分股站上 20MA 比例 > 40%",
+   "ok": true,
+   "now": "75%"
+  },
+  {
+   "item": "大戶期權淨方向轉正 (≥ 0)",
+   "ok": true,
+   "now": "None"
+  },
+  {
+   "item": "MACD 柱體連續 2 日收斂 / 翻正 (動能止跌)",
+   "ok": true,
+   "now": "Hist +2.65"
+  },
+  {
+   "item": "Fear & Greed 從極度恐懼區回升 (> 25 且上升)",
+   "ok": true,
+   "now": "48.7 (前值 44.1)"
+  },
+  {
+   "item": "5 日上漲/下跌量能比 > 1 (買盤回流)",
+   "ok": false,
+   "now": "20D U/D 0.96x"
+  }
+ ],
+ "watch": [
+  "價格：守 $39.29（EMA10）、攻 $40.22（EMA5）",
+  "期權：n/a 到期（Max Pain $n/a，P/C n/a）；Gamma 翻正位 $None",
+  "情緒：Fear & Greed 48.7 是否回升 >25；VIX 17.35 與期限結構 0.906（<0.92 才算回穩）",
+  "板塊：16 檔成分股站上 20MA 比例 75% → 目標 >40%；大戶期權淨方向 n/a → 轉正",
+  "崩跌前兆分數 2 → 回落 <60"
+ ],
+ "news": {
+  "articles_total": 1215,
+  "sources": {
+   "yahoo": 0,
+   "google": 978,
+   "rss": 237
+  },
+  "bull_7d": 96,
+  "bear_7d": 151,
+  "bull_bear_ratio": 0.64,
+  "themes_7d": [
+   {
+    "tag": "個股動能/買盤利多",
+    "count": 30
+   },
+   {
+    "tag": "獲利了結/基本面利空",
+    "count": 17
+   },
+   {
+    "tag": "內部人/機構減持",
+    "count": 6
+   },
+   {
+    "tag": "訂單/資本支出利多",
+    "count": 6
+   },
+   {
+    "tag": "AI 估值/融資疑慮",
+    "count": 6
+   },
+   {
+    "tag": "殖利率/通膨/關稅宏觀利空",
+    "count": 5
+   }
+  ],
+  "by_day": [
+   {
+    "date": "2026-12-24",
+    "bull_count": 9,
+    "bear_count": 5,
+    "neutral_count": 7,
+    "net_sentiment_ratio": 0.29,
+    "soxl_perf": "非交易日 / 尚未收盤"
+   },
+   {
+    "date": "2026-12-23",
+    "bull_count": 42,
+    "bear_count": 51,
+    "neutral_count": 115,
+    "net_sentiment_ratio": -0.1,
+    "soxl_perf": "$40.05 (+4.98%)"
+   },
+   {
+    "date": "2026-12-22",
+    "bull_count": 14,
+    "bear_count": 54,
+    "neutral_count": 103,
+    "net_sentiment_ratio": -0.59,
+    "soxl_perf": "$38.15 (-13.77%)"
+   },
+   {
+    "date": "2026-12-21",
+    "bull_count": 11,
+    "bear_count": 20,
+    "neutral_count": 60,
+    "net_sentiment_ratio": -0.29,
+    "soxl_perf": "$44.24 (-2.28%)"
+   },
+   {
+    "date": "2026-12-20",
+    "bull_count": 7,
+    "bear_count": 3,
+    "neutral_count": 13,
+    "net_sentiment_ratio": 0.4,
+    "soxl_perf": "非交易日 / 尚未收盤"
+   },
+   {
+    "date": "2026-12-19",
+    "bull_count": 3,
+    "bear_count": 6,
+    "neutral_count": 18,
+    "net_sentiment_ratio": -0.33,
+    "soxl_perf": "非交易日 / 尚未收盤"
+   },
+   {
+    "date": "2026-12-18",
+    "bull_count": 10,
+    "bear_count": 12,
+    "neutral_count": 30,
+    "net_sentiment_ratio": -0.09,
+    "soxl_perf": "$45.27 (+0.38%)"
+   }
+  ],
+  "top_bull": [
+   {
+    "title": "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions",
+    "publisher": "Nasdaq",
+    "tag": "個股動能/買盤利多",
+    "time_utc": "02:16",
+    "link": "https://www.nasdaq.com/articles/stocks-finish-higher-positive-us-economic-news-and-easing-trade-tensions"
+   },
+   {
+    "title": "\"Santa Has Arrived\": U.S. Semiconductor Stocks Rebound, a 'Slight' Boost… Warm KOSPI, What It Takes to Sustain the Rally",
+    "publisher": "머니투데이",
+    "tag": "個股動能/買盤利多",
+    "time_utc": "02:01",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhdzZQTDNWVU5GSEV6X1FjaGRpMHBDVVBzUS1ZdzdwNkx2c3hDTHQ4NVZwTHZxTHlVMXlYRmJqT3hST2dhZFFQMGE2dS1GMldEZUlhNVZKb1oxTmRRbjJVMHdxZTFOX1BQcHF1Qg?oc=5"
+   },
+   {
+    "title": "Japanese Shares Open Higher on Semiconductor Gains, Muted Producer Prices",
+    "publisher": "Moomoo",
+    "tag": "個股動能/買盤利多",
+    "time_utc": "02:01",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV3FscldocE04Uy1KU0ZRN0ptajJyQlhKeEhqdS00WjNlU3NGVGdheF9iN0xnakpnQlEta3ZnZS1DUlhNV0lfTlJxVEY0Yi0yMDFncm0xdlVEQmc2dHR0ckpseU1QMGszcnZBYXlHTk1VREJkMWQ4c3BmMHJrT1l5QkdNTmc3WnNSS3dJQmxrV1U1V21wTTlPdE1RRmhRVWVZODc4RFdHSVlFYmxyRlZfX2dsZDl2SFE?oc=5"
+   },
+   {
+    "title": "Japan's Nikkei Stock Average briefly recovers 61,000 level as AI, semiconductor shares bought back; U.S. stock gains ease caution",
+    "publisher": "BigGo Finance",
+    "tag": "個股動能/買盤利多",
+    "time_utc": "01:25",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKU2U4cGRxTWE3NGFiTUlwZWFzUFdmWjhFNXB1bTl1azNjTFVFblN4TEhHVzg5cmpOcEpQSWhOWlBVc3JjYUR4OFltQkkzYXR3Yy04dk11WVBRdGVXeEltN2NpQ20za0RVZDBJVGk3bGtBNF9Tb0E?oc=5"
+   },
+   {
+    "title": "Micron Is “Sold Out Until the End of 2028,” per Stephanie Link. Even Micron’s CEO Doesn’t Claim That Much",
+    "publisher": "TIKR.com",
+    "tag": "個股動能/買盤利多",
+    "time_utc": "00:56",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORm5FMF9jZFdTRXVpOVFQbzhMSXVFN0ViSG9lc0IzQmIxTVFsMDdkYWRZS2dOc2Y3Rkc4TDBORlNEdnFxYVB6MVVZRjhYN0dUMm1QNkUwazhCRTBzWUJnOFNYNEVDNEZQZkNyRVV1ZEZXLThvVlY3TGZ5bE9JQS1oQThKSUxQcnBoVGN4Skh3Zmd1N3BETVlyUnBrdzdXV2dHVVZ3NDZwMGs1TDBFVTJ4dUluekQ5Z0NhTW40MEg0dDhfazQ?oc=5"
+   },
+   {
+    "title": "US chip stocks rebound late at night, Dow reclaims 50,000 points, ten Wall Street investment banks bet on another Fed rate hike in January",
+    "publisher": "BigGo Finance",
+    "tag": "宏觀緩和利多",
+    "time_utc": "00:56",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuYWpjc0lrTWFyazRQNGxqTllfSVNFcm5kNnhZY1A0QkFGazVnNDM3WVN4RmdoODNzMmx4NVpYdGZRMW9uMlpVUk5oMnJXSThiWFhZX0xrNzlKekFIR05mbTlfc0JnZEZDUUhGazF4bVk2dFFINUE?oc=5"
+   }
+  ],
+  "top_bear": [
+   {
+    "title": "Broadcom (AVGO) EVP Mark Brazeal Sells 12,657 Shares",
+    "publisher": "GuruFocus",
+    "tag": "內部人/機構減持",
+    "time_utc": "02:08",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ3gwM19UQlZfWm1xLW5OR0Q5Z182ZjNnNFNaNVZpeW1Ya2hYbTBkUXY4bHB0blNPYW9VWHlEeUo1SUV0VWJTSTAxWGYtZFBXOGFOa1hMN2xLa25Na0RuVDJzM01yQjVhcDU2algwMzNBS1FnWmItSzJ1LU4waWVtc19sZFR2RmRNUUlQQUJfa3dYdw?oc=5"
+   },
+   {
+    "title": "Do Export Curbs Change The Bull Case For ON Semiconductor Stock (ON)?",
+    "publisher": "Simply Wall St",
+    "tag": "監管/地緣政治",
+    "time_utc": "01:10",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLXR4N3ZpUGZOVUlybjZEaFlmR3FDSjFCS1J4YWlSeGxUbjFieDFKM1dLQnV1S0JSWDZOa1JsSHZCdHVCczNLMExqUE13emR6ZW81OFBfTHcwRTFRMnZBYnA0NnI3bHdDVG5GRmlsb3ZYVVl6S0xaWVhqWXZoUzhFYnVKb1YyVzJJcUFqeUVtbUJhLTc5Y3pjbTMtV3c1ekZnMG81Z3h5emN5SDBnRjIxUGowNEFuWXdDc1p6Y0FORGEzRWJGRVV2NmtoaWE2bGxsMFBLUThR0gHbAUFVX3lxTFA1QlVGU3JrY2JrT1RTTWVRTG5JVEZ4U04xUDRON05qNllOUC0tdTltOHFZREdTNlN3UmdGX3ZWSzNtMm5YbmM3cVRFejNEZmtfRWNRRlpnT2NqR29KRGthY0l4aHRJSF9tSDVIdFRTdFJVN2N6eUlwVXFsSWd6aENucm1CZDFIVUxoTXJUS0NNVXM5U0t6dmJGQ1NTdlA0ZkUwRW9uck1lT3licW5qU09MdjJSTlFpRjRmSTl2U1lQRjhWd3hWeHR3WmE3ZVlud01qcktpNVlqa09POA?oc=5"
+   },
+   {
+    "title": "Micron director MaryAnn Wright sells $3.9M in company stock",
+    "publisher": "Investing.com",
+    "tag": "內部人/機構減持",
+    "time_utc": "00:29",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZVY0Vmo0OUpwMU1odTI1X2k4T3VjZjNJazVHbmxWSFFOTzNIY0QyU0Q1QVFFM3lXM2VPS3VPbC0wZmxXNk14aVoxd0diV3pCNDNVc3Z1ZXNkLTZqOTVaLTdoWjNkTURkSXlpaDFrZEpRMnRraXREcWQtR3NBU1pvd0N3aWt0bnJ2OUoweVBvOTZTZ0w4YWVZQUd0aFd4MTBHaE52XzUzdExJRnNKZXJZQzk3OUZXSWhPY0RzZ2N6aw?oc=5"
+   },
+   {
+    "title": "Broadcom CFO sells $310,227 in company stock",
+    "publisher": "Investing.com",
+    "tag": "內部人/機構減持",
+    "time_utc": "00:29",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbkZPS21IRVJyREhwQ3NiTDVhZ1J2MlZQMDZzMk15WHdxY0ZQaE95X05iU0RUTF9VWk1qTzBkdUtESHM4TkROT2RRX0xNUnkxdnpvVGtSa2p0dFltbXF1VDdWN2xsaXN4dmRHTXdMYkNObkxUOHJGX0N5SkwzTEUwNEhtQjR0aW81WkpKVnVsR2hYemtwYmN0c0hMVVFaUm00eldhdW55bnZ3VWc?oc=5"
+   },
+   {
+    "title": "Broadcom CEO Hock Tan sells $17.2M in company stock",
+    "publisher": "Investing.com",
+    "tag": "內部人/機構減持",
+    "time_utc": "00:23",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYjlvaVF5dFM0ZEtEZXU5QU1MODBpR2dtVmFkNDJUblJlc0JqNXlXdHJRY08xcktPOEdpOUYxWHZWZHM1S0pwcGM3bU9ac0c1ak1KVVFPZ1gwVkt1SXNXYVNoWjhCSUNBQjhNd2pOOXFUMjVkNVlNVWV4dG9tMkZJSkxqMmlKSlJIMWJYU1F1YkRQdk8tSlVUOWx4Ym1qWnBHNkRNQjN2c3o3eF9RNTA1OUlSM3E?oc=5"
+   },
+   {
+    "title": "Broadcom legal chief sells $5.05 million in common stock",
+    "publisher": "Investing.com",
+    "tag": "內部人/機構減持",
+    "time_utc": "23:58",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa0daVUlxVHNwU3o1UkYwVS1jQTBJSjNGcDkzUWRUU0JZNy15cW5vSEh4d2JrSEJRX21ONFplUkRKd3Y5NUxxR2lOczBrTldYRm9hZWdpY08waWk4TUlXMWVSTGJXdzAzRW1iVVNncVlQUDFhWFRtekdjdjU1OTN2STNvYzBNU1paYWhWSEUzTWtHRzJabTJqWllnR3VYM3ozdlAtVjJXR01JX3FyTmgzVFZCUVd2ZmxyVHBz?oc=5"
+   }
+  ]
+ },
+ "events": {
+  "as_of": "2026-12-24",
+  "summary_zh": "12/24（四） 週選擇權到期；12/25（五） 美股休市（NYSE 假日）；12/31（四） 週選擇權到期；1/1（五） 美股休市（NYSE 假日）",
+  "next_fomc": {
+   "date": "2027-01-27",
+   "start": "2027-01-26",
+   "type": "fomc",
+   "days_ahead": 34,
+   "label": "FOMC 利率決議 1/26–27",
+   "detail": "決議 14:00 ET 公布、14:30 記者會；半導體與高 Beta 資產波動最大的時段",
+   "when_zh": "1/27（三）"
+  },
+  "upcoming": [
+   {
+    "date": "2026-12-24",
+    "when_zh": "12/24（四）",
+    "type": "opex",
+    "label": "週選擇權到期",
+    "detail": "到期後造市商 Gamma 部位重置，隔週波動常改變",
+    "days_ahead": 0,
+    "symbol": null
+   },
+   {
+    "date": "2026-12-25",
+    "when_zh": "12/25（五）",
+    "type": "holiday",
+    "label": "美股休市（NYSE 假日）",
+    "detail": "",
+    "days_ahead": 1,
+    "symbol": null
+   },
+   {
+    "date": "2026-12-31",
+    "when_zh": "12/31（四）",
+    "type": "opex",
+    "label": "週選擇權到期",
+    "detail": "到期後造市商 Gamma 部位重置，隔週波動常改變",
+    "days_ahead": 7,
+    "symbol": null
+   },
+   {
+    "date": "2027-01-01",
+    "when_zh": "1/1（五）",
+    "type": "holiday",
+    "label": "美股休市（NYSE 假日）",
+    "detail": "",
+    "days_ahead": 8,
+    "symbol": null
+   }
+  ],
+  "sources": {
+   "fomc": "federalreserve.gov",
+   "earnings": "nasdaq.com（掃描 5 個交易日，成分股命中 0）"
+  }
+ },
+ "quotes": {
+  "fetched_at_tpe": "2026-12-24 10:19 台北",
+  "fetched_at_et": "2026-12-23 21:19 ET",
+  "market_status": "Closed",
+  "one_liner": "SOXL $40.05（+4.98%）｜市場狀態 Closed",
+  "vix_term_ratio": null,
+  "rows": [
+   {
+    "symbol": "SOXL",
+    "label": "SOXL 三倍做多半導體",
+    "last": 40.0515,
+    "change_pct": 4.98,
+    "ext_last": null,
+    "ext_change_pct": null
+   },
+   {
+    "symbol": "SOXS",
+    "label": "SOXS 三倍做空半導體",
+    "last": 35.9002,
+    "change_pct": -4.93,
+    "ext_last": null,
+    "ext_change_pct": null
+   },
+   {
+    "symbol": "SOXX",
+    "label": "SOXX 費半 ETF",
+    "last": 143.13,
+    "change_pct": 1.79,
+    "ext_last": null,
+    "ext_change_pct": null
+   },
+   {
+    "symbol": "SPY",
+    "label": "S&P 500",
+    "last": 734.44,
+    "change_pct": 0.79,
+    "ext_last": null,
+    "ext_change_pct": null
+   },
+   {
+    "symbol": "QQQ",
+    "label": "Nasdaq 100",
+    "last": 677.23,
+    "change_pct": 1.2,
+    "ext_last": null,
+    "ext_change_pct": null
+   },
+   {
+    "symbol": "NVDA",
+    "label": "Nvidia",
+    "last": 140.81,
+    "change_pct": 4.36,
+    "ext_last": null,
+    "ext_change_pct": null
+   },
+   {
+    "symbol": "AVGO",
+    "label": "Broadcom",
+    "last": 399.36,
+    "change_pct": 2.68,
+    "ext_last": null,
+    "ext_change_pct": null
+   },
+   {
+    "symbol": "AMD",
+    "label": "AMD",
+    "last": 487.62,
+    "change_pct": 2.52,
+    "ext_last": null,
+    "ext_change_pct": null
+   },
+   {
+    "symbol": "MU",
+    "label": "Micron",
+    "last": 770.41,
+    "change_pct": -0.45,
+    "ext_last": null,
+    "ext_change_pct": null
+   },
+   {
+    "symbol": "TSM",
+    "label": "TSMC ADR",
+    "last": 349.84,
+    "change_pct": 0.79,
+    "ext_last": null,
+    "ext_change_pct": null
+   },
+   {
+    "symbol": "AMAT",
+    "label": "Applied Materials",
+    "last": 302.12,
+    "change_pct": 0.73,
+    "ext_last": null,
+    "ext_change_pct": null
+   },
+   {
+    "symbol": "LRCX",
+    "label": "Lam Research",
+    "last": 181.29,
+    "change_pct": 0.67,
+    "ext_last": null,
+    "ext_change_pct": null
+   }
+  ]
+ },
+ "changes": {
+  "has_previous": true,
+  "previous_date": "2026-12-22",
+  "previous_verdict": "減碼 / 觀望",
+  "verdict_changed": true,
+  "composite_prev": -0.35,
+  "composite_delta": 0.17,
+  "crash_risk_delta": -1.0,
+  "fear_greed_delta": 0.0,
+  "vix_delta": 0.0,
+  "size_pct_prev": 25,
+  "same_verdict_streak_days": 1,
+  "notes": [
+   "評級改變：減碼 / 觀望 → 觀望 / 持有不加碼",
+   "綜合分數 -0.35 → -0.18（+0.17）",
+   "崩跌前兆 3 → 2"
+  ]
+ },
+ "history": [
+  {
+   "date": "2026-12-03",
+   "close": 47.69,
+   "ret_1d": 13.27,
+   "composite": -0.2,
+   "rating_5": 3,
+   "verdict": "觀望 / 持有不加碼",
+   "emoji": "🟡",
+   "size_pct": 50,
+   "crash_risk": 16.0,
+   "fear_greed": 46.9,
+   "vix": 18.38,
+   "fwd_ret_5d": -35.83,
+   "fwd_ret_10d": -5.29
+  },
+  {
+   "date": "2026-12-04",
+   "close": 38.2,
+   "ret_1d": -19.78,
+   "composite": -0.48,
+   "rating_5": 2,
+   "verdict": "減碼 / 觀望",
+   "emoji": "🔴",
+   "size_pct": 25,
+   "crash_risk": 44.0,
+   "fear_greed": 39.8,
+   "vix": 21.67,
+   "fwd_ret_5d": -11.7,
+   "fwd_ret_10d": 18.51
+  },
+  {
+   "date": "2026-12-07",
+   "close": 33.36,
+   "ret_1d": -12.67,
+   "composite": -0.65,
+   "rating_5": 2,
+   "verdict": "賣出 / 減碼",
+   "emoji": "🔴",
+   "size_pct": 10,
+   "crash_risk": 60.0,
+   "fear_greed": 32.0,
+   "vix": 23.26,
+   "fwd_ret_5d": -7.94,
+   "fwd_ret_10d": 32.61
+  },
+  {
+   "date": "2026-12-08",
+   "close": 32.65,
+   "ret_1d": -2.13,
+   "composite": -0.82,
+   "rating_5": 2,
+   "verdict": "減碼 / 觀望",
+   "emoji": "🔴",
+   "size_pct": 25,
+   "crash_risk": 44.0,
+   "fear_greed": 30.6,
+   "vix": 21.83,
+   "fwd_ret_5d": -7.69,
+   "fwd_ret_10d": 16.85
+  },
+  {
+   "date": "2026-12-09",
+   "close": 36.05,
+   "ret_1d": 10.41,
+   "composite": -0.55,
+   "rating_5": 2,
+   "verdict": "減碼 / 觀望",
+   "emoji": "🔴",
+   "size_pct": 25,
+   "crash_risk": 30.0,
+   "fear_greed": 28.8,
+   "vix": 20.73,
+   "fwd_ret_5d": -0.19,
+   "fwd_ret_10d": 11.1
+  },
+  {
+   "date": "2026-12-10",
+   "close": 30.56,
+   "ret_1d": -15.23,
+   "composite": -0.81,
+   "rating_5": 2,
+   "verdict": "減碼 / 觀望",
+   "emoji": "🔴",
+   "size_pct": 25,
+   "crash_risk": 56.0,
+   "fear_greed": 24.1,
+   "vix": 26.23,
+   "fwd_ret_5d": 47.58,
+   "fwd_ret_10d": null
+  },
+  {
+   "date": "2026-12-11",
+   "close": 33.73,
+   "ret_1d": 10.37,
+   "composite": -0.54,
+   "rating_5": 2,
+   "verdict": "減碼 / 觀望",
+   "emoji": "🔴",
+   "size_pct": 25,
+   "crash_risk": 26.0,
+   "fear_greed": 24.5,
+   "vix": 23.25,
+   "fwd_ret_5d": 34.21,
+   "fwd_ret_10d": null
+  },
+  {
+   "date": "2026-12-14",
+   "close": 30.71,
+   "ret_1d": -8.95,
+   "composite": -0.6,
+   "rating_5": 2,
+   "verdict": "減碼 / 觀望",
+   "emoji": "🔴",
+   "size_pct": 25,
+   "crash_risk": 30.0,
+   "fear_greed": 23.0,
+   "vix": 24.61,
+   "fwd_ret_5d": 44.06,
+   "fwd_ret_10d": null
+  },
+  {
+   "date": "2026-12-15",
+   "close": 30.14,
+   "ret_1d": -1.86,
+   "composite": -0.49,
+   "rating_5": 2,
+   "verdict": "減碼 / 觀望",
+   "emoji": "🔴",
+   "size_pct": 25,
+   "crash_risk": 28.0,
+   "fear_greed": 22.6,
+   "vix": 25.4,
+   "fwd_ret_5d": 26.58,
+   "fwd_ret_10d": null
+  },
+  {
+   "date": "2026-12-16",
+   "close": 35.96,
+   "ret_1d": 19.31,
+   "composite": -0.33,
+   "rating_5": 3,
+   "verdict": "觀望 / 持有不加碼",
+   "emoji": "🟡",
+   "size_pct": 25,
+   "crash_risk": 14.0,
+   "fear_greed": 32.0,
+   "vix": 23.77,
+   "fwd_ret_5d": 11.37,
+   "fwd_ret_10d": null
+  },
+  {
+   "date": "2026-12-17",
+   "close": 45.1,
+   "ret_1d": 25.42,
+   "composite": -0.09,
+   "rating_5": 3,
+   "verdict": "觀望 / 持有不加碼",
+   "emoji": "🟡",
+   "size_pct": 50,
+   "crash_risk": 20.0,
+   "fear_greed": 40.4,
+   "vix": 20.38,
+   "fwd_ret_5d": null,
+   "fwd_ret_10d": null
+  },
+  {
+   "date": "2026-12-18",
+   "close": 45.27,
+   "ret_1d": 0.38,
+   "composite": 0.02,
+   "rating_5": 3,
+   "verdict": "觀望 / 持有不加碼",
+   "emoji": "🟡",
+   "size_pct": 50,
+   "crash_risk": 15.0,
+   "fear_greed": 40.4,
+   "vix": 17.39,
+   "fwd_ret_5d": null,
+   "fwd_ret_10d": null
+  },
+  {
+   "date": "2026-12-21",
+   "close": 44.24,
+   "ret_1d": -2.28,
+   "composite": -0.18,
+   "rating_5": 3,
+   "verdict": "觀望 / 持有不加碼",
+   "emoji": "🟡",
+   "size_pct": 50,
+   "crash_risk": 28.0,
+   "fear_greed": 44.1,
+   "vix": 17.0,
+   "fwd_ret_5d": null,
+   "fwd_ret_10d": null
+  },
+  {
+   "date": "2026-12-22",
+   "close": 38.15,
+   "ret_1d": -13.77,
+   "composite": -0.35,
+   "rating_5": 2,
+   "verdict": "減碼 / 觀望",
+   "emoji": "🔴",
+   "size_pct": 25,
+   "crash_risk": 3.0,
+   "fear_greed": 48.7,
+   "vix": 17.35,
+   "fwd_ret_5d": null,
+   "fwd_ret_10d": null
+  },
+  {
+   "date": "2026-12-23",
+   "close": 40.05,
+   "ret_1d": 4.98,
+   "composite": -0.18,
+   "rating_5": 3,
+   "verdict": "觀望 / 持有不加碼",
+   "emoji": "🟡",
+   "size_pct": 50,
+   "crash_risk": 2.0,
+   "fear_greed": 48.7,
+   "vix": 17.35,
+   "fwd_ret_5d": null,
+   "fwd_ret_10d": null
+  }
+ ],
+ "schedule": {
+  "installed": false,
+  "times": [
+   "07:30"
+  ],
+  "weekday_text": "週二、三、四、五、六",
+  "next_run": "2026-12-24 07:30"
+ },
+ "links": {
+  "report_html": "https://corleonis6422.github.io/stock-dashboard/soxl_analysis_report.html",
+  "simple_html": "https://corleonis6422.github.io/stock-dashboard/soxl_simple.html",
+  "index_html": "https://corleonis6422.github.io/stock-dashboard/",
+  "brief_json": "https://corleonis6422.github.io/stock-dashboard/feed/latest.json",
+  "brief_md": "https://corleonis6422.github.io/stock-dashboard/feed/latest.md",
+  "brief_txt": "https://corleonis6422.github.io/stock-dashboard/feed/latest.txt",
+  "quotes_json": "https://corleonis6422.github.io/stock-dashboard/feed/quotes.json",
+  "rss": "https://corleonis6422.github.io/stock-dashboard/feed/rss.xml",
+  "schema": "https://corleonis6422.github.io/stock-dashboard/feed/schema.json",
+  "full_json": "https://corleonis6422.github.io/stock-dashboard/soxl_analysis_data.json",
+  "archive_index": "https://corleonis6422.github.io/stock-dashboard/feed/index.json"
+ },
+ "disclaimer": "本簡報由公開資料自動計算，僅供研究參考，不構成投資建議；SOXL 為三倍槓桿 ETF，單日波動可達 ±15%，請自行評估風險。"
+}

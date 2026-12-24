@@ -1,6 +1,6 @@
 # 08 今日時事：過去 36 小時發生了什麼，對 SOXL 有什麼影響
 
-> 資料日 data_as_of **2026-12-22**（美股交易日）· 產生 2026-12-24 01:38:52 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-23**（美股交易日）· 產生 2026-12-24 02:19:19 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 給新手與 agent 的「今天最大的事」。關鍵字規則分類（不是 LLM 判讀），影響分 −2 到 +2，排序 = |影響| × 新鮮度 × 來源權重。它不改變 24 因子評級，只在交易計畫裡變成警語。
 
@@ -10,16 +10,16 @@
 
 ## 新聞氣壓
 
-- **偏空**（淨影響 -0.57，−1 到 +1）；761 則相關標題；抓取 2026-12-24 09:38 台北；視窗 36 小時。
+- **偏空**（淨影響 -0.56，−1 到 +1）；748 則相關標題；抓取 2026-12-24 10:18 台北；視窗 36 小時。
 
 | 類別 | 則數 | 利空 | 利多 |
 |---|---|---|---|
-| 🌍 地緣政治 | 250 | 129 | 24 |
-| 🔧 半導體與 AI | 183 | 38 | 17 |
-| 🏛️ 政策與關稅 | 166 | 84 | 7 |
-| 📊 經濟數據 | 76 | 7 | 8 |
-| 🏦 聯準會與利率 | 47 | 21 | 1 |
-| 📉 市場波動 | 39 | 9 | 7 |
+| 🌍 地緣政治 | 243 | 119 | 24 |
+| 🔧 半導體與 AI | 180 | 38 | 15 |
+| 🏛️ 政策與關稅 | 162 | 80 | 8 |
+| 📊 經濟數據 | 75 | 7 | 8 |
+| 🏦 聯準會與利率 | 48 | 19 | 1 |
+| 📉 市場波動 | 40 | 10 | 7 |
 
 ## 排名前八（每類最多 2 則）
 
@@ -36,15 +36,15 @@
 
 ## 其他有方向的標題
 
-- 🔴 🏛️ 政策與關稅（12/23 22:31，Bloomberg Government News）Trump Cornered Over Chip Curbs That Risk Global Blowback (5)
-- 🔴 🌍 地緣政治（12/24 06:02，The New York Times）SpaceX Throttled Starlink in Ukraine Over Unauthorized Drone Use
+- 🔴 🏛️ 政策與關稅（12/23 22:31，Bloomberg.com）Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies
 - 🔴 🌍 地緣政治（12/24 01:22，The New York Times）How the U.S. Blockade Has Crushed Iran’s Oil Exports
 - 🔴 🌍 地緣政治（12/24 08:10，Seeking Alpha）Oil prices slide after Trump rules out near-term strikes on Iran (USO:NYSEARCA)
+- 🔴 🌍 地緣政治（12/24 07:54，BBC）Musk's SpaceX says it restricted Starlink in Ukraine over drone use
 - 🔴 🌍 地緣政治（12/24 04:12，Axios）After "great meeting" with Eisenkot, Trump tells Axios Iran strikes "not urgent"
 - 🔴 🌍 地緣政治（12/24 04:08，The Economist）How Iraq’s new strongman is gaining from America’s war with Iran
-- 🔴 🌍 地緣政治（12/24 03:34，Axios）Exclusive: Zelensky says he warned Trump hours before massive Russian attack
 - 🔴 🏛️ 政策與關稅（12/24 03:26，Barron's）Broadcom Stock Fell on Chip Export Curbs. Why It Just Got Upgraded to Buy.
 - 🔴 🏛️ 政策與關稅（12/24 03:20，Barron's）MP Materials, USA Rare Earth Stocks Surge as China Weighs Rare-Earth Export Ban
+- 🔴 🌍 地緣政治（12/24 03:16，Axios）Exclusive: Zelensky says he warned Trump hours before massive Russian attack
 - 🔴 🏛️ 政策與關稅（12/24 02:06，Seeking Alpha）Chip equipment stocks face biggest risk from tighter China export curbs (ASML)
 - 🔴 🏛️ 政策與關稅（12/24 01:31，Seeking Alpha）Chip stocks under pressure as export curbs weigh on equipment makers (NVDA)
 - 🔴 🏛️ 政策與關稅（12/23 23:02，Seeking Alpha）Rare earth stocks rally as China said to weigh retaliation for U.S. chip bill (USAR:NASDAQ)
@@ -67,8 +67,8 @@
 
 ## 和今天的結論怎麼接
 
-- 現在該不該買？❌ **不該買**（依據 trade_plan.side=no_trade, rating_5=2, rr_blend=1.67）。時事只會讓「等」變得更有理由，不會把「不該買」變成「該買」。
-- 明天只盯一個價：$39.12（條件買點，收盤站上才算）。
+- 現在該不該買？⏸ **先別買，等確認**（依據 trade_plan.side=no_trade, rating_5=3, rr_blend=1.54）。時事只會讓「等」變得更有理由，不會把「不該買」變成「該買」。
+- 明天只盯一個價：$40.22（條件買點，收盤站上才算）。
 
 ## 方法與限制
 
