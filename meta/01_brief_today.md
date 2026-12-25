@@ -1,14 +1,14 @@
 # 01 今日簡報
 
-> 資料日 data_as_of **2026-12-23**（美股交易日）· 產生 2026-12-25 02:15:24 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-23**（美股交易日）· 產生 2026-12-25 02:32:07 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 與 `feed/latest.md` 逐字相同；Muse 每天至少讀這一份。
 
 # SOXL 2026-12-23（三）收盤 · 🟡 觀望 / 持有不加碼 · $40.05（+4.98%）
-> 官方日線 · 產生 2026-12-25 02:15:24 台北 · 自動計算的研究參考，不是投資建議 · 三倍槓桿單日可 ±15%｜⚠️ 資料降級：options: HTTP Error 403: Forbidden
+> 官方日線 · 產生 2026-12-25 02:32:07 台北 · 自動計算的研究參考，不是投資建議 · 三倍槓桿單日可 ±15%｜⚠️ 資料降級：options: HTTP Error 403: Forbidden
 
-**TL;DR** 多空訊號打平：不開新倉；已持有者續抱但設好停損。 綜合 **-0.08**（−2 ~ +2）· 多/中/空 33%/35%/32% · 信心 低 · 倉位上限 **50%** · 底部檢核 7/8
-與前一交易日：評級改變：減碼 / 觀望 → 觀望 / 持有不加碼；綜合分數 -0.35 → -0.08（+0.27）；崩跌前兆 3 → 6
+**TL;DR** 多空訊號打平：不開新倉；已持有者續抱但設好停損。 綜合 **-0.15**（−2 ~ +2）· 多/中/空 33%/32%/35% · 信心 低 · 倉位上限 **50%** · 底部檢核 7/8
+與前一交易日：評級改變：減碼 / 觀望 → 觀望 / 持有不加碼；綜合分數 -0.35 → -0.15（+0.20）；崩跌前兆 3 → 6
 
 ## 新手一眼看懂
 - **現在該不該買？** ⏸ **先別買，等確認**。評級「中立 / 觀望」：多空因子打平，沒有買訊。等 收盤站上 EMA5 $40.22 且量能 RVOL ≥ 1.2 → 條件成立後次日開盤進場（反彈單） 再說。
@@ -24,20 +24,20 @@
 | 現在的宏觀消息 | 🔴 | 中性｜🏛️ Donald Trump set to impose export controls on AI chips to China（Financial Times） | 關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。 |
 | 費半（SOXX）整體走向 | 🟡 | 年線下方反彈｜$141.76（-0.96%） | 費半在修正或反彈的半路：SOXL 的 3 倍槓桿會把這段震盪放大，只做有停損的單。 |
 | 大戶怎麼走 | ⚪ | 資料不足 | CBOE 選擇權鏈沒有大單資料。 |
-| Put/Call | 🟡 | SOXL 成交 None（n/a）｜全市場個股 0.53（1 年第 10 百分位） | 自滿區：期權市場偏樂觀，對 3 倍槓桿不是好事。 |
+| Put/Call | 🟡 | SOXL 成交 None（n/a）｜全市場個股 0.44（1 年第 5 百分位） | 自滿區：期權市場偏樂觀，對 3 倍槓桿不是好事。 |
 | 崩跌指數 | 🟢 | 6 / 100（低） | 分數低不代表安全：價已在年線下，這個分數量的是「壓力持續度」，不是新頂部前兆。 |
 - 費半（SOXX）整體走向：5 日 -4.7%、20 日 +10.8%；距 20MA +2.4%、50MA -3.2%、200MA -13.2%；16 檔成分股站上 50MA 37.5%、200MA 31.2%；年線濾網：空手（出場線 $158.49）
-- 因子等級（借 Seeking Alpha 的 A+ … F 寫法，分數來自 24 因子評分表）：期權籌碼 **D** · 量能 **B+** · 技術趨勢 **D-** · 廣度 **A** · 宏觀 **C** · 情緒 **B** · 消息 **D-** → 總評 **C**
-- 四個聲音：0 空 / 4 中性 / 0 多 → 沒有任何多方聲音：不加碼、不開新倉：量化評級 中立 / 觀望（綜合 -0.08）；訊號驗證 沒有驗證過的買點（不開新倉）；時事 / 宏觀 中性（淨影響 -0.14）；費半趨勢 年線下方反彈
+- 因子等級（借 Seeking Alpha 的 A+ … F 寫法，分數來自 24 因子評分表）：期權籌碼 **D** · 量能 **B+** · 技術趨勢 **D-** · 廣度 **A** · 宏觀 **C** · 情緒 **C+** · 消息 **D-** → 總評 **C-**
+- 四個聲音：0 空 / 4 中性 / 0 多 → 沒有任何多方聲音：不加碼、不開新倉：量化評級 中立 / 觀望（綜合 -0.15）；訊號驗證 沒有驗證過的買點（不開新倉）；時事 / 宏觀 中性（淨影響 -0.18）；費半趨勢 年線下方反彈
 
 ## 今日時事（過去 36 小時，對 SOXL 的影響）
-- 新聞氣壓 **中性**（淨影響 -0.14，592 則，抓取 2026-12-25 10:14 台北）：🌍地緣政治 48空/44多、🔧半導體與 AI 28空/16多、🏛️政策與關稅 41空/16多、📉市場波動 8空/29多
+- 新聞氣壓 **中性**（淨影響 -0.18，593 則，抓取 2026-12-25 10:31 台北）：🌍地緣政治 48空/39多、🔧半導體與 AI 31空/15多、🏛️政策與關稅 43空/16多、📉市場波動 8空/28多
 - 🔴 🏛️ 政策與關稅（12/25 06:09，Financial Times）Donald Trump set to impose export controls on AI chips to China → 關稅或出口管制收緊
 - 🟢 📉 市場波動（12/25 05:39，Reuters）Wall Street ends higher on Christmas Eve on trade optimism, megacap gains → 整體風險偏好改善
 - 🟢 📉 市場波動（12/25 02:39，CNBC）Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end → 整體風險偏好改善
 - 🔴 🌍 地緣政治（12/24 23:47，The New York Times）The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On → 地緣風險升溫
+- 🔴 🏛️ 政策與關稅（12/24 13:00，Financial Times）China’s export curbs on mini jet engines punish Ukraine’s war effort → 關稅或出口管制收緊
 - 🟢 🔧 半導體與 AI（12/25 01:45，Yahoo Finance）Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year? → 龍頭財報、訂單或資本支出轉強
-- 🟢 🏛️ 政策與關稅（12/25 01:12，Yahoo Finance）Rare earth stocks sink as US-China trade truce extension eases worries of global supply → 關稅或管制放寬 / 達成協議
 - Seeking Alpha（SOXL / SOXX / NVDA 近 72 小時；連結在 JSON `flash.seeking_alpha[].link`）：中性「Trump plans to sign bipartisan export controls bill: report」（新聞）；中性「US lawmakers prepare tougher chip export restrictions for next year: report」（新聞）；利空「Nvidia: Here's Why You Should By The Dip (Rating Downgrade)」（分析）
 - ⚠️ 地緣風險 24 小時內升溫：進場前先看開盤 30 分鐘與 VIX/VIX3M，倒掛（≥ 1.0）就不進。
 - ⚠️ 關稅 / 出口管制收緊：半導體是直接受害者，當天的反彈單勝率沒有歷史依據，寧可晚一天。
@@ -109,10 +109,10 @@
 - 資料風險：options: HTTP Error 403: Forbidden；期權牆與 GEX 為模型推算、每日 OI 結算後重算
 
 ## 情緒、廣度與籌碼
-- CNN Fear & Greed 54.3（中性 Neutral；前值 48.7）｜VIX 15.68 / VIX3M 18.71 → 0.838（contango）｜SKEW 154.8｜VVIX 79.1
-- 16 檔成分股站上 20MA 75% / 50MA 38% / 200MA 31%；權值加權日漲跌 +1.28%；RSI14 46、MACD 柱 +2.65、KD 65/60
+- CNN Fear & Greed 54.3（中性 Neutral；前值 48.7）｜VIX 15.68 / VIX3M 18.71 → 0.838（contango）｜SKEW 152.4｜VVIX 79.1
+- 16 檔成分股站上 20MA 75% / 50MA 38% / 200MA 31%；權值加權日漲跌 +0.84%；RSI14 46、MACD 柱 +2.65、KD 65/60
 
-## 消息面（近 7 日 利多 92 / 利空 141，比值 0.65）
+## 消息面（近 7 日 利多 93 / 利空 140，比值 0.66）
 - 主題：個股動能/買盤利多 ×23、獲利了結/基本面利空 ×16、訂單/資本支出利多 ×7、殖利率/通膨/關稅宏觀利空 ×6
 - 多 - Stocks Settle Higher in a Holiday-Shortened Session（Nasdaq）
 - 多 - Dow Rises 0.86% on Santa Rally Day as Trump Signals Semiconductor Export Control Bill（조선일보）
