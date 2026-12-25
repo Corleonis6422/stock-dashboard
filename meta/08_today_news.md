@@ -1,6 +1,6 @@
 # 08 今日時事：過去 36 小時發生了什麼，對 SOXL 有什麼影響
 
-> 資料日 data_as_of **2026-12-23**（美股交易日）· 產生 2026-12-25 02:32:07 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-23**（美股交易日）· 產生 2026-12-25 02:53:37 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 給新手與 agent 的「今天最大的事」。關鍵字規則分類（不是 LLM 判讀），影響分 −2 到 +2，排序 = |影響| × 新鮮度 × 來源權重。它不改變 24 因子評級，只在交易計畫裡變成警語。
 
@@ -10,16 +10,16 @@
 
 ## 新聞氣壓
 
-- **中性**（淨影響 -0.18，−1 到 +1）；593 則相關標題；抓取 2026-12-25 10:31 台北；視窗 36 小時。
+- **中性**（淨影響 -0.18，−1 到 +1）；573 則相關標題；抓取 2026-12-25 10:53 台北；視窗 36 小時。
 
 | 類別 | 則數 | 利空 | 利多 |
 |---|---|---|---|
-| 🌍 地緣政治 | 182 | 48 | 39 |
-| 🔧 半導體與 AI | 156 | 31 | 15 |
-| 🏛️ 政策與關稅 | 127 | 43 | 16 |
-| 📉 市場波動 | 58 | 8 | 28 |
-| 📊 經濟數據 | 39 | 2 | 4 |
-| 🏦 聯準會與利率 | 31 | 11 | 1 |
+| 🌍 地緣政治 | 180 | 49 | 41 |
+| 🔧 半導體與 AI | 150 | 30 | 15 |
+| 🏛️ 政策與關稅 | 125 | 43 | 16 |
+| 📉 市場波動 | 58 | 8 | 27 |
+| 📊 經濟數據 | 33 | 2 | 3 |
+| 🏦 聯準會與利率 | 27 | 9 | 2 |
 
 ## 排名前八（每類最多 2 則）
 
@@ -29,21 +29,21 @@
 | 🟢 +2 | 📉 市場波動・12/25 05:39・Reuters | [Wall Street ends higher on Christmas Eve on trade optimism, megacap gains](https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5) | 整體風險偏好改善 |
 | 🟢 +2 | 📉 市場波動・12/25 02:39・CNBC | [Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end](https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5) | 整體風險偏好改善 |
 | 🔴 -2 | 🌍 地緣政治・12/24 23:47・The New York Times | [The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUTN3aWJYQXpEcnk1MnNGLTVFNmlsSzhVUUhIOXV2RXZUTFZ6cUtubzc5eC1GaC1TVDlkUUZyZU5HaEs4VDhHVFNqV19YS1BYUHBGUlZDRG9PbUxpdW1CM0VkY2R0SDUzYU1qNVhKaHBVd1JCNnFDS0ZIdkNwdk1GNGFxTDlvWXhWMG5RYk1LRQ?oc=5) | 地緣風險升溫 |
+| 🟢 +2 | 🌍 地緣政治・12/25 09:48・The Guardian | [Ukraine war briefing: Russia has received ‘no other’ truce requests, Putin says, as first ceasefire appears to hold](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV2RzTEVCY2x5NkZhcGJUQS1BUzlFV09fdFk1T0xhaTY3Qm5ZeUhuejVWVWlMYnUzTGdfdEdDMTItd0FTMmtkaFpxb09JR0FBM1lmLV9WMEpQdl8wVTk3MUFybHhnZ3NDRjBKMkprcU1PZXJpZGRiRU5EV1l0bDliWXgwOWdhbHloTjlXVmZ0Y1VQNmR6ZEllSnpMMTZnSWxzMnpIT1B2bklmTWxYamFUSW1aYW1VY2FIUlFMLXQ2OXFOanRzNWV5Z0NqanQ3VWJyeThtUF9LX09kLTlOVWhJcVRHQ3pYUkhkblNyXw?oc=5) | 地緣降溫 |
 | 🔴 -2 | 🏛️ 政策與關稅・12/24 13:00・Financial Times | [China’s export curbs on mini jet engines punish Ukraine’s war effort](https://news.google.com/rss/articles/CBMihAFBVV95cUxOaVBQTUlVR2xnRURtV09Idm5DYXc1a0RNWXFaeHZSLXN4ZW9MdDI2cHVVaFF3MWdJVk9qRWNBdE92a1AxRmNuckVqalJWOWthWHVvazQ4RHN5NVBWeVktanpiVW8xY2JQZDRMdVNGeURVQTZJWnFjZnJMczd5RVNoajBFVk0?oc=5) | 關稅或出口管制收緊 |
 | 🟢 +2 | 🔧 半導體與 AI・12/25 01:45・Yahoo Finance | [Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year?](https://news.google.com/rss/articles/CBMimwFBVV95cUxQczhOajdJVDhrcjFDdHJKMVQ3RWJYa3U4NVV6YWRRWGRiakY5M0xhSUs1YWhOVWk2M1dvRnc2eW8xZ2FtU19QaW1IRHBlYzNCMWp2TmlxOFRSeEM4TlVlVFNLbGR1RFpQRnV4SVVmZ3VaZnRSRjlLLVlZREFvLVB6Ym1wV19ETW5CeE4xZTlTOXpfS0RMQmRlM2hIMA?oc=5) | 龍頭財報、訂單或資本支出轉強 |
-| 🔴 -2 | 🌍 地緣政治・12/24 19:09・The New York Times | [SpaceX Says It Throttled Starlink in Ukraine Over Unauthorized Drone Use](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWktDNVNYdUpmU1hmTnRQOTdJRHRrdVQ3eGRxUGNHeFpvN1RNSi1Mazg4b3NmRU5PV3ZmOWFkbElVdUxFX2dTTTVYS3RXb3ZLM2hLT2dEbGpneGVfeUJGaHljRmp1RGE4bnZ5eG5qUmRaT2g1LTZMb3RpUlYyb3MwdU9Fcl9yUQ?oc=5) | 地緣風險升溫 |
 | 🔴 -1 | 🔧 半導體與 AI・12/25 02:08・MarketWatch | [How Nvidia tumbled from its perch as the world’s most valuable company — in one chart](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXZOM2tWTGNCQjE4NUtxQUNzd1dXSnhZTXI2RGRDVkNXUklwbTZQQ0tKUTFGUURtU1FISVltTW5ELWU1aGZYZ1lnUkhfZDNuM0VsbkNXY0RLOExEdWR6TmloRlJJbTJIcDVueE5SRkVTclBJMW9jN1NIVGpGajYxb2sxbDg5dmVFYVZPNV9CZ1YyTEdzME5IQ0VtelRzVG9PdG5NVXpadnp2ZDlpbmROLW1KcGlmU2JhYjRDWEE0YlY?oc=5) | 龍頭財報、訂單或資本支出轉弱 |
 
 ## 其他有方向的標題
 
 - 🟢 📉 市場波動（12/24 19:10，Reuters）TSX futures rise as precious and base metals advance ahead of shortened Christmas trading session
 - 🟢 📉 市場波動（12/25 04:00，Yahoo Finance）Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally
-- 🟢 🏛️ 政策與關稅（12/25 01:12，Yahoo Finance）Rare earth stocks sink as US-China trade truce extension eases worries of global supply
+- 🔴 🌍 地緣政治（12/24 19:09，The New York Times）SpaceX Says It Throttled Starlink in Ukraine Over Unauthorized Drone Use
 - 🔴 🌍 地緣政治（12/24 20:52，BBC）Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare
 - 🟢 🌍 地緣政治（12/24 20:22，BBC）'We wish it could last longer' - Ukrainians enjoy calm during ceasefire
 - 🔴 🏛️ 政策與關稅（12/25 10:02，BusinessLine）Donald Trump announces 100% tariff on anthracite coal imports from January 11, 2027
+- 🔴 🌍 地緣政治（12/25 09:54，CNN）‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones ／ CNN Politics
 - 🔴 🏛️ 政策與關稅（12/25 09:53，Breakingthenews.net）Trump signs 100% tariff on anthracite coal imports
-- 🔴 🌍 地緣政治（12/25 09:52，CNN）‘Not very good chips’: Trump responds to reports of Nvidia chips used for Iran drones ／ CNN Politics
 - 🔴 🏛️ 政策與關稅（12/25 09:51，Anadolu Ajansı）Trump signs documents imposing 100% tariff on anthracite coal imports
 - 🔴 🌍 地緣政治（12/25 09:36，NewsNation）Iranian drones targeting US forces contained Nvidia chips: Report
 - 🔴 🏛️ 政策與關稅（12/25 09:34，Investing.com）Trump says he imposed 100% tariff on anthracite coal imports

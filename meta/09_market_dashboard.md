@@ -1,6 +1,6 @@
 # 09 市場儀表板：能不能加碼、宏觀、費半、大戶、Put/Call、崩跌指數
 
-> 資料日 data_as_of **2026-12-23**（美股交易日）· 產生 2026-12-25 02:32:07 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-23**（美股交易日）· 產生 2026-12-25 02:53:37 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 六個最常被問的問題，每個一格：讀數、燈號、一句話、細節、數字來源欄位。全部由 `data/latest.json` 既有欄位推導；燈號規則在 `soxl_quant/dashboard.py`。
 

@@ -1,6 +1,6 @@
 # 06 給 AI Agent 的解讀規則
 
-> 資料日 data_as_of **2026-12-23**（美股交易日）· 產生 2026-12-25 02:32:07 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-23**（美股交易日）· 產生 2026-12-25 02:53:37 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > Muse 或任何 agent 轉述這份資料時必須遵守的規則；違反任何一條就會把研究參考講成投資建議。
 

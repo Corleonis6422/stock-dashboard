@@ -20,7 +20,8 @@
    "rsi2_lt5_any",
    "rsi14_lt25",
    "ftd",
-   "chandelier_3atr"
+   "chandelier_3atr",
+   "vix_term_invert_first"
   ],
   "fired_long_ab": [],
   "fired_exit_ab": [],
@@ -510,8 +511,13 @@
    "q_value": 0.9436,
    "significant": false,
    "grade": "C",
-   "state": "off",
-   "pending": null
+   "state": "pending",
+   "pending": {
+    "price": null,
+    "op": "",
+    "dist_pct": null,
+    "needs": "需 VIX/VIX3M ≥ 1.0（目前 0.792）"
+   }
   },
   {
    "key": "death_cross_50_200",
