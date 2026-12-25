@@ -1,23 +1,23 @@
 {
- "fetched_at_tpe": "2026-12-25 09:32 台北",
- "fetched_at_et": "2026-12-24 20:32 ET",
+ "fetched_at_tpe": "2026-12-25 10:15 台北",
+ "fetched_at_et": "2026-12-24 21:15 ET",
  "market_status": "Closed",
- "one_liner": "SOXL $38.84（-3.01%）｜市場狀態 Closed",
+ "one_liner": "SOXL $38.77（-3.20%）｜市場狀態 Closed",
  "vix_term_ratio": null,
  "rows": [
   {
    "symbol": "SOXL",
    "label": "SOXL 三倍做多半導體",
-   "last": 38.845,
-   "change_pct": -3.01,
+   "last": 38.77,
+   "change_pct": -3.2,
    "ext_last": null,
    "ext_change_pct": null
   },
   {
    "symbol": "SOXS",
    "label": "SOXS 三倍做空半導體",
-   "last": 37.0,
-   "change_pct": 3.04,
+   "last": 36.97,
+   "change_pct": 2.95,
    "ext_last": null,
    "ext_change_pct": null
   },
@@ -32,16 +32,16 @@
   {
    "symbol": "SPY",
    "label": "S&P 500",
-   "last": 740.11,
-   "change_pct": 0.77,
+   "last": 740.23,
+   "change_pct": 0.79,
    "ext_last": null,
    "ext_change_pct": null
   },
   {
    "symbol": "QQQ",
    "label": "Nasdaq 100",
-   "last": 680.77,
-   "change_pct": 0.52,
+   "last": 680.84,
+   "change_pct": 0.53,
    "ext_last": null,
    "ext_change_pct": null
   },
@@ -56,8 +56,8 @@
   {
    "symbol": "AVGO",
    "label": "Broadcom",
-   "last": 398.35,
-   "change_pct": -0.33,
+   "last": 398.38,
+   "change_pct": -0.32,
    "ext_last": null,
    "ext_change_pct": null
   },
@@ -72,16 +72,16 @@
   {
    "symbol": "MU",
    "label": "Micron",
-   "last": 760.88,
-   "change_pct": -1.32,
+   "last": 760.19,
+   "change_pct": -1.41,
    "ext_last": null,
    "ext_change_pct": null
   },
   {
    "symbol": "TSM",
    "label": "TSMC ADR",
-   "last": 348.22,
-   "change_pct": -0.47,
+   "last": 348.11,
+   "change_pct": -0.5,
    "ext_last": null,
    "ext_change_pct": null
   },
