@@ -72,7 +72,7 @@
    "grade": "C",
    "state": "pending",
    "pending": {
-    "price": 16.15,
+    "price": 16.16,
     "op": "<=",
     "dist_pct": -59.7,
     "needs": null
@@ -402,9 +402,9 @@
    "grade": "C",
    "state": "pending",
    "pending": {
-    "price": 23.28,
+    "price": 22.94,
     "op": "<",
-    "dist_pct": -41.9,
+    "dist_pct": -42.7,
     "needs": null
    }
   },
@@ -511,7 +511,12 @@
    "significant": false,
    "grade": "C",
    "state": "recent",
-   "pending": null
+   "pending": {
+    "price": null,
+    "op": "",
+    "dist_pct": null,
+    "needs": "需 VIX/VIX3M ≥ 1.0（目前 0.818）"
+   }
   },
   {
    "key": "death_cross_50_200",
@@ -578,7 +583,7 @@
    "switches": 61,
    "time_in_market_pct": 77.0,
    "in_market": false,
-   "dist_pct": null
+   "dist_pct": -12.3
   },
   {
    "series": "SOXX",
@@ -589,7 +594,7 @@
    "switches": 25,
    "time_in_market_pct": 77.0,
    "in_market": false,
-   "dist_pct": null
+   "dist_pct": -12.3
   },
   {
    "series": "SOXX",
@@ -600,7 +605,7 @@
    "switches": 11,
    "time_in_market_pct": 77.0,
    "in_market": false,
-   "dist_pct": null
+   "dist_pct": -12.3
   },
   {
    "series": "SOXX",
@@ -611,7 +616,7 @@
    "switches": 15,
    "time_in_market_pct": 77.0,
    "in_market": false,
-   "dist_pct": null
+   "dist_pct": -12.3
   }
  ],
  "disclaimer": "本簡報由公開資料自動計算，僅供研究參考，不構成投資建議；SOXL 為三倍槓桿 ETF，單日波動可達 ±15%，請自行評估風險。"
