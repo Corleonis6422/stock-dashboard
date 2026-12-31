@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>SOXL Quant 每日簡報</title><link>https://corleonis6422.github.io/stock-dashboard/</link><description>SOXL 三倍做多半導體 ETF 每日量化評級、關鍵價位、情緒與消息面摘要（自動產生，非投資建議）</description><language>zh-tw</language><lastBuildDate>Thu, 31 Dec 2026 01:49:40 +0000</lastBuildDate><item><title>SOXL 2026-12-29 🟡 觀望 / 持有不加碼 收盤 $37.2 (-6.16%) 綜合 -0.34</title><link>https://corleonis6422.github.io/stock-dashboard/feed/2026-12-29.md</link><guid isPermaLink="false">soxl-brief-2026-12-29</guid><pubDate>Wed, 30 Dec 2026 17:49:29 +0000</pubDate><description>SOXL 2026-12-29 收盤 $37.20（-6.16%）
+<rss version="2.0"><channel><title>SOXL Quant 每日簡報</title><link>https://corleonis6422.github.io/stock-dashboard/</link><description>SOXL 三倍做多半導體 ETF 每日量化評級、關鍵價位、情緒與消息面摘要（自動產生，非投資建議）</description><language>zh-tw</language><lastBuildDate>Thu, 31 Dec 2026 02:17:10 +0000</lastBuildDate><item><title>SOXL 2026-12-30 🔴 減碼 / 觀望 收盤 $35.37 (-4.91%) 綜合 -0.45</title><link>https://corleonis6422.github.io/stock-dashboard/feed/2026-12-30.md</link><guid isPermaLink="false">soxl-brief-2026-12-30</guid><pubDate>Wed, 30 Dec 2026 18:16:59 +0000</pubDate><description>SOXL 2026-12-30 收盤 $35.37（-4.91%）
+🔴 減碼 / 觀望｜綜合 -0.45｜空 41% / 中 45% / 多 13%｜倉位上限 25%
+該不該買：❌ 不該買。評級「賣出 / 減碼」，沒有驗證過的買點，今天不開新倉。 明天盯 $36.90（條件買點，收盤站上才算）。
+儀表：🔴 加碼 不能加碼｜🔴 宏觀 偏空，有旗標｜🔴 費半 空頭 -5%/20日｜⚪ 大戶 資料不足｜🟢 P/C SOXL None，個股第 52 百分位｜🟢 崩跌 1/100 低
+⛔ 不開新倉｜守 $29.48 → 看 $44.51 → $52.99（加權 1.6R）
+Put 牆 n/a / Call 牆 n/a / Gamma 翻正 n/a
+F&amp;G 44（恐懼 Fear）｜VIX 15.6（VIX/VIX3M 0.81）｜崩跌前兆 1/100
+時事（偏空）：利空「Trump Considers New Strikes on Iran」（WSJ）
+變化：評級改變：觀望 / 持有不加碼 → 減碼 / 觀望；綜合分數 -0.34 → -0.45（-0.11）
+事件：12/31（四） 週選擇權到期；1/1（五） 美股休市（NYSE 假日）；1/8（五） 週選擇權到期</description></item><item><title>SOXL 2026-12-29 🟡 觀望 / 持有不加碼 收盤 $37.2 (-6.16%) 綜合 -0.34</title><link>https://corleonis6422.github.io/stock-dashboard/feed/2026-12-29.md</link><guid isPermaLink="false">soxl-brief-2026-12-29</guid><pubDate>Wed, 30 Dec 2026 17:49:29 +0000</pubDate><description>SOXL 2026-12-29 收盤 $37.20（-6.16%）
 🟡 觀望 / 持有不加碼｜綜合 -0.34｜空 36% / 中 44% / 多 20%｜倉位上限 25%
 該不該買：⏸ 先別買，等確認。評級「中立 / 觀望」：多空因子打平，沒有買訊。 明天盯 $37.80（條件買點，收盤站上才算）。
 儀表：🟡 加碼 先不加碼｜🔴 宏觀 偏空，有旗標｜🟡 費半 年線下方反彈 +1%/20日｜⚪ 大戶 資料不足｜🟢 P/C SOXL None，個股第 52 百分位｜🟢 崩跌 6/100 低
@@ -260,13 +269,4 @@ Put 牆 $45 / Call 牆 $60 / Gamma 翻正 $60.4
 F&amp;G 31（恐懼 Fear）｜VIX 22.9（VIX/VIX3M 0.99）｜崩跌前兆 64/100
 時事（偏空）：利空「Asia’s Data Center Hotbed Hit by US Chip Curbs as Trump Visits」（Bloomberg.com）
 變化：評級改變：減碼 / 觀望 → 賣出 / 減碼；綜合分數 -0.40 → -0.98（-0.58）
-事件：11/17（二） NVDA 財報（盤後）；11/20（五） 月選擇權到期 (Monthly OPEX)；11/24（二） ADI 財報（盤前）</description></item><item><title>SOXL 2026-11-13 🔴 減碼 / 觀望 收盤 $58.34 (-10.97%) 綜合 -0.40</title><link>https://corleonis6422.github.io/stock-dashboard/feed/2026-11-13.md</link><guid isPermaLink="false">soxl-brief-2026-11-13</guid><pubDate>Fri, 13 Nov 2026 17:33:50 +0000</pubDate><description>SOXL 2026-11-13 收盤 $58.34（-10.97%）
-🔴 減碼 / 觀望｜綜合 -0.40｜空 50% / 中 28% / 多 23%｜倉位上限 25%
-該不該買：❌ 不該買。評級「賣出 / 減碼」，沒有驗證過的買點，今天不開新倉。 明天盯 $60.69（條件買點，收盤站上才算）。
-儀表：🔴 加碼 不能加碼｜🔴 宏觀 偏空，有旗標｜🔴 費半 空頭 -9%/20日｜🟡 大戶 中性 +0.13｜🟡 P/C SOXL 0.942，個股第 95 百分位（恐慌）｜🟢 崩跌 33/100 低
-⛔ 不開新倉｜守 $45.56 → 看 $77.02 → $100.50（加權 1.9R）
-Put 牆 $45 / Call 牆 $80 / Gamma 翻正 $63.0
-F&amp;G 39（恐懼 Fear）｜VIX 18.7（VIX/VIX3M 0.91）｜崩跌前兆 33/100
-時事（偏空）：利空「Stock Market News, Nov. 13, 2026: Nvidia Shares Drop Again as Investor」（WSJ）
-變化：評級不變（連續 10 個交易日 🔴減碼 / 觀望）；綜合分數 -0.44 → -0.40（+0.04）
 事件：11/17（二） NVDA 財報（盤後）；11/20（五） 月選擇權到期 (Monthly OPEX)；11/24（二） ADI 財報（盤前）</description></item></channel></rss>

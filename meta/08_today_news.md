@@ -1,6 +1,6 @@
 # 08 今日時事：過去 36 小時發生了什麼，對 SOXL 有什麼影響
 
-> 資料日 data_as_of **2026-12-29**（美股交易日）· 產生 2026-12-31 01:49:29 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-30**（美股交易日）· 產生 2026-12-31 02:16:59 台北 · 資料狀態 收盤即時報價補齊 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 給新手與 agent 的「今天最大的事」。關鍵字規則分類（不是 LLM 判讀），影響分 −2 到 +2，排序 = |影響| × 新鮮度 × 來源權重。它不改變 24 因子評級，只在交易計畫裡變成警語。
 
@@ -10,16 +10,16 @@
 
 ## 新聞氣壓
 
-- **偏空**（淨影響 -0.51，−1 到 +1）；639 則相關標題；抓取 2026-12-31 09:49 台北；視窗 36 小時。
+- **偏空**（淨影響 -0.51，−1 到 +1）；633 則相關標題；抓取 2026-12-31 10:16 台北；視窗 36 小時。
 
 | 類別 | 則數 | 利空 | 利多 |
 |---|---|---|---|
-| 🌍 地緣政治 | 250 | 112 | 26 |
-| 🔧 半導體與 AI | 168 | 24 | 21 |
-| 🏦 聯準會與利率 | 91 | 33 | 0 |
-| 🏛️ 政策與關稅 | 71 | 31 | 1 |
-| 📉 市場波動 | 45 | 15 | 7 |
-| 📊 經濟數據 | 14 | 1 | 1 |
+| 🌍 地緣政治 | 245 | 110 | 26 |
+| 🔧 半導體與 AI | 169 | 22 | 20 |
+| 🏦 聯準會與利率 | 90 | 32 | 0 |
+| 🏛️ 政策與關稅 | 72 | 32 | 1 |
+| 📉 市場波動 | 44 | 15 | 8 |
+| 📊 經濟數據 | 13 | 1 | 1 |
 
 ## 排名前八（每類最多 2 則）
 
@@ -30,9 +30,9 @@
 | 🔴 -2 | 🏛️ 政策與關稅・12/31 07:38・Bloomberg.com | [China Set to Start With Measured Retaliation Over US Chip Curbs](https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5) | 關稅或出口管制收緊 |
 | 🔴 -2 | 🌍 地緣政治・12/31 06:09・Reuters | [Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says](https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5) | 地緣風險升溫 |
 | 🔴 -2 | 📉 市場波動・12/31 05:05・Bloomberg.com | [US Stocks Fall for Third Day as Tech Drops on Mounting AI Worry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5) | 整體風險偏好惡化 |
-| 🔴 -2 | 🏦 聯準會與利率・12/30 11:51・CNBC TV18 | [Further Fed rate hikes could be a policy mistake, warns Global Economic Advisors' William Lee](https://news.google.com/rss/articles/CBMizwJBVV95cUxPZW1mejVNaUI0Z2VwdWYwYmYzbEJlOEkxRUg3ZWN1dVUxTFdPdDhSZGFKMGJlb2Fnc3RLclk0eVIteGZLMGFmS3FHMnY3c0RhQTRtTU9IVzRSY3RJZWMyYVlJYUxWNlZQNG9Tdk5Ob0xlZWR4N2g2NjVDMmdOSzVHRl92SldZTXRnSFhFNFpWb1AzUEEtRE9ZOXNESVZqZTVzSWsxSlNFMHNhM2hkY0hNOWQxNU9jMmc5SUQ1eUhGMzZyN2p1Qnk2a2txcHRiV1Vna0Iyb05SQTN4Z0NYVWhYbTBQUHZGQ1Q0eVNIaExZN1FVZHZld09VbFgzRVU1VWxpZHNGc3RqWUFNNk90RTZkX0FxYk5CTnJYaUVQM01iTl9zR0tNeXJTTHRuQW5xYUxTa3BCaE1FVk9WZFhNd0hNeVdHNVRfSmMyUWwxYjNLZw?oc=5) | 聯準會偏鷹（升息、延後降息、利率維持高檔） |
 | 🔴 -2 | 🔧 半導體與 AI・12/31 08:47・Yahoo Finance | [Elon Musk’s Nvidia post misses a big 2027 stock warning](https://news.google.com/rss/articles/CBMimAFBVV95cUxPek9HVVNabFNMeVNDc3p3VXdVYV9lNHZqT1lfZkk4cVYtMy1tTXNUd3V6VlktelBOUlVTSlQzejJXQ1dRb3lfUnVQSzVoZmllSGZiUVZBcTM4dFFuZWZrQWF1TTMwS1BlWkZoXzJxVE9wRFlPVUpmdEI3Qm9wdkQ4MEtUNnpiWGZ2UWNwQUVqUWFMVFc1eVV4Sg?oc=5) | 龍頭財報、訂單或資本支出轉弱 |
 | 🔴 -2 | 📉 市場波動・12/30 13:47・Yahoo Finance | [Rigetti Sinks 20% in a Week as the Chip Export Bill Drags Quantum Stocks Down. Is the Selloff Overdone?](https://news.google.com/rss/articles/CBMilgFBVV95cUxNOTVzQWZHVEYwaDIzbEhZNTZPWU4xUmZvSUdRODdVYXpQaTJvMWpkSXQ1b3UzUGhMWEktaHY2clA1LTlkSndoQUN1Tmh2ajBiMVJUZ21Oa2ItalE1WVFsVnk1NWVsNUpMY0xFU2xJMlQ1N2RyV1JIVEdjX0l5MWQ4b2IwZ2tXaE5Bb05ZZ2tfNEp3SDlRN3c?oc=5) | 整體風險偏好惡化 |
+| 🔴 -1 | 🏦 聯準會與利率・12/31 06:04・Reuters | [World shares stay down after hawkish Fed minutes, oil drops](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5) | 聯準會偏鷹（升息、延後降息、利率維持高檔） |
 
 ## 其他有方向的標題
 
@@ -42,12 +42,12 @@
 - 🔴 🌍 地緣政治（12/31 06:35，The Guardian）Ukraine hit by huge missile and drone attack shortly before start of ceasefire
 - 🔴 🏛️ 政策與關稅（12/30 21:20，CNBC）U.S.-China chip curbs risk retaliation, not just rare earths: Asia Society Policy Institute's Cutler
 - 🔴 🌍 地緣政治（12/30 19:32，Reuters）Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says
-- 🔴 🌍 地緣政治（12/30 22:02，The Hill）Mark Kelly: Cuba strikes ‘like Iran all over again’
 - 🔴 🌍 地緣政治（12/30 13:10，The New York Times）Video: Killed at Home: The Toll of Israeli Strikes on Iran’s Civilians
-- 🔴 🌍 地緣政治（12/31 09:34，CNN）Fresh off Cuba attack, Trump convenes Cabinet officials as he seriously mulls new Iran strikes
-- 🔴 🌍 地緣政治（12/31 08:41，The Business Times）Trump weighs new round of major strikes against Iran
-- 🔴 🌍 地緣政治（12/31 08:23，Yahoo）Trump meets with advisers on war with Iran's future, days after attacking Cuba
-- 🔴 🌍 地緣政治（12/31 08:21，UA.NEWS）Israel remains on heightened alert over possible missile strike — Anadolu
+- 🔴 🏛️ 政策與關稅（12/31 10:04，联合早报）Escalation of China-US rare earths dispute could trigger domino effect, warns Australian mining executive
+- 🔴 🌍 地緣政治（12/31 09:56，The Australian）US ‘eyes new Iran attacks,’ Tehran publishes Trump kill video
+- 🔴 🌍 地緣政治（12/31 09:53，Yahoo! Finance Canada）Oil prices rise more than 2% after fresh Houthi strikes on Riyadh
+- 🔴 🌍 地緣政治（12/31 09:50，USA Today）Trump holds Cabinet-level meeting to weigh restarting Iran strikes
+- 🔴 🌍 地緣政治（12/31 09:47，Military Times）US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says
 
 ## 旗標（24 小時內、來源權重 ≥ 0.7 才會亮）
 
@@ -57,7 +57,7 @@
 | 關稅 / 出口管制收緊（`tariff_shock_24h`） | 🔺 亮 | Reuters「US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes」（12/31 08:27） |
 | 龍頭資本支出轉弱（`capex_warning_24h`） | — 無 | — |
 | 聯準會剛公布決議（`fed_statement_24h`） | — 無 | — |
-| 聯準會偏鷹（`fed_hawkish_24h`） | 🔺 亮 | CNBC TV18「Further Fed rate hikes could be a policy mistake, warns Global Economic Advisors' William Lee」（12/30 11:51） |
+| 聯準會偏鷹（`fed_hawkish_24h`） | 🔺 亮 | Reuters「World shares stay down after hawkish Fed minutes, oil drops」（12/31 06:04） |
 
 ## 交易計畫因此加上的警語
 
@@ -67,8 +67,8 @@
 
 ## 和今天的結論怎麼接
 
-- 現在該不該買？⏸ **先別買，等確認**（依據 trade_plan.side=no_trade, rating_5=3, rr_blend=1.58）。時事只會讓「等」變得更有理由，不會把「不該買」變成「該買」。
-- 明天只盯一個價：$37.80（條件買點，收盤站上才算）。
+- 現在該不該買？❌ **不該買**（依據 trade_plan.side=no_trade, rating_5=2, rr_blend=1.6）。時事只會讓「等」變得更有理由，不會把「不該買」變成「該買」。
+- 明天只盯一個價：$36.90（條件買點，收盤站上才算）。
 
 ## 方法與限制
 
