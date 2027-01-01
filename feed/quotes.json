@@ -1,6 +1,6 @@
 {
- "fetched_at_tpe": "2027-01-01 10:00 台北",
- "fetched_at_et": "2026-12-31 21:00 ET",
+ "fetched_at_tpe": "2027-01-01 10:32 台北",
+ "fetched_at_et": "2026-12-31 21:32 ET",
  "market_status": "Closed",
  "one_liner": "SOXL $33.70（-4.86%）｜市場狀態 Closed",
  "vix_term_ratio": null,
@@ -24,24 +24,24 @@
   {
    "symbol": "SOXX",
    "label": "SOXX 費半 ETF",
-   "last": 135.67,
-   "change_pct": -1.56,
+   "last": 135.62,
+   "change_pct": -1.6,
    "ext_last": null,
    "ext_change_pct": null
   },
   {
    "symbol": "SPY",
    "label": "S&P 500",
-   "last": 723.11,
-   "change_pct": -0.89,
+   "last": 723.41,
+   "change_pct": -0.85,
    "ext_last": null,
    "ext_change_pct": null
   },
   {
    "symbol": "QQQ",
    "label": "Nasdaq 100",
-   "last": 662.52,
-   "change_pct": -1.06,
+   "last": 662.47,
+   "change_pct": -1.07,
    "ext_last": null,
    "ext_change_pct": null
   },
@@ -80,8 +80,8 @@
   {
    "symbol": "TSM",
    "label": "TSMC ADR",
-   "last": 339.305,
-   "change_pct": -0.61,
+   "last": 339.09,
+   "change_pct": -0.67,
    "ext_last": null,
    "ext_change_pct": null
   },

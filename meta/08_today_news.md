@@ -1,6 +1,6 @@
 # 08 今日時事：過去 36 小時發生了什麼，對 SOXL 有什麼影響
 
-> 資料日 data_as_of **2026-12-30**（美股交易日）· 產生 2027-01-01 02:00:05 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
+> 資料日 data_as_of **2026-12-31**（美股交易日）· 產生 2027-01-01 02:32:16 台北 · 資料狀態 官方日線 · schema `soxl-quant-brief/2` · 來源 `feed/latest.json`
 >
 > 給新手與 agent 的「今天最大的事」。關鍵字規則分類（不是 LLM 判讀），影響分 −2 到 +2，排序 = |影響| × 新鮮度 × 來源權重。它不改變 24 因子評級，只在交易計畫裡變成警語。
 
@@ -10,16 +10,16 @@
 
 ## 新聞氣壓
 
-- **偏空**（淨影響 -0.61，−1 到 +1）；622 則相關標題；抓取 2027-01-01 09:59 台北；視窗 36 小時。
+- **偏空**（淨影響 -0.61，−1 到 +1）；627 則相關標題；抓取 2027-01-01 10:31 台北；視窗 36 小時。
 
 | 類別 | 則數 | 利空 | 利多 |
 |---|---|---|---|
-| 🌍 地緣政治 | 268 | 139 | 28 |
-| 🔧 半導體與 AI | 110 | 17 | 14 |
-| 🏛️ 政策與關稅 | 104 | 35 | 4 |
-| 🏦 聯準會與利率 | 68 | 30 | 2 |
-| 📉 市場波動 | 57 | 18 | 8 |
-| 📊 經濟數據 | 15 | 5 | 0 |
+| 🌍 地緣政治 | 275 | 139 | 29 |
+| 🔧 半導體與 AI | 107 | 16 | 12 |
+| 🏛️ 政策與關稅 | 104 | 38 | 4 |
+| 🏦 聯準會與利率 | 66 | 31 | 2 |
+| 📉 市場波動 | 59 | 18 | 8 |
+| 📊 經濟數據 | 16 | 4 | 0 |
 
 ## 排名前八（每類最多 2 則）
 
@@ -30,24 +30,24 @@
 | 🔴 -2 | 🏛️ 政策與關稅・01/01 07:16・WSJ | [Trump Raises Tariffs on Canadian Autos to 35%](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5) | 關稅或出口管制收緊 |
 | 🔴 -2 | 🌍 地緣政治・01/01 04:42・WSJ | [Oil Prices Rebound As Trump Weighs Renewed Iran Strikes](https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5) | 地緣風險升溫 |
 | 🟢 +2 | 🔧 半導體與 AI・12/31 19:17・Yahoo Finance | [Jim Cramer Has a 4-Word Investing Rule That Helped Nvidia Investors Capture an 800% Rally](https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWNtSG9OdE1PS1dTRWxIRzBURGxBaF9KUHRFWi14a1pOVTF4c2VaUmlpa3J1WmtaVlJ6U2ZsM21sSXlVbUZUR24zcFpRSmxXNlJ5b3dYUDZzUGJCMkFKaTE3OGNXd3BPamR1UVZkUHNoUnJfMmtyUHRyMmZJd0xHTkJTTUpZNmo1eFFJS2ZjX0lWUk95aDcw?oc=5) | 龍頭財報、訂單或資本支出轉強 |
-| 🟢 +1 | 📉 市場波動・01/01 05:43・CNBC | [Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%](https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5) | 整體風險偏好改善 |
-| 🔴 -1 | 📊 經濟數據・01/01 03:31・BNN Bloomberg | [Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVJnVkRIZ2p3NDhweGlOejhiZzlicDN1ZEJLcU10RzhtMElGMWkwZTZHSXQ3SDNxNlVPaWQ0aXZBb2gtWHNOOEtqMktHcS1zQkZjZE9xazg2cVVKRGhOMld1QnRkdmotUVBIQThuUVVCRl8ya3l0MEFMQUxKMkpFZ19ydV9PaFkzU2VFLTc2X1RtUm5kTGJUdXFTWU95ekRGbFFFS2JrVlhjTEVZS2EwVEZDS05oVnEwZXVWYlhhSWlENExoSEp4RlZQZEV6Y0E?oc=5) | 數據偏熱或通膨黏著 |
+| 🟢 +1 | 📉 市場波動・01/01 08:28・CNBC | [Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%](https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5) | 整體風險偏好改善 |
 | 🟢 +1 | 🔧 半導體與 AI・01/01 03:17・Bloomberg | [Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers](https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5) | 龍頭財報、訂單或資本支出轉強 |
+| 🔴 -2 | 📉 市場波動・12/31 05:05・Bloomberg.com | [US Stocks Fall for Third Day as Tech Drops on Mounting AI Worry](https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5) | 整體風險偏好惡化 |
 
 ## 其他有方向的標題
 
 - 🔴 🏛️ 政策與關稅（01/01 06:06，CNBC）Trump hikes Canada auto tariffs to 35%
 - 🔴 🌍 地緣政治（01/01 04:09，WSJ）Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran
 - 🔴 🌍 地緣政治（01/01 04:03，Reuters）Oil surges 7% as Trump weighs resuming Iran strikes
-- 🔴 🌍 地緣政治（01/01 02:42，Bloomberg）Why Is Trump Threatening Iran’s Pickaxe Mountain Site?
+- 🔴 🌍 地緣政治（01/01 02:42，Bloomberg.com）Why Is Trump Threatening Iran’s Pickaxe Mountain Site?
 - 🔴 🏛️ 政策與關稅（01/01 02:05，Financial Times）Trump to hit Canadian cars with 35% tariff in escalation of trade war
 - 🔴 🏛️ 政策與關稅（01/01 01:38，Reuters）Oil and copper jump as Trump imposes tariffs, US stocks pull back
-- 🔴 🌍 地緣政治（01/01 01:22，Bloomberg）Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk
+- 🔴 🌍 地緣政治（01/01 01:22，Bloomberg.com）Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk
 - 🔴 🌍 地緣政治（01/01 01:22，Bloomberg Government News）Mideast War Risk Spikes on Speculation Over New Iran Strikes (1)
-- 🔴 🌍 地緣政治（01/01 00:27，WSJ）Treasury Yields Climb as Threat of Iran Strikes Stokes Inflation Fears
-- 🔴 🌍 地緣政治（12/31 22:13，CNBC）Oil prices jump as Trump reportedly weighs strikes on Iran
+- 🔴 🏛️ 政策與關稅（01/01 10:05，The Washington Post）Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran
 - 🔴 🏛️ 政策與關稅（01/01 09:52，The Washington Post）Trump to raise tariffs on Canadian cars and auto parts to 35 percent
-- 🔴 🏛️ 政策與關稅（01/01 09:26，The Washington Post）Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran
+- 🔴 🌍 地緣政治（01/01 09:05，The Washington Post）Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs
+- 🔴 🌍 地緣政治（01/01 09:03，The New York Times）As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to
 
 ## 旗標（24 小時內、來源權重 ≥ 0.7 才會亮）
 
@@ -67,8 +67,8 @@
 
 ## 和今天的結論怎麼接
 
-- 現在該不該買？❌ **不該買**（依據 trade_plan.side=no_trade, rating_5=2, rr_blend=1.56）。時事只會讓「等」變得更有理由，不會把「不該買」變成「該買」。
-- 明天只盯一個價：$36.90（條件買點，收盤站上才算）。
+- 現在該不該買？❌ **不該買**（依據 trade_plan.side=no_trade, rating_5=2, rr_blend=1.59）。時事只會讓「等」變得更有理由，不會把「不該買」變成「該買」。
+- 明天只盯一個價：$36.24（條件買點，收盤站上才算）。
 
 ## 方法與限制
 

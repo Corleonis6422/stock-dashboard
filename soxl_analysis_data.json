@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01 02:00:05",
- "data_as_of": "2026-12-30",
+ "generated_at": "2027-01-01 02:32:16",
+ "data_as_of": "2026-12-31",
  "data_status": {
   "provisional": false,
   "final": true,
@@ -13,270 +13,270 @@
   "options: HTTP Error 403: Forbidden"
  ],
  "technicals": {
-  "latest_date": "2026-12-30",
-  "close": 35.42,
-  "open": 37.86,
-  "high": 38.17,
-  "low": 34.56,
-  "volume": 161214900,
-  "prev_close": 37.2,
-  "ret_1d": -4.78,
-  "ret_5d": -7.16,
-  "ret_10d": 17.52,
-  "ret_20d": -22.44,
-  "ret_60d": -78.44,
-  "consec_down_days": 2,
+  "latest_date": "2026-12-31",
+  "close": 33.7,
+  "open": 34.69,
+  "high": 35.4,
+  "low": 32.7,
+  "volume": 165857300,
+  "prev_close": 35.42,
+  "ret_1d": -4.86,
+  "ret_5d": -15.86,
+  "ret_10d": -6.28,
+  "ret_20d": -19.95,
+  "ret_60d": -79.48,
+  "consec_down_days": 3,
   "high_52w": 302.0,
   "low_52w": 24.61,
-  "drawdown_from_52w_high_pct": -88.27,
-  "dist_sma20_pct": -6.16,
-  "dist_sma50_pct": -33.16,
-  "dist_sma200_pct": -70.67,
-  "realized_vol_20d_ann_pct": 182.0,
-  "vol_sma20": 241270400,
-  "rvol20": 0.67,
-  "ema5": 37.72,
-  "ema10": 38.27,
-  "ema20": 40.01,
-  "sma20": 37.75,
-  "sma50": 52.99,
-  "sma100": 90.77,
-  "sma200": 120.75,
-  "vwap20": 37.37,
-  "rsi6": 38.97,
-  "rsi14": 42.58,
-  "rsi24": 41.56,
-  "stoch_rsi": 44.1,
-  "k9": 37.63,
-  "d9": 51.37,
-  "j9": 10.15,
-  "k14": 47.63,
-  "d14": 53.28,
-  "pdi14": 20.77,
-  "ndi14": 27.49,
-  "adx14": 19.26,
-  "will_r14": -66.05,
-  "cci20": -27.96,
-  "roc12": 5.01,
-  "macd": -4.095,
-  "macd_signal": -5.628,
-  "macd_hist": 1.533,
-  "supertrend": 48.6,
+  "drawdown_from_52w_high_pct": -88.84,
+  "dist_sma20_pct": -9.71,
+  "dist_sma50_pct": -34.84,
+  "dist_sma200_pct": -72.07,
+  "realized_vol_20d_ann_pct": 180.8,
+  "vol_sma20": 237211050,
+  "rvol20": 0.7,
+  "ema5": 36.38,
+  "ema10": 37.44,
+  "ema20": 39.41,
+  "sma20": 37.33,
+  "sma50": 51.72,
+  "sma100": 89.81,
+  "sma200": 120.65,
+  "vwap20": 36.99,
+  "rsi6": 34.46,
+  "rsi14": 41.19,
+  "rsi24": 40.95,
+  "stoch_rsi": 29.3,
+  "k9": 27.7,
+  "d9": 43.48,
+  "j9": -3.87,
+  "k14": 39.39,
+  "d14": 48.65,
+  "pdi14": 20.11,
+  "ndi14": 28.8,
+  "adx14": 19.16,
+  "will_r14": -77.07,
+  "cci20": -59.87,
+  "roc12": 9.74,
+  "macd": -4.166,
+  "macd_signal": -5.336,
+  "macd_hist": 1.17,
+  "supertrend": 48.31,
   "supertrend_bull": false,
-  "sar": 45.28,
-  "tenkan9": 40.14,
+  "sar": 44.97,
+  "tenkan9": 39.09,
   "kijun26": 36.64,
   "cloud_top": 99.83,
   "cloud_bot": 59.49,
-  "bb_upper": 47.86,
-  "bb_mid": 37.75,
-  "bb_lower": 27.63,
-  "bb_pct_b": 0.385,
-  "bb_width_pct": 53.6,
-  "atr14": 6.31,
-  "atr_pct": 17.81,
+  "bb_upper": 47.38,
+  "bb_mid": 37.33,
+  "bb_lower": 27.27,
+  "bb_pct_b": 0.32,
+  "bb_width_pct": 53.9,
+  "atr14": 6.05,
+  "atr_pct": 17.96,
   "obv_bullish": false,
-  "cmf20": 0.11,
-  "mfi14": 47.0,
+  "cmf20": 0.111,
+  "mfi14": 49.5,
   "up_vol_20": 2085283600,
-  "down_vol_20": 2740124400,
-  "up_down_vol_ratio": 0.76,
+  "down_vol_20": 2658937400,
+  "up_down_vol_ratio": 0.78,
   "up_days_20": 8,
   "down_days_20": 12,
   "accum_days_20": 1,
   "dist_days_20": 2,
-  "poc_price": 37.2,
-  "vah_price": 100.18,
+  "poc_price": 36.24,
+  "vah_price": 102.19,
   "val_price": 24.61,
   "volume_profile": [
    {
     "price_low": 24.61,
-    "price_high": 33.0,
-    "price_mid": 28.8,
-    "total_volume": 1420787600,
+    "price_high": 32.36,
+    "price_mid": 28.48,
+    "total_volume": 797094900,
     "up_volume": 0,
-    "down_volume": 1420787600
+    "down_volume": 797094900
    },
    {
-    "price_low": 33.0,
-    "price_high": 41.4,
-    "price_mid": 37.2,
-    "total_volume": 4221115600,
+    "price_low": 32.36,
+    "price_high": 40.12,
+    "price_mid": 36.24,
+    "total_volume": 5010665600,
     "up_volume": 1837051000,
-    "down_volume": 2384064600
+    "down_volume": 3173614600
    },
    {
-    "price_low": 41.4,
-    "price_high": 49.8,
-    "price_mid": 45.6,
-    "total_volume": 3571718100,
-    "up_volume": 2256904600,
-    "down_volume": 1314813500
+    "price_low": 40.12,
+    "price_high": 47.88,
+    "price_mid": 44.0,
+    "total_volume": 3030721600,
+    "up_volume": 2046200100,
+    "down_volume": 984521500
    },
    {
-    "price_low": 49.8,
-    "price_high": 58.19,
-    "price_mid": 53.99,
-    "total_volume": 666540100,
-    "up_volume": 265842800,
-    "down_volume": 400697300
+    "price_low": 47.88,
+    "price_high": 55.64,
+    "price_mid": 51.76,
+    "total_volume": 994716800,
+    "up_volume": 476547300,
+    "down_volume": 518169500
    },
    {
-    "price_low": 58.19,
-    "price_high": 66.59,
-    "price_mid": 62.39,
-    "total_volume": 626907000,
-    "up_volume": 237699600,
-    "down_volume": 389207400
-   },
-   {
-    "price_low": 66.59,
-    "price_high": 74.99,
-    "price_mid": 70.79,
-    "total_volume": 545928100,
-    "up_volume": 139558400,
-    "down_volume": 406369700
-   },
-   {
-    "price_low": 74.99,
-    "price_high": 83.38,
-    "price_mid": 79.18,
-    "total_volume": 202647700,
+    "price_low": 55.64,
+    "price_high": 63.4,
+    "price_mid": 59.52,
+    "total_volume": 420643300,
     "up_volume": 0,
-    "down_volume": 202647700
+    "down_volume": 420643300
    },
    {
-    "price_low": 83.38,
-    "price_high": 91.78,
-    "price_mid": 87.58,
-    "total_volume": 374733820,
-    "up_volume": 193980920,
+    "price_low": 63.4,
+    "price_high": 71.15,
+    "price_mid": 67.27,
+    "total_volume": 666112300,
+    "up_volume": 237699600,
+    "down_volume": 428412700
+   },
+   {
+    "price_low": 71.15,
+    "price_high": 78.91,
+    "price_mid": 75.03,
+    "total_volume": 501547000,
+    "up_volume": 139558400,
+    "down_volume": 361988600
+   },
+   {
+    "price_low": 78.91,
+    "price_high": 86.67,
+    "price_mid": 82.79,
+    "total_volume": 273452320,
+    "up_volume": 92699420,
     "down_volume": 180752900
    },
    {
-    "price_low": 91.78,
-    "price_high": 100.18,
-    "price_mid": 95.98,
-    "total_volume": 460503840,
-    "up_volume": 95217440,
-    "down_volume": 365286400
+    "price_low": 86.67,
+    "price_high": 94.43,
+    "price_mid": 90.55,
+    "total_volume": 101281500,
+    "up_volume": 101281500,
+    "down_volume": 0
    },
    {
-    "price_low": 100.18,
-    "price_high": 108.57,
-    "price_mid": 104.38,
-    "total_volume": 902190940,
-    "up_volume": 499088370,
-    "down_volume": 403102570
+    "price_low": 94.43,
+    "price_high": 102.19,
+    "price_mid": 98.31,
+    "total_volume": 755380670,
+    "up_volume": 190843360,
+    "down_volume": 564537310
    },
    {
-    "price_low": 108.57,
-    "price_high": 116.97,
-    "price_mid": 112.77,
-    "total_volume": 848439430,
+    "price_low": 102.19,
+    "price_high": 109.94,
+    "price_mid": 106.07,
+    "total_volume": 732653010,
+    "up_volume": 403462450,
+    "down_volume": 329190560
+   },
+   {
+    "price_low": 109.94,
+    "price_high": 117.7,
+    "price_mid": 113.82,
+    "total_volume": 723100530,
     "up_volume": 433011340,
-    "down_volume": 415428090
+    "down_volume": 290089190
    },
    {
-    "price_low": 116.97,
-    "price_high": 125.37,
-    "price_mid": 121.17,
+    "price_low": 117.7,
+    "price_high": 125.46,
+    "price_mid": 121.58,
     "total_volume": 606822360,
     "up_volume": 401349200,
     "down_volume": 205473160
    },
    {
-    "price_low": 125.37,
-    "price_high": 133.76,
-    "price_mid": 129.57,
-    "total_volume": 437337760,
-    "up_volume": 95307730,
+    "price_low": 125.46,
+    "price_high": 133.22,
+    "price_mid": 129.34,
+    "total_volume": 399055210,
+    "up_volume": 57025180,
     "down_volume": 342030030
    },
    {
-    "price_low": 133.76,
-    "price_high": 142.16,
-    "price_mid": 137.96,
-    "total_volume": 503807960,
-    "up_volume": 255125990,
-    "down_volume": 248681970
+    "price_low": 133.22,
+    "price_high": 140.98,
+    "price_mid": 137.1,
+    "total_volume": 411029660,
+    "up_volume": 293408540,
+    "down_volume": 117621120
    },
    {
-    "price_low": 142.16,
-    "price_high": 150.56,
-    "price_mid": 146.36,
-    "total_volume": 700935760,
+    "price_low": 140.98,
+    "price_high": 148.74,
+    "price_mid": 144.86,
+    "total_volume": 831996610,
     "up_volume": 344965420,
-    "down_volume": 355970340
+    "down_volume": 487031190
    },
    {
-    "price_low": 150.56,
-    "price_high": 158.95,
-    "price_mid": 154.76,
-    "total_volume": 385865860,
-    "up_volume": 276667400,
-    "down_volume": 109198460
+    "price_low": 148.74,
+    "price_high": 156.49,
+    "price_mid": 152.61,
+    "total_volume": 229740900,
+    "up_volume": 229740900,
+    "down_volume": 0
    },
    {
-    "price_low": 158.95,
-    "price_high": 167.35,
-    "price_mid": 163.15,
-    "total_volume": 290470670,
-    "up_volume": 99384040,
-    "down_volume": 191086630
+    "price_low": 156.49,
+    "price_high": 164.25,
+    "price_mid": 160.37,
+    "total_volume": 271805510,
+    "up_volume": 83649750,
+    "down_volume": 188155760
    },
    {
-    "price_low": 167.35,
-    "price_high": 175.75,
-    "price_mid": 171.55,
-    "total_volume": 115862580,
-    "up_volume": 63175890,
-    "down_volume": 52686690
+    "price_low": 164.25,
+    "price_high": 172.01,
+    "price_mid": 168.13,
+    "total_volume": 290652700,
+    "up_volume": 125836680,
+    "down_volume": 164816020
    },
    {
-    "price_low": 175.75,
-    "price_high": 184.15,
-    "price_mid": 179.95,
+    "price_low": 172.01,
+    "price_high": 179.77,
+    "price_mid": 175.89,
     "total_volume": 49269200,
     "up_volume": 49269200,
     "down_volume": 0
    },
    {
-    "price_low": 184.15,
-    "price_high": 192.54,
-    "price_mid": 188.34,
-    "total_volume": 129705140,
+    "price_low": 179.77,
+    "price_high": 187.53,
+    "price_mid": 183.65,
+    "total_volume": 0,
     "up_volume": 0,
-    "down_volume": 129705140
+    "down_volume": 0
    },
    {
-    "price_low": 192.54,
-    "price_high": 200.94,
-    "price_mid": 196.74,
+    "price_low": 187.53,
+    "price_high": 195.28,
+    "price_mid": 191.4,
+    "total_volume": 37626300,
+    "up_volume": 0,
+    "down_volume": 37626300
+   },
+   {
+    "price_low": 195.28,
+    "price_high": 203.04,
+    "price_mid": 199.16,
     "total_volume": 95287150,
-    "up_volume": 95287150,
-    "down_volume": 0
+    "up_volume": 52530530,
+    "down_volume": 42756620
    },
    {
-    "price_low": 200.94,
-    "price_high": 209.34,
-    "price_mid": 205.14,
-    "total_volume": 0,
-    "up_volume": 0,
-    "down_volume": 0
-   },
-   {
-    "price_low": 209.34,
-    "price_high": 217.73,
-    "price_mid": 213.53,
-    "total_volume": 0,
-    "up_volume": 0,
-    "down_volume": 0
-   },
-   {
-    "price_low": 217.73,
-    "price_high": 226.13,
-    "price_mid": 221.93,
+    "price_low": 203.04,
+    "price_high": 210.8,
+    "price_mid": 206.92,
     "total_volume": 0,
     "up_volume": 0,
     "down_volume": 0
@@ -286,14 +286,14 @@
    "kind": "down",
    "low_price": 24.605,
    "low_date": "2026-11-25",
-   "high_price": 76.71,
-   "high_date": "2026-11-03",
+   "high_price": 75.2899,
+   "high_date": "2026-11-04",
    "levels": {
-    "fib_236": 36.9,
-    "fib_382": 44.51,
-    "fib_500": 50.66,
-    "fib_618": 56.81,
-    "fib_786": 65.56
+    "fib_236": 36.57,
+    "fib_382": 43.97,
+    "fib_500": 49.95,
+    "fib_618": 55.93,
+    "fib_786": 64.44
    }
   },
   "major_swing": {
@@ -311,18 +311,18 @@
    }
   },
   "fib_levels": {
-   "fib_236": 36.9,
-   "fib_382": 44.51,
-   "fib_500": 50.66,
-   "fib_618": 56.81,
-   "fib_786": 65.56
+   "fib_236": 36.57,
+   "fib_382": 43.97,
+   "fib_500": 49.95,
+   "fib_618": 55.93,
+   "fib_786": 64.44
   },
   "pivot": {
-   "p": 36.05,
-   "r1": 37.54,
-   "s1": 33.93,
-   "r2": 39.66,
-   "s2": 32.44
+   "p": 33.93,
+   "r1": 35.17,
+   "s1": 32.47,
+   "r2": 36.63,
+   "s2": 31.23
   },
   "ma_structure": {
    "label": "空頭排列 (Bearish Alignment)",
@@ -332,63 +332,63 @@
    {
     "group": "均線系統",
     "name": "均線結構 (SMA 20/50/200, EMA 5/10)",
-    "reading": "20MA $37.75 | 50MA $52.99 | 200MA $120.75",
+    "reading": "20MA $37.33 | 50MA $51.72 | 200MA $120.65",
     "signal": "空頭排列 (Bearish Alignment)",
     "score": -2,
-    "detail": "50MA($52.99) 已下穿 200MA($120.75) 形成死亡交叉，現價位於所有均線之下，為標準空頭排列。"
+    "detail": "50MA($51.72) 已下穿 200MA($120.65) 形成死亡交叉，現價位於所有均線之下，為標準空頭排列。"
    },
    {
     "group": "趨勢指標",
     "name": "MACD (12, 26, 9)",
-    "reading": "DIF -4.09 | DEA -5.63 | Hist +1.53",
+    "reading": "DIF -4.17 | DEA -5.34 | Hist +1.17",
     "signal": "零軸下金叉反彈",
     "score": 0,
-    "detail": "DIF(-4.09) 雖仍在零軸下方，但柱體已翻正(+1.53)，屬弱勢反彈需站回零軸確認。"
+    "detail": "DIF(-4.17) 雖仍在零軸下方，但柱體已翻正(+1.17)，屬弱勢反彈需站回零軸確認。"
    },
    {
     "group": "擺盪指標",
     "name": "KD / KDJ (9, 3, 3)",
-    "reading": "K=37.6 | D=51.4 | J=10.2 (RSV 7.7)",
+    "reading": "K=27.7 | D=43.5 | J=-3.9 (RSV 7.8)",
     "signal": "K < D 偏空",
     "score": -1,
-    "detail": "K(37.6) 低於 D(51.4)，J=10.2。"
+    "detail": "K(27.7) 低於 D(43.5)，J=-3.9。"
    },
    {
     "group": "擺盪指標",
     "name": "慢速 KD (14, 3, 3)",
-    "reading": "Slow K=47.6 | Slow D=53.3",
+    "reading": "Slow K=39.4 | Slow D=48.6",
     "signal": "中軸區",
     "score": 0,
-    "detail": "14 日慢速 KD 為 47.6/53.3。"
+    "detail": "14 日慢速 KD 為 39.4/48.6。"
    },
    {
     "group": "動能指標",
     "name": "多週期 RSI (6/14/24) & StochRSI",
-    "reading": "RSI6=39.0 | RSI14=42.6 | RSI24=41.6 | StochRSI=44",
+    "reading": "RSI6=34.5 | RSI14=41.2 | RSI24=41.0 | StochRSI=29",
     "signal": "中空偏弱 (<50)",
     "score": -1,
-    "detail": "RSI(14)=42.6、RSI(24)=41.6 皆跌破 50 分水嶺，趨勢轉弱。"
+    "detail": "RSI(14)=41.2、RSI(24)=41.0 皆跌破 50 分水嶺，趨勢轉弱。"
    },
    {
     "group": "趨向指標",
     "name": "ADX / DMI (14)",
-    "reading": "ADX=19.3 | +DI=20.8 | -DI=27.5",
+    "reading": "ADX=19.2 | +DI=20.1 | -DI=28.8",
     "signal": "空方略佔優 (趨勢弱)",
     "score": 0,
-    "detail": "-DI(27.5) > +DI(20.8)，ADX=19.3（<25 尚未形成單邊趨勢）。"
+    "detail": "-DI(28.8) > +DI(20.1)，ADX=19.2（<25 尚未形成單邊趨勢）。"
    },
    {
     "group": "趨勢追蹤",
     "name": "Supertrend (10, 3) & Parabolic SAR",
-    "reading": "ST $48.60 (空) | SAR $45.28",
+    "reading": "ST $48.31 (空) | SAR $44.97",
     "signal": "空頭壓制 (價在線下)",
     "score": -1,
-    "detail": "Supertrend(10,3) 已翻空，壓力線位於 $48.60；SAR $45.28 位於價格上方，需站回才轉多。"
+    "detail": "Supertrend(10,3) 已翻空，壓力線位於 $48.31；SAR $44.97 位於價格上方，需站回才轉多。"
    },
    {
     "group": "雲圖指標",
     "name": "一目均衡表 (9, 26, 52)",
-    "reading": "轉換線 $40.14 | 基準線 $36.64 | 雲帶 $59.49~$99.83",
+    "reading": "轉換線 $39.09 | 基準線 $36.64 | 雲帶 $59.49~$99.83",
     "signal": "雲下空頭",
     "score": -2,
     "detail": "現價跌破雲帶下緣($59.49)，一目均衡表轉為空頭格局，雲底成為反壓。"
@@ -396,53 +396,30 @@
    {
     "group": "通道指標",
     "name": "布林通道 (20, 2)",
-    "reading": "上軌 $47.86 | 中軌 $37.75 | 下軌 $27.63 | %B=0.39",
+    "reading": "上軌 $47.38 | 中軌 $37.33 | 下軌 $27.27 | %B=0.32",
     "signal": "中軌下方偏空",
     "score": -1,
-    "detail": "%B=0.39，股價位於中軌($37.75)下方，通道寬度 53.6%。"
+    "detail": "%B=0.32，股價位於中軌($37.33)下方，通道寬度 53.9%。"
    },
    {
     "group": "黃金分割",
-    "name": "斐波那契反彈 ($76.71 2026-11-03 → $24.61 2026-11-25)",
-    "reading": "382%=$44.51 | 500%=$50.66 | 618%=$56.81",
+    "name": "斐波那契反彈 ($75.29 2026-11-04 → $24.61 2026-11-25)",
+    "reading": "382%=$43.97 | 500%=$49.95 | 618%=$55.93",
     "signal": "弱勢反彈 (<23.6%)",
     "score": -2,
-    "detail": "反彈尚未收復 23.6%($36.90)，空方完全主導。"
+    "detail": "反彈尚未收復 23.6%($36.57)，空方完全主導。"
    },
    {
     "group": "擺盪指標",
     "name": "Williams %R (14) / CCI (20) / ROC (12)",
-    "reading": "%R=-66.0 | CCI=-28.0 | ROC12=+5.0%",
+    "reading": "%R=-77.1 | CCI=-59.9 | ROC12=+9.7%",
     "signal": "中性",
     "score": 0,
-    "detail": "Williams %R=-66.0（<-80 超賣）、CCI(20)=-28.0（<-100 超賣）、12 日變動率 +5.0%。"
+    "detail": "Williams %R=-77.1（<-80 超賣）、CCI(20)=-59.9（<-100 超賣）、12 日變動率 +9.7%。"
    }
   ],
   "tech_avg_score": -0.91,
   "chart_series": [
-   {
-    "date": "2026-07-13",
-    "open": 174.61,
-    "high": 177.67,
-    "low": 161.55,
-    "close": 165.37,
-    "volume": 52686690,
-    "sma20": 223.18,
-    "sma50": 203.21,
-    "sma200": 91.5,
-    "vol_sma20": 54175460,
-    "macd": -8.66,
-    "macd_signal": 0.448,
-    "macd_hist": -9.108,
-    "k9": 23.54,
-    "d9": 26.63,
-    "j9": 17.36,
-    "rsi14": 43.22,
-    "bb_upper": 298.65,
-    "bb_lower": 147.71,
-    "supertrend": 278.14,
-    "supertrend_dir": -1
-   },
    {
     "date": "2026-07-14",
     "open": 187.69,
@@ -3179,11 +3156,34 @@
     "bb_lower": 27.63,
     "supertrend": 48.6,
     "supertrend_dir": -1
+   },
+   {
+    "date": "2026-12-31",
+    "open": 34.69,
+    "high": 35.4,
+    "low": 32.7,
+    "close": 33.7,
+    "volume": 165857300,
+    "sma20": 37.33,
+    "sma50": 51.72,
+    "sma200": 120.65,
+    "vol_sma20": 237211050,
+    "macd": -4.166,
+    "macd_signal": -5.336,
+    "macd_hist": 1.17,
+    "k9": 27.7,
+    "d9": 43.48,
+    "j9": -3.87,
+    "rsi14": 41.19,
+    "bb_upper": 47.38,
+    "bb_lower": 27.27,
+    "supertrend": 48.31,
+    "supertrend_dir": -1
    }
   ]
  },
  "options": {
-  "cboe_spot": 35.42,
+  "cboe_spot": 33.7,
   "total_contracts": 0,
   "total_call_vol": 0,
   "total_put_vol": 0,
@@ -6219,7 +6219,7 @@
    "vix6m": 21.93,
    "vix1d": 17.07,
    "vvix": 88.19,
-   "skew": 149.14,
+   "skew": 148.2,
    "vix_sma50": 21.19,
    "vix_vs_sma50_pct": -20.6,
    "vix_percentile_1y": 38.0,
@@ -8577,18 +8577,18 @@
   },
   "put_call": {
    "available": true,
-   "date": "2026-12-30",
-   "total_pc": 0.98,
-   "equity_pc": 0.63,
-   "index_pc": 1.08,
+   "date": "2026-12-31",
+   "total_pc": 0.95,
+   "equity_pc": 0.55,
+   "index_pc": 1.15,
    "spx_pc": null,
-   "vix_pc": 0.41,
-   "etp_pc": 1.31,
-   "total_pc_5d": 0.798,
-   "equity_pc_5d": 0.564,
-   "total_pc_20d": 0.865,
+   "vix_pc": 0.52,
+   "etp_pc": 1.04,
+   "total_pc_5d": 0.844,
+   "equity_pc_5d": 0.568,
+   "total_pc_20d": 0.872,
    "equity_pc_20d": 0.589,
-   "equity_pc_percentile": 68.0,
+   "equity_pc_percentile": 19.0,
    "equity_read": "中性 (0.55-0.70)",
    "total_read": "偏避險 (0.9-1.1)",
    "history": [
@@ -9042,30 +9042,33 @@
      "vix_pc": 0.41,
      "total_call_vol": 7574534,
      "total_put_vol": 7387209
+    },
+    {
+     "date": "2026-12-31",
+     "total_pc": 0.95,
+     "index_pc": 1.15,
+     "equity_pc": 0.55,
+     "etp_pc": 1.04,
+     "spx_pc": null,
+     "vix_pc": 0.52,
+     "total_call_vol": 7880224,
+     "total_put_vol": 7501186
     }
    ]
   },
   "flows": {
    "available": true,
    "latest": {
-    "date": "2026-12-30",
-    "soxl_dollar_vol_m": 5710.2,
-    "soxs_dollar_vol_m": 2804.3,
-    "ratio": 2.04,
-    "soxl_close": 35.42,
-    "soxs_close": 39.85
+    "date": "2026-12-31",
+    "soxl_dollar_vol_m": 5589.4,
+    "soxs_dollar_vol_m": 2973.4,
+    "ratio": 1.88,
+    "soxl_close": 33.7,
+    "soxs_close": 41.85
    },
-   "ratio_avg20": 2.05,
+   "ratio_avg20": 2.03,
    "read": "多空資金均衡",
    "history": [
-    {
-     "date": "2026-07-13",
-     "soxl_dollar_vol_m": 8712.8,
-     "soxs_dollar_vol_m": 2852.2,
-     "ratio": 3.05,
-     "soxl_close": 165.37,
-     "soxs_close": 46.5
-    },
     {
      "date": "2026-07-14",
      "soxl_dollar_vol_m": 8703.9,
@@ -10017,6 +10020,14 @@
      "ratio": 2.04,
      "soxl_close": 35.42,
      "soxs_close": 39.85
+    },
+    {
+     "date": "2026-12-31",
+     "soxl_dollar_vol_m": 5589.4,
+     "soxs_dollar_vol_m": 2973.4,
+     "ratio": 1.88,
+     "soxl_close": 33.7,
+     "soxs_close": 41.85
     }
    ]
   },
@@ -10027,21 +10038,21 @@
      "symbol": "HYG",
      "label": "HYG 高收益債 (風險偏好)",
      "available": true,
-     "date": "2026-12-30",
-     "last": 76.08,
-     "chg_5d_pct": -0.05,
-     "chg_20d_pct": -0.21,
-     "percentile_1y": 2.0
+     "date": "2026-12-31",
+     "last": 75.58,
+     "chg_5d_pct": -0.81,
+     "chg_20d_pct": -0.98,
+     "percentile_1y": 0.0
     },
     {
      "symbol": "TLT",
      "label": "TLT 20年期美債 (避險)",
      "available": true,
-     "date": "2026-12-30",
-     "last": 79.17,
-     "chg_5d_pct": -0.89,
-     "chg_20d_pct": -0.89,
-     "percentile_1y": 6.0
+     "date": "2026-12-31",
+     "last": 77.79,
+     "chg_5d_pct": -2.63,
+     "chg_20d_pct": -2.52,
+     "percentile_1y": 3.0
     },
     {
      "symbol": "DX-Y.NYB",
@@ -10067,21 +10078,21 @@
      "symbol": "GC=F",
      "label": "黃金 (GLD ETF 代理)",
      "available": true,
-     "date": "2026-12-30",
-     "last": 322.23,
-     "chg_5d_pct": -2.26,
+     "date": "2026-12-31",
+     "last": 326.88,
+     "chg_5d_pct": -1.34,
      "chg_20d_pct": -2.54,
-     "percentile_1y": 0.0
+     "percentile_1y": 2.0
     },
     {
      "symbol": "BTC-USD",
      "label": "比特幣 (IBIT ETF 代理)",
      "available": true,
-     "date": "2026-12-30",
-     "last": 27.3,
-     "chg_5d_pct": 2.67,
-     "chg_20d_pct": -20.15,
-     "percentile_1y": 6.0
+     "date": "2026-12-31",
+     "last": 27.86,
+     "chg_5d_pct": 4.46,
+     "chg_20d_pct": -17.38,
+     "percentile_1y": 7.0
     },
     {
      "symbol": "^MOVE",
@@ -10089,11 +10100,11 @@
      "available": false
     }
    ],
-   "copper_gold_20d_pct": 9.28,
-   "hyg_minus_tlt_20d_pct": 0.68
+   "copper_gold_20d_pct": 9.29,
+   "hyg_minus_tlt_20d_pct": 1.54
   },
   "pulse": {
-   "score": 61.0,
+   "score": 62.0,
    "rating_zh": "貪婪 Greed",
    "parts": [
     {
@@ -10116,9 +10127,9 @@
     },
     {
      "label": "SKEW 尾部風險",
-     "score": 42.0,
+     "score": 44.0,
      "weight": 0.05,
-     "note": "SKEW 149，偏高 (135-150)"
+     "note": "SKEW 148，偏高 (135-150)"
     },
     {
      "label": "VVIX 波動率的波動",
@@ -10130,25 +10141,25 @@
      "label": "CBOE 個股 Put/Call (5日)",
      "score": 79.0,
      "weight": 0.15,
-     "note": "個股 P/C 5 日均 0.56（單日 0.63）→ 中性 (0.55-0.70)"
+     "note": "個股 P/C 5 日均 0.57（單日 0.55）→ 中性 (0.55-0.70)"
     },
     {
      "label": "信用 vs 避險 (HYG-TLT 20日)",
-     "score": 55.0,
+     "score": 62.0,
      "weight": 0.1,
-     "note": "HYG 相對 TLT 20 日 +0.68%"
+     "note": "HYG 相對 TLT 20 日 +1.54%"
     },
     {
      "label": "銅金比 (景氣溫度)",
      "score": 87.0,
      "weight": 0.05,
-     "note": "銅/金 20 日 +9.28%"
+     "note": "銅/金 20 日 +9.29%"
     },
     {
      "label": "SOXL/SOXS 資金流",
-     "score": 50.0,
+     "score": 46.0,
      "weight": 0.05,
-     "note": "SOXL vs SOXS 成交金額比 2.04（20 日均 2.05）→ 多空資金均衡"
+     "note": "SOXL vs SOXS 成交金額比 1.88（20 日均 2.03）→ 多空資金均衡"
     }
    ]
   }
@@ -10160,20 +10171,20 @@
     "name": "NVIDIA",
     "weight": 10.2,
     "subsector": "AI & GPU Compute",
-    "close": 136.67,
-    "ret_1d": -2.46,
-    "ret_5d": 1.29,
-    "ret_20d": -12.77,
-    "ret_60d": -42.79,
-    "drawdown_52w_pct": -43.8,
-    "rvol": 0.63,
-    "rsi14": 43.8,
+    "close": 134.85,
+    "ret_1d": -1.33,
+    "ret_5d": -4.23,
+    "ret_20d": -11.12,
+    "ret_60d": -43.63,
+    "drawdown_52w_pct": -44.6,
+    "rvol": 0.57,
+    "rsi14": 42.5,
     "above_sma20": true,
     "above_sma50": false,
     "above_sma200": false,
-    "dist_sma20_pct": 0.84,
-    "dist_sma50_pct": -15.95,
-    "dist_sma200_pct": -30.77,
+    "dist_sma20_pct": 0.13,
+    "dist_sma50_pct": -16.23,
+    "dist_sma200_pct": -31.62,
     "corr_soxl_20d": 0.88,
     "oversold": false
    },
@@ -10182,20 +10193,20 @@
     "name": "Broadcom",
     "weight": 9.8,
     "subsector": "AI ASIC & Networking",
-    "close": 393.69,
-    "ret_1d": -1.08,
-    "ret_5d": 1.22,
-    "ret_20d": 15.16,
-    "ret_60d": 8.6,
-    "drawdown_52w_pct": -20.5,
-    "rvol": 0.51,
-    "rsi14": 62.5,
+    "close": 386.85,
+    "ret_1d": -1.74,
+    "ret_5d": -3.2,
+    "ret_20d": 13.66,
+    "ret_60d": 2.94,
+    "drawdown_52w_pct": -21.8,
+    "rvol": 0.44,
+    "rsi14": 59.1,
     "above_sma20": true,
     "above_sma50": true,
     "above_sma200": true,
-    "dist_sma20_pct": 8.83,
-    "dist_sma50_pct": 15.16,
-    "dist_sma200_pct": 6.28,
+    "dist_sma20_pct": 6.25,
+    "dist_sma50_pct": 12.81,
+    "dist_sma200_pct": 4.34,
     "corr_soxl_20d": 0.78,
     "oversold": false
    },
@@ -10204,20 +10215,20 @@
     "name": "AMD",
     "weight": 8.4,
     "subsector": "AI & GPU Compute",
-    "close": 473.05,
-    "ret_1d": -0.82,
-    "ret_5d": -0.54,
-    "ret_20d": 2.02,
-    "ret_60d": -25.12,
-    "drawdown_52w_pct": -28.2,
-    "rvol": 0.57,
-    "rsi14": 50.3,
+    "close": 466.37,
+    "ret_1d": -1.41,
+    "ret_5d": -4.36,
+    "ret_20d": 1.88,
+    "ret_60d": -28.19,
+    "drawdown_52w_pct": -29.2,
+    "rvol": 0.71,
+    "rsi14": 48.9,
     "above_sma20": true,
     "above_sma50": false,
     "above_sma200": true,
-    "dist_sma20_pct": 2.9,
-    "dist_sma50_pct": -1.76,
-    "dist_sma200_pct": 2.32,
+    "dist_sma20_pct": 1.35,
+    "dist_sma50_pct": -2.88,
+    "dist_sma200_pct": 0.58,
     "corr_soxl_20d": 0.98,
     "oversold": false
    },
@@ -10226,20 +10237,20 @@
     "name": "Micron",
     "weight": 7.6,
     "subsector": "Memory & HBM",
-    "close": 698.22,
-    "ret_1d": -1.98,
-    "ret_5d": -9.78,
-    "ret_20d": -4.56,
-    "ret_60d": -34.38,
-    "drawdown_52w_pct": -44.4,
-    "rvol": 0.69,
-    "rsi14": 43.3,
+    "close": 680.03,
+    "ret_1d": -2.61,
+    "ret_5d": -11.8,
+    "ret_20d": -5.49,
+    "ret_60d": -34.96,
+    "drawdown_52w_pct": -45.8,
+    "rvol": 0.74,
+    "rsi14": 41.5,
     "above_sma20": false,
     "above_sma50": false,
     "above_sma200": false,
-    "dist_sma20_pct": -6.71,
-    "dist_sma50_pct": -8.74,
-    "dist_sma200_pct": -14.27,
+    "dist_sma20_pct": -8.9,
+    "dist_sma50_pct": -10.61,
+    "dist_sma200_pct": -16.62,
     "corr_soxl_20d": 0.84,
     "oversold": false
    },
@@ -10248,20 +10259,20 @@
     "name": "Qualcomm",
     "weight": 6.8,
     "subsector": "Mobile & RF",
-    "close": 160.38,
-    "ret_1d": -1.66,
-    "ret_5d": -0.87,
-    "ret_20d": -6.03,
-    "ret_60d": -11.29,
-    "drawdown_52w_pct": -38.3,
-    "rvol": 0.56,
-    "rsi14": 47.4,
+    "close": 158.28,
+    "ret_1d": -1.31,
+    "ret_5d": -3.6,
+    "ret_20d": -4.99,
+    "ret_60d": -12.57,
+    "drawdown_52w_pct": -39.1,
+    "rvol": 0.63,
+    "rsi14": 45.6,
     "above_sma20": false,
     "above_sma50": false,
     "above_sma200": false,
-    "dist_sma20_pct": -0.11,
-    "dist_sma50_pct": -3.73,
-    "dist_sma200_pct": -7.63,
+    "dist_sma20_pct": -1.16,
+    "dist_sma50_pct": -4.8,
+    "dist_sma200_pct": -8.91,
     "corr_soxl_20d": 0.93,
     "oversold": false
    },
@@ -10270,21 +10281,21 @@
     "name": "Texas Instruments",
     "weight": 6.5,
     "subsector": "Analog & Mixed Signal",
-    "close": 287.08,
-    "ret_1d": -1.69,
-    "ret_5d": -1.64,
-    "ret_20d": -2.68,
-    "ret_60d": -2.65,
-    "drawdown_52w_pct": -14.1,
-    "rvol": 0.6,
-    "rsi14": 50.2,
-    "above_sma20": true,
+    "close": 283.62,
+    "ret_1d": -1.21,
+    "ret_5d": -3.43,
+    "ret_20d": -0.43,
+    "ret_60d": -4.58,
+    "drawdown_52w_pct": -15.1,
+    "rvol": 0.55,
+    "rsi14": 48.5,
+    "above_sma20": false,
     "above_sma50": false,
     "above_sma200": true,
-    "dist_sma20_pct": 1.09,
-    "dist_sma50_pct": -0.69,
-    "dist_sma200_pct": 4.08,
-    "corr_soxl_20d": 0.93,
+    "dist_sma20_pct": -0.11,
+    "dist_sma50_pct": -1.93,
+    "dist_sma200_pct": 2.66,
+    "corr_soxl_20d": 0.94,
     "oversold": false
    },
    {
@@ -10292,20 +10303,20 @@
     "name": "Applied Materials",
     "weight": 6.1,
     "subsector": "Wafer Fab Equipment",
-    "close": 291.13,
-    "ret_1d": -2.32,
-    "ret_5d": -2.94,
-    "ret_20d": -15.75,
-    "ret_60d": -46.31,
-    "drawdown_52w_pct": -60.6,
-    "rvol": 0.73,
-    "rsi14": 40.4,
+    "close": 286.24,
+    "ret_1d": -1.68,
+    "ret_5d": -5.26,
+    "ret_20d": -13.58,
+    "ret_60d": -46.02,
+    "drawdown_52w_pct": -61.3,
+    "rvol": 0.8,
+    "rsi14": 39.2,
     "above_sma20": false,
     "above_sma50": false,
     "above_sma200": false,
-    "dist_sma20_pct": -6.32,
-    "dist_sma50_pct": -15.05,
-    "dist_sma200_pct": -34.16,
+    "dist_sma20_pct": -7.23,
+    "dist_sma50_pct": -15.89,
+    "dist_sma200_pct": -35.22,
     "corr_soxl_20d": 0.94,
     "oversold": false
    },
@@ -10314,20 +10325,20 @@
     "name": "Lam Research",
     "weight": 5.6,
     "subsector": "Wafer Fab Equipment",
-    "close": 175.84,
-    "ret_1d": -2.97,
-    "ret_5d": -2.35,
-    "ret_20d": -15.11,
-    "ret_60d": -49.15,
-    "drawdown_52w_pct": -59.9,
-    "rvol": 0.81,
-    "rsi14": 41.1,
+    "close": 172.29,
+    "ret_1d": -2.02,
+    "ret_5d": -4.96,
+    "ret_20d": -13.47,
+    "ret_60d": -48.4,
+    "drawdown_52w_pct": -60.7,
+    "rvol": 0.75,
+    "rsi14": 39.6,
     "above_sma20": false,
     "above_sma50": false,
     "above_sma200": false,
-    "dist_sma20_pct": -5.96,
-    "dist_sma50_pct": -15.16,
-    "dist_sma200_pct": -36.83,
+    "dist_sma20_pct": -7.19,
+    "dist_sma50_pct": -16.14,
+    "dist_sma200_pct": -38.04,
     "corr_soxl_20d": 0.95,
     "oversold": false
    },
@@ -10336,20 +10347,20 @@
     "name": "KLA",
     "weight": 5.2,
     "subsector": "Wafer Fab Equipment",
-    "close": 137.29,
-    "ret_1d": -1.53,
-    "ret_5d": -0.8,
-    "ret_20d": -10.07,
-    "ret_60d": -33.63,
-    "drawdown_52w_pct": -55.3,
-    "rvol": 0.52,
-    "rsi14": 45.2,
+    "close": 134.24,
+    "ret_1d": -2.22,
+    "ret_5d": -4.5,
+    "ret_20d": -8.66,
+    "ret_60d": -32.02,
+    "drawdown_52w_pct": -56.3,
+    "rvol": 0.65,
+    "rsi14": 43.2,
     "above_sma20": false,
     "above_sma50": false,
     "above_sma200": false,
-    "dist_sma20_pct": -3.48,
-    "dist_sma50_pct": -6.07,
-    "dist_sma200_pct": -24.29,
+    "dist_sma20_pct": -5.2,
+    "dist_sma50_pct": -7.81,
+    "dist_sma200_pct": -25.94,
     "corr_soxl_20d": 0.96,
     "oversold": false
    },
@@ -10358,20 +10369,20 @@
     "name": "Intel",
     "weight": 4.8,
     "subsector": "CPU & Foundry",
-    "close": 56.57,
-    "ret_1d": -1.62,
-    "ret_5d": -0.53,
-    "ret_20d": -9.55,
-    "ret_60d": -51.31,
-    "drawdown_52w_pct": -60.3,
-    "rvol": 0.65,
-    "rsi14": 45.7,
+    "close": 55.52,
+    "ret_1d": -1.86,
+    "ret_5d": -4.28,
+    "ret_20d": -8.23,
+    "ret_60d": -50.65,
+    "drawdown_52w_pct": -61.0,
+    "rvol": 0.68,
+    "rsi14": 44.0,
     "above_sma20": false,
     "above_sma50": false,
     "above_sma200": false,
-    "dist_sma20_pct": -0.44,
-    "dist_sma50_pct": -9.91,
-    "dist_sma200_pct": -36.43,
+    "dist_sma20_pct": -1.86,
+    "dist_sma50_pct": -10.55,
+    "dist_sma200_pct": -37.65,
     "corr_soxl_20d": 0.97,
     "oversold": false
    },
@@ -10380,21 +10391,21 @@
     "name": "Analog Devices",
     "weight": 4.6,
     "subsector": "Analog & Mixed Signal",
-    "close": 354.56,
+    "close": 350.52,
     "ret_1d": -1.14,
-    "ret_5d": -0.57,
-    "ret_20d": -3.96,
-    "ret_60d": -15.4,
-    "drawdown_52w_pct": -20.5,
-    "rvol": 0.48,
-    "rsi14": 48.6,
+    "ret_5d": -3.34,
+    "ret_20d": -0.36,
+    "ret_60d": -16.65,
+    "drawdown_52w_pct": -21.4,
+    "rvol": 0.56,
+    "rsi14": 47.1,
     "above_sma20": true,
     "above_sma50": false,
     "above_sma200": false,
-    "dist_sma20_pct": 1.32,
-    "dist_sma50_pct": -4.8,
-    "dist_sma200_pct": -6.71,
-    "corr_soxl_20d": 0.97,
+    "dist_sma20_pct": 0.18,
+    "dist_sma50_pct": -5.65,
+    "dist_sma200_pct": -7.82,
+    "corr_soxl_20d": 0.98,
     "oversold": false
    },
    {
@@ -10402,21 +10413,21 @@
     "name": "Marvell",
     "weight": 4.4,
     "subsector": "AI ASIC & Networking",
-    "close": 157.96,
-    "ret_1d": -1.04,
-    "ret_5d": -2.21,
-    "ret_20d": 2.79,
-    "ret_60d": -41.77,
-    "drawdown_52w_pct": -52.1,
-    "rvol": 0.62,
-    "rsi14": 47.9,
-    "above_sma20": true,
+    "close": 155.54,
+    "ret_1d": -1.53,
+    "ret_5d": -5.49,
+    "ret_20d": 1.05,
+    "ret_60d": -45.81,
+    "drawdown_52w_pct": -52.8,
+    "rvol": 0.6,
+    "rsi14": 46.4,
+    "above_sma20": false,
     "above_sma50": false,
     "above_sma200": false,
-    "dist_sma20_pct": 0.05,
-    "dist_sma50_pct": -5.55,
-    "dist_sma200_pct": -20.18,
-    "corr_soxl_20d": 0.95,
+    "dist_sma20_pct": -1.53,
+    "dist_sma50_pct": -6.04,
+    "dist_sma200_pct": -21.53,
+    "corr_soxl_20d": 0.96,
     "oversold": false
    },
    {
@@ -10424,20 +10435,20 @@
     "name": "NXP",
     "weight": 4.1,
     "subsector": "Auto & Industrial",
-    "close": 266.3,
-    "ret_1d": -1.06,
-    "ret_5d": 0.48,
-    "ret_20d": -1.47,
-    "ret_60d": 10.05,
-    "drawdown_52w_pct": -21.7,
-    "rvol": 0.5,
-    "rsi14": 52.9,
-    "above_sma20": true,
+    "close": 261.78,
+    "ret_1d": -1.7,
+    "ret_5d": -2.95,
+    "ret_20d": -0.66,
+    "ret_60d": 7.12,
+    "drawdown_52w_pct": -23.0,
+    "rvol": 0.47,
+    "rsi14": 50.2,
+    "above_sma20": false,
     "above_sma50": true,
     "above_sma200": true,
-    "dist_sma20_pct": 1.24,
-    "dist_sma50_pct": 3.59,
-    "dist_sma200_pct": 5.06,
+    "dist_sma20_pct": -0.45,
+    "dist_sma50_pct": 1.64,
+    "dist_sma200_pct": 3.14,
     "corr_soxl_20d": 0.92,
     "oversold": false
    },
@@ -10446,20 +10457,20 @@
     "name": "Monolithic Power",
     "weight": 3.8,
     "subsector": "Power Management",
-    "close": 1405.98,
-    "ret_1d": -1.41,
-    "ret_5d": -0.87,
-    "ret_20d": -1.39,
-    "ret_60d": -4.99,
-    "drawdown_52w_pct": -18.0,
-    "rvol": 0.57,
-    "rsi14": 51.6,
-    "above_sma20": true,
+    "close": 1383.47,
+    "ret_1d": -1.6,
+    "ret_5d": -4.56,
+    "ret_20d": 0.87,
+    "ret_60d": -6.12,
+    "drawdown_52w_pct": -19.3,
+    "rvol": 0.7,
+    "rsi14": 49.9,
+    "above_sma20": false,
     "above_sma50": true,
     "above_sma200": true,
-    "dist_sma20_pct": 0.69,
-    "dist_sma50_pct": 6.37,
-    "dist_sma200_pct": 3.24,
+    "dist_sma20_pct": -0.96,
+    "dist_sma50_pct": 4.45,
+    "dist_sma200_pct": 1.47,
     "corr_soxl_20d": 0.98,
     "oversold": false
    },
@@ -10468,20 +10479,20 @@
     "name": "ON Semi",
     "weight": 3.5,
     "subsector": "Auto & Industrial",
-    "close": 66.52,
-    "ret_1d": -1.52,
-    "ret_5d": -2.26,
-    "ret_20d": -8.15,
-    "ret_60d": -22.59,
-    "drawdown_52w_pct": -50.7,
-    "rvol": 0.73,
-    "rsi14": 48.1,
+    "close": 65.46,
+    "ret_1d": -1.59,
+    "ret_5d": -5.57,
+    "ret_20d": -6.16,
+    "ret_60d": -24.16,
+    "drawdown_52w_pct": -51.5,
+    "rvol": 0.69,
+    "rsi14": 46.3,
     "above_sma20": false,
     "above_sma50": false,
     "above_sma200": false,
-    "dist_sma20_pct": -0.22,
-    "dist_sma50_pct": -3.06,
-    "dist_sma200_pct": -19.91,
+    "dist_sma20_pct": -1.49,
+    "dist_sma50_pct": -4.33,
+    "dist_sma200_pct": -21.2,
     "corr_soxl_20d": 0.98,
     "oversold": false
    },
@@ -10490,20 +10501,20 @@
     "name": "Teradyne",
     "weight": 3.2,
     "subsector": "Semi Test & Robotics",
-    "close": 217.18,
-    "ret_1d": -1.42,
-    "ret_5d": -3.01,
-    "ret_20d": -12.66,
-    "ret_60d": -51.14,
-    "drawdown_52w_pct": -55.5,
-    "rvol": 0.66,
-    "rsi14": 43.1,
+    "close": 215.25,
+    "ret_1d": -0.89,
+    "ret_5d": -4.92,
+    "ret_20d": -10.68,
+    "ret_60d": -49.98,
+    "drawdown_52w_pct": -55.9,
+    "rvol": 0.69,
+    "rsi14": 42.5,
     "above_sma20": false,
     "above_sma50": false,
     "above_sma200": false,
-    "dist_sma20_pct": -5.52,
-    "dist_sma50_pct": -12.41,
-    "dist_sma200_pct": -35.91,
+    "dist_sma20_pct": -5.83,
+    "dist_sma50_pct": -12.33,
+    "dist_sma200_pct": -36.4,
     "corr_soxl_20d": 0.94,
     "oversold": false
    }
@@ -10513,104 +10524,104 @@
     "subsector": "AI & GPU Compute",
     "weight": 18.6,
     "count": 2,
-    "ret_1d": -1.72,
-    "ret_5d": 0.46,
-    "ret_20d": -6.09,
-    "avg_rsi": 46.7
+    "ret_1d": -1.37,
+    "ret_5d": -4.29,
+    "ret_20d": -5.25,
+    "avg_rsi": 45.4
    },
    {
     "subsector": "Wafer Fab Equipment",
     "weight": 16.9,
     "count": 3,
-    "ret_1d": -2.29,
-    "ret_5d": -2.09,
-    "ret_20d": -13.79,
-    "avg_rsi": 42.1
+    "ret_1d": -1.96,
+    "ret_5d": -4.93,
+    "ret_20d": -12.03,
+    "avg_rsi": 40.6
    },
    {
     "subsector": "AI ASIC & Networking",
     "weight": 14.2,
     "count": 2,
-    "ret_1d": -1.07,
-    "ret_5d": 0.16,
-    "ret_20d": 11.33,
-    "avg_rsi": 58.0
+    "ret_1d": -1.67,
+    "ret_5d": -3.91,
+    "ret_20d": 9.75,
+    "avg_rsi": 55.2
    },
    {
     "subsector": "Analog & Mixed Signal",
     "weight": 11.1,
     "count": 2,
-    "ret_1d": -1.46,
-    "ret_5d": -1.2,
-    "ret_20d": -3.21,
-    "avg_rsi": 49.6
+    "ret_1d": -1.18,
+    "ret_5d": -3.39,
+    "ret_20d": -0.4,
+    "avg_rsi": 47.9
    },
    {
     "subsector": "Memory & HBM",
     "weight": 7.6,
     "count": 1,
-    "ret_1d": -1.98,
-    "ret_5d": -9.78,
-    "ret_20d": -4.56,
-    "avg_rsi": 43.3
+    "ret_1d": -2.61,
+    "ret_5d": -11.8,
+    "ret_20d": -5.49,
+    "avg_rsi": 41.5
    },
    {
     "subsector": "Auto & Industrial",
     "weight": 7.6,
     "count": 2,
-    "ret_1d": -1.27,
-    "ret_5d": -0.78,
-    "ret_20d": -4.55,
-    "avg_rsi": 50.7
+    "ret_1d": -1.65,
+    "ret_5d": -4.16,
+    "ret_20d": -3.19,
+    "avg_rsi": 48.4
    },
    {
     "subsector": "Mobile & RF",
     "weight": 6.8,
     "count": 1,
-    "ret_1d": -1.66,
-    "ret_5d": -0.87,
-    "ret_20d": -6.03,
-    "avg_rsi": 47.4
+    "ret_1d": -1.31,
+    "ret_5d": -3.6,
+    "ret_20d": -4.99,
+    "avg_rsi": 45.6
    },
    {
     "subsector": "CPU & Foundry",
     "weight": 4.8,
     "count": 1,
-    "ret_1d": -1.62,
-    "ret_5d": -0.53,
-    "ret_20d": -9.55,
-    "avg_rsi": 45.7
+    "ret_1d": -1.86,
+    "ret_5d": -4.28,
+    "ret_20d": -8.23,
+    "avg_rsi": 44.0
    },
    {
     "subsector": "Power Management",
     "weight": 3.8,
     "count": 1,
-    "ret_1d": -1.41,
-    "ret_5d": -0.87,
-    "ret_20d": -1.39,
-    "avg_rsi": 51.6
+    "ret_1d": -1.6,
+    "ret_5d": -4.56,
+    "ret_20d": 0.87,
+    "avg_rsi": 49.9
    },
    {
     "subsector": "Semi Test & Robotics",
     "weight": 3.2,
     "count": 1,
-    "ret_1d": -1.42,
-    "ret_5d": -3.01,
-    "ret_20d": -12.66,
-    "avg_rsi": 43.1
+    "ret_1d": -0.89,
+    "ret_5d": -4.92,
+    "ret_20d": -10.68,
+    "avg_rsi": 42.5
    }
   ],
   "failed": [],
-  "breadth_above_sma20_pct": 50.0,
+  "breadth_above_sma20_pct": 25.0,
   "breadth_above_sma50_pct": 18.8,
   "breadth_above_sma200_pct": 31.2,
   "breadth_oversold_pct": 0.0,
   "breadth_pos_1d_pct": 0.0,
-  "breadth_pos_5d_pct": 18.8,
-  "weighted_ret_1d": -1.65,
-  "weighted_ret_5d": -1.47,
-  "weighted_ret_20d": -4.47,
-  "avg_rsi14": 47.6
+  "breadth_pos_5d_pct": 0.0,
+  "weighted_ret_1d": -1.63,
+  "weighted_ret_5d": -4.82,
+  "weighted_ret_20d": -3.56,
+  "avg_rsi14": 45.9
  },
  "macro": {
   "latest_date": "2026-12-30",
@@ -13875,15 +13886,15 @@
  },
  "early_warning": {
   "today": {
-   "date": "2026-12-30",
-   "score": 3.4,
-   "raw": 1.8,
+   "date": "2026-12-31",
+   "score": 6.5,
+   "raw": 3.7,
    "zone": "低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆",
    "n_active": 0,
    "above_200": false
   },
   "calibration": {
-   "ref_days": 988,
+   "ref_days": 989,
    "p50": 16.0,
    "p80": 25.0,
    "p90": 30.4,
@@ -13894,17 +13905,41 @@
     "key": "skew_high",
     "label": "SKEW >140 (機構搶買尾部避險)",
     "family": "C 波動",
-    "value": 0.37,
+    "value": 0.33,
     "weight": 3,
-    "points": 1.1
+    "points": 1.0
+   },
+   {
+    "key": "yield_shock",
+    "label": "10Y 殖利率 20 日急升 >20bps 且 >4.5%",
+    "family": "D 宏觀",
+    "value": 0.13,
+    "weight": 5,
+    "points": 0.7
    },
    {
     "key": "pc_complacent",
     "label": "個股 Put/Call 5 日均 <0.60 (自滿)",
     "family": "E 情緒",
-    "value": 0.24,
+    "value": 0.21,
     "weight": 3,
-    "points": 0.7
+    "points": 0.6
+   },
+   {
+    "key": "credit_divergence",
+    "label": "高收益債 HYG 10 日下跌而 SPY 未跌 (信用先行)",
+    "family": "D 宏觀",
+    "value": 0.1,
+    "weight": 5,
+    "points": 0.5
+   },
+   {
+    "key": "fg_crack",
+    "label": "Fear & Greed 5 日內從 ≥50 急跌 >12 分 (情緒裂縫)",
+    "family": "E 情緒",
+    "value": 0.19,
+    "weight": 2,
+    "points": 0.4
    },
    {
     "key": "ext200",
@@ -13987,22 +14022,6 @@
     "points": 0.0
    },
    {
-    "key": "vix_term",
-    "label": "VIX 期限結構走平/倒掛 (VIX/VIX3M 0.88→1.00)",
-    "family": "C 波動",
-    "value": 0.0,
-    "weight": 6,
-    "points": 0.0
-   },
-   {
-    "key": "vix_awaken",
-    "label": "VIX 從低檔 (≤18) 5 日急升 >25%",
-    "family": "C 波動",
-    "value": 0.0,
-    "weight": 5,
-    "points": 0.0
-   },
-   {
     "key": "vvix_high",
     "label": "VVIX >95 (波動率的波動升溫)",
     "family": "C 波動",
@@ -14011,40 +14030,8 @@
     "points": 0.0
    },
    {
-    "key": "vix9d_inverted",
-    "label": "VIX9D > VIX (近期事件恐慌)",
-    "family": "C 波動",
-    "value": 0.0,
-    "weight": 3,
-    "points": 0.0
-   },
-   {
-    "key": "yield_shock",
-    "label": "10Y 殖利率 20 日急升 >20bps 且 >4.5%",
-    "family": "D 宏觀",
-    "value": 0.0,
-    "weight": 5,
-    "points": 0.0
-   },
-   {
-    "key": "credit_divergence",
-    "label": "高收益債 HYG 10 日下跌而 SPY 未跌 (信用先行)",
-    "family": "D 宏觀",
-    "value": 0.0,
-    "weight": 5,
-    "points": 0.0
-   },
-   {
     "key": "fg_extreme_greed",
     "label": "CNN Fear & Greed >60 (貪婪/極度貪婪)",
-    "family": "E 情緒",
-    "value": 0.0,
-    "weight": 2,
-    "points": 0.0
-   },
-   {
-    "key": "fg_crack",
-    "label": "Fear & Greed 5 日內從 ≥50 急跌 >12 分 (情緒裂縫)",
     "family": "E 情緒",
     "value": 0.0,
     "weight": 2,
@@ -14061,45 +14048,39 @@
   ],
   "chart": [
    {
-    "date": "2026-06-26",
-    "close": 215.6,
-    "score": 78.7,
-    "raw": 24.3
-   },
-   {
     "date": "2026-06-29",
     "close": 236.52,
-    "score": 58.3,
+    "score": 58.2,
     "raw": 17.5
    },
    {
     "date": "2026-06-30",
     "close": 266.71,
-    "score": 37.9,
+    "score": 37.8,
     "raw": 12.5
    },
    {
     "date": "2026-07-01",
     "close": 217.55,
-    "score": 29.7,
+    "score": 29.6,
     "raw": 10.6
    },
    {
     "date": "2026-07-02",
     "close": 181.47,
-    "score": 49.5,
+    "score": 49.4,
     "raw": 15.7
    },
    {
     "date": "2026-07-06",
     "close": 194.65,
-    "score": 48.5,
+    "score": 48.4,
     "raw": 15.4
    },
    {
     "date": "2026-07-07",
     "close": 165.28,
-    "score": 49.7,
+    "score": 49.6,
     "raw": 15.8
    },
    {
@@ -14111,13 +14092,13 @@
    {
     "date": "2026-07-09",
     "close": 192.45,
-    "score": 49.5,
+    "score": 49.4,
     "raw": 15.7
    },
    {
     "date": "2026-07-10",
     "close": 192.26,
-    "score": 48.5,
+    "score": 48.4,
     "raw": 15.4
    },
    {
@@ -14129,31 +14110,31 @@
    {
     "date": "2026-07-14",
     "close": 176.66,
-    "score": 54.6,
+    "score": 54.5,
     "raw": 16.8
    },
    {
     "date": "2026-07-15",
     "close": 165.55,
-    "score": 58.3,
+    "score": 58.2,
     "raw": 17.5
    },
    {
     "date": "2026-07-16",
     "close": 142.48,
-    "score": 57.7,
+    "score": 57.6,
     "raw": 17.4
    },
    {
     "date": "2026-07-17",
     "close": 135.47,
-    "score": 58.3,
+    "score": 58.2,
     "raw": 17.5
    },
    {
     "date": "2026-07-20",
     "close": 136.81,
-    "score": 66.6,
+    "score": 66.5,
     "raw": 20.0
    },
    {
@@ -14177,7 +14158,7 @@
    {
     "date": "2026-07-24",
     "close": 136.81,
-    "score": 58.3,
+    "score": 58.2,
     "raw": 17.5
    },
    {
@@ -14219,19 +14200,19 @@
    {
     "date": "2026-08-04",
     "close": 139.9,
-    "score": 47.4,
+    "score": 47.3,
     "raw": 15.1
    },
    {
     "date": "2026-08-05",
     "close": 132.07,
-    "score": 39.5,
+    "score": 39.4,
     "raw": 13.0
    },
    {
     "date": "2026-08-06",
     "close": 132.33,
-    "score": 29.7,
+    "score": 29.6,
     "raw": 10.6
    },
    {
@@ -14261,19 +14242,19 @@
    {
     "date": "2026-08-13",
     "close": 145.36,
-    "score": 38.9,
+    "score": 38.8,
     "raw": 12.8
    },
    {
     "date": "2026-08-14",
     "close": 144.95,
-    "score": 30.3,
+    "score": 30.2,
     "raw": 10.8
    },
    {
     "date": "2026-08-17",
     "close": 151.53,
-    "score": 40.0,
+    "score": 39.9,
     "raw": 13.1
    },
    {
@@ -14291,7 +14272,7 @@
    {
     "date": "2026-08-20",
     "close": 122.21,
-    "score": 38.7,
+    "score": 38.6,
     "raw": 12.7
    },
    {
@@ -14381,7 +14362,7 @@
    {
     "date": "2026-09-11",
     "close": 121.82,
-    "score": 30.3,
+    "score": 30.2,
     "raw": 10.8
    },
    {
@@ -14435,19 +14416,19 @@
    {
     "date": "2026-09-24",
     "close": 146.33,
-    "score": 48.5,
+    "score": 48.4,
     "raw": 15.4
    },
    {
     "date": "2026-09-25",
     "close": 151.45,
-    "score": 49.5,
+    "score": 49.4,
     "raw": 15.7
    },
    {
     "date": "2026-09-28",
     "close": 142.29,
-    "score": 48.5,
+    "score": 48.4,
     "raw": 15.4
    },
    {
@@ -14459,25 +14440,25 @@
    {
     "date": "2026-09-30",
     "close": 147.86,
-    "score": 65.8,
+    "score": 65.7,
     "raw": 19.7
    },
    {
     "date": "2026-10-01",
     "close": 153.69,
-    "score": 78.2,
+    "score": 78.3,
     "raw": 24.2
    },
    {
     "date": "2026-10-02",
     "close": 163.71,
-    "score": 86.7,
+    "score": 86.8,
     "raw": 28.7
    },
    {
     "date": "2026-10-05",
     "close": 164.27,
-    "score": 79.1,
+    "score": 79.2,
     "raw": 24.4
    },
    {
@@ -14507,7 +14488,7 @@
    {
     "date": "2026-10-12",
     "close": 128.4,
-    "score": 66.8,
+    "score": 66.7,
     "raw": 20.1
    },
    {
@@ -14531,7 +14512,7 @@
    {
     "date": "2026-10-16",
     "close": 93.67,
-    "score": 71.6,
+    "score": 71.5,
     "raw": 21.4
    },
    {
@@ -14555,7 +14536,7 @@
    {
     "date": "2026-10-22",
     "close": 82.11,
-    "score": 47.5,
+    "score": 47.4,
     "raw": 15.2
    },
    {
@@ -14567,13 +14548,13 @@
    {
     "date": "2026-10-26",
     "close": 90.5,
-    "score": 37.9,
+    "score": 37.8,
     "raw": 12.5
    },
    {
     "date": "2026-10-27",
     "close": 101.08,
-    "score": 29.7,
+    "score": 29.6,
     "raw": 10.7
    },
    {
@@ -14597,19 +14578,19 @@
    {
     "date": "2026-11-02",
     "close": 68.17,
-    "score": 64.5,
+    "score": 64.4,
     "raw": 19.2
    },
    {
     "date": "2026-11-03",
     "close": 73.12,
-    "score": 63.8,
+    "score": 63.7,
     "raw": 18.9
    },
    {
     "date": "2026-11-04",
     "close": 66.68,
-    "score": 21.8,
+    "score": 21.7,
     "raw": 8.6
    },
    {
@@ -14621,7 +14602,7 @@
    {
     "date": "2026-11-06",
     "close": 45.97,
-    "score": 71.3,
+    "score": 71.2,
     "raw": 21.3
    },
    {
@@ -14633,13 +14614,13 @@
    {
     "date": "2026-11-10",
     "close": 56.06,
-    "score": 39.2,
+    "score": 39.1,
     "raw": 12.9
    },
    {
     "date": "2026-11-11",
     "close": 66.03,
-    "score": 31.5,
+    "score": 31.4,
     "raw": 11.1
    },
    {
@@ -14657,13 +14638,13 @@
    {
     "date": "2026-11-16",
     "close": 48.76,
-    "score": 63.8,
+    "score": 63.7,
     "raw": 18.9
    },
    {
     "date": "2026-11-17",
     "close": 49.07,
-    "score": 67.5,
+    "score": 67.4,
     "raw": 20.3
    },
    {
@@ -14675,7 +14656,7 @@
    {
     "date": "2026-11-19",
     "close": 45.3,
-    "score": 64.8,
+    "score": 64.7,
     "raw": 19.3
    },
    {
@@ -14687,37 +14668,37 @@
    {
     "date": "2026-11-23",
     "close": 43.21,
-    "score": 66.4,
+    "score": 66.3,
     "raw": 19.9
    },
    {
     "date": "2026-11-24",
     "close": 32.6,
-    "score": 63.5,
+    "score": 63.4,
     "raw": 18.8
    },
    {
     "date": "2026-11-25",
     "close": 32.02,
-    "score": 66.4,
+    "score": 66.3,
     "raw": 19.9
    },
    {
     "date": "2026-11-27",
     "close": 36.57,
-    "score": 57.7,
+    "score": 57.6,
     "raw": 17.4
    },
    {
     "date": "2026-11-30",
     "close": 39.6,
-    "score": 49.9,
+    "score": 49.8,
     "raw": 15.9
    },
    {
     "date": "2026-12-01",
     "close": 45.67,
-    "score": 38.2,
+    "score": 38.1,
     "raw": 12.6
    },
    {
@@ -14753,13 +14734,13 @@
    {
     "date": "2026-12-09",
     "close": 36.05,
-    "score": 31.3,
+    "score": 31.2,
     "raw": 11.0
    },
    {
     "date": "2026-12-10",
     "close": 30.56,
-    "score": 56.5,
+    "score": 56.4,
     "raw": 17.2
    },
    {
@@ -14771,13 +14752,13 @@
    {
     "date": "2026-12-14",
     "close": 30.71,
-    "score": 31.3,
+    "score": 31.2,
     "raw": 11.0
    },
    {
     "date": "2026-12-15",
     "close": 30.14,
-    "score": 29.7,
+    "score": 29.6,
     "raw": 10.6
    },
    {
@@ -14789,7 +14770,7 @@
    {
     "date": "2026-12-17",
     "close": 45.1,
-    "score": 20.9,
+    "score": 20.8,
     "raw": 8.4
    },
    {
@@ -14839,6 +14820,12 @@
     "close": 35.42,
     "score": 3.4,
     "raw": 1.8
+   },
+   {
+    "date": "2026-12-31",
+    "close": 33.7,
+    "score": 6.5,
+    "raw": 3.7
    }
   ],
   "event_study": {
@@ -14848,7 +14835,7 @@
    "drop_pct": -20.0,
    "horizon_days": 5,
    "threshold": 80.0,
-   "n_days": 1043,
+   "n_days": 1044,
    "n_event_days": 111,
    "n_episodes": 22,
    "episodes_per_year": 5.3,
@@ -15012,7 +14999,7 @@
      "regime": "下跌延續型 (價在 200MA 下)",
      "top_type": false,
      "score_t": 7.0,
-     "score_max_prev5": 63.5,
+     "score_max_prev5": 63.4,
      "flagged": false,
      "top_signals": [
       [
@@ -15035,7 +15022,7 @@
      "fwd_min_pct": -20.8,
      "regime": "下跌延續型 (價在 200MA 下)",
      "top_type": false,
-     "score_t": 38.7,
+     "score_t": 38.6,
      "score_max_prev5": 41.3,
      "flagged": false,
      "top_signals": [
@@ -15091,7 +15078,7 @@
      "fwd_min_pct": -20.3,
      "regime": "下跌延續型 (價在 200MA 下)",
      "top_type": false,
-     "score_t": 12.9,
+     "score_t": 12.8,
      "score_max_prev5": 14.8,
      "flagged": false,
      "top_signals": [
@@ -15120,7 +15107,7 @@
      "regime": "下跌延續型 (價在 200MA 下)",
      "top_type": false,
      "score_t": 19.5,
-     "score_max_prev5": 55.2,
+     "score_max_prev5": 55.1,
      "flagged": false,
      "top_signals": [
       [
@@ -15260,7 +15247,7 @@
      "regime": "頂部型 (價在 200MA 上)",
      "top_type": true,
      "score_t": 42.5,
-     "score_max_prev5": 58.8,
+     "score_max_prev5": 58.7,
      "flagged": false,
      "top_signals": [
       [
@@ -15287,8 +15274,8 @@
      "fwd_min_pct": -23.4,
      "regime": "頂部型 (價在 200MA 上)",
      "top_type": true,
-     "score_t": 57.7,
-     "score_max_prev5": 57.7,
+     "score_t": 57.6,
+     "score_max_prev5": 57.6,
      "flagged": false,
      "top_signals": [
       [
@@ -15399,8 +15386,8 @@
      "fwd_min_pct": -26.6,
      "regime": "頂部型 (價在 200MA 上)",
      "top_type": true,
-     "score_t": 40.0,
-     "score_max_prev5": 40.0,
+     "score_t": 39.9,
+     "score_max_prev5": 39.9,
      "flagged": false,
      "top_signals": [
       [
@@ -15427,8 +15414,8 @@
      "fwd_min_pct": -21.8,
      "regime": "頂部型 (價在 200MA 上)",
      "top_type": true,
-     "score_t": 79.1,
-     "score_max_prev5": 86.7,
+     "score_t": 79.2,
+     "score_max_prev5": 86.8,
      "flagged": true,
      "top_signals": [
       [
@@ -15511,13 +15498,13 @@
   },
   "analogs": {
    "current": {
-    "ret_5d": -7.16,
-    "ret_10d": 17.52,
-    "rsi14": 42.58,
-    "dist200": -70.67,
-    "dd52": -88.22,
-    "vix": 16.82,
-    "fg": 47.2
+    "ret_5d": -15.86,
+    "ret_10d": -6.28,
+    "rsi14": 41.19,
+    "dist200": -72.07,
+    "dd52": -88.8,
+    "vix": null,
+    "fg": 40.8
    },
    "conditions": [
     {
@@ -15963,7 +15950,7 @@
     },
     {
      "condition": "全部交易日 (基準)",
-     "n_days": 983,
+     "n_days": 984,
      "n_episodes": null,
      "active_today": true,
      "horizons": {
@@ -15982,35 +15969,35 @@
        "p25": -9.2,
        "p75": 17.3,
        "pct_positive": 57.0,
-       "pct_up10": 37.0,
-       "pct_down10": 23.0,
+       "pct_up10": 36.0,
+       "pct_down10": 24.0,
        "worst": -59.9,
        "best": 110.0
       },
       "20d": {
-       "median": 5.5,
+       "median": 5.4,
        "p25": -12.8,
        "p75": 26.1,
        "pct_positive": 57.0,
        "pct_up10": 42.0,
-       "pct_down10": 28.0,
+       "pct_down10": 29.0,
        "worst": -65.5,
        "best": 169.7
       },
       "60d": {
-       "median": 16.3,
-       "p25": -20.8,
+       "median": 15.8,
+       "p25": -20.9,
        "p75": 54.4,
        "pct_positive": 60.0,
        "pct_up10": 54.0,
        "pct_down10": 34.0,
-       "worst": -78.8,
+       "worst": -79.5,
        "best": 521.9
       }
      }
     }
    ],
-   "sample_range": "2022-11-02 ~ 2026-10-05"
+   "sample_range": "2022-11-02 ~ 2026-10-06"
   },
   "peak_checklist": {
    "peak_date": "2026-11-18",
@@ -16030,15 +16017,15 @@
     "2026-11-27"
    ],
    "scores": [
-    63.8,
-    67.5,
+    63.7,
+    67.4,
     76.0,
-    64.8,
+    64.7,
     70.0,
-    66.4,
-    63.5,
-    66.4,
-    57.7
+    66.3,
+    63.4,
+    66.3,
+    57.6
    ],
    "raw_scores": [
     18.9,
@@ -16526,11 +16513,6 @@
   },
   "score_history_90d": [
    {
-    "date": "2026-08-24",
-    "score": 1.9,
-    "raw": 0.7
-   },
-   {
     "date": "2026-08-25",
     "score": 1.3,
     "raw": 0.4
@@ -16592,7 +16574,7 @@
    },
    {
     "date": "2026-09-11",
-    "score": 30.3,
+    "score": 30.2,
     "raw": 10.8
    },
    {
@@ -16637,17 +16619,17 @@
    },
    {
     "date": "2026-09-24",
-    "score": 48.5,
+    "score": 48.4,
     "raw": 15.4
    },
    {
     "date": "2026-09-25",
-    "score": 49.5,
+    "score": 49.4,
     "raw": 15.7
    },
    {
     "date": "2026-09-28",
-    "score": 48.5,
+    "score": 48.4,
     "raw": 15.4
    },
    {
@@ -16657,22 +16639,22 @@
    },
    {
     "date": "2026-09-30",
-    "score": 65.8,
+    "score": 65.7,
     "raw": 19.7
    },
    {
     "date": "2026-10-01",
-    "score": 78.2,
+    "score": 78.3,
     "raw": 24.2
    },
    {
     "date": "2026-10-02",
-    "score": 86.7,
+    "score": 86.8,
     "raw": 28.7
    },
    {
     "date": "2026-10-05",
-    "score": 79.1,
+    "score": 79.2,
     "raw": 24.4
    },
    {
@@ -16697,7 +16679,7 @@
    },
    {
     "date": "2026-10-12",
-    "score": 66.8,
+    "score": 66.7,
     "raw": 20.1
    },
    {
@@ -16717,7 +16699,7 @@
    },
    {
     "date": "2026-10-16",
-    "score": 71.6,
+    "score": 71.5,
     "raw": 21.4
    },
    {
@@ -16737,7 +16719,7 @@
    },
    {
     "date": "2026-10-22",
-    "score": 47.5,
+    "score": 47.4,
     "raw": 15.2
    },
    {
@@ -16747,12 +16729,12 @@
    },
    {
     "date": "2026-10-26",
-    "score": 37.9,
+    "score": 37.8,
     "raw": 12.5
    },
    {
     "date": "2026-10-27",
-    "score": 29.7,
+    "score": 29.6,
     "raw": 10.7
    },
    {
@@ -16772,17 +16754,17 @@
    },
    {
     "date": "2026-11-02",
-    "score": 64.5,
+    "score": 64.4,
     "raw": 19.2
    },
    {
     "date": "2026-11-03",
-    "score": 63.8,
+    "score": 63.7,
     "raw": 18.9
    },
    {
     "date": "2026-11-04",
-    "score": 21.8,
+    "score": 21.7,
     "raw": 8.6
    },
    {
@@ -16792,7 +16774,7 @@
    },
    {
     "date": "2026-11-06",
-    "score": 71.3,
+    "score": 71.2,
     "raw": 21.3
    },
    {
@@ -16802,12 +16784,12 @@
    },
    {
     "date": "2026-11-10",
-    "score": 39.2,
+    "score": 39.1,
     "raw": 12.9
    },
    {
     "date": "2026-11-11",
-    "score": 31.5,
+    "score": 31.4,
     "raw": 11.1
    },
    {
@@ -16822,12 +16804,12 @@
    },
    {
     "date": "2026-11-16",
-    "score": 63.8,
+    "score": 63.7,
     "raw": 18.9
    },
    {
     "date": "2026-11-17",
-    "score": 67.5,
+    "score": 67.4,
     "raw": 20.3
    },
    {
@@ -16837,7 +16819,7 @@
    },
    {
     "date": "2026-11-19",
-    "score": 64.8,
+    "score": 64.7,
     "raw": 19.3
    },
    {
@@ -16847,32 +16829,32 @@
    },
    {
     "date": "2026-11-23",
-    "score": 66.4,
+    "score": 66.3,
     "raw": 19.9
    },
    {
     "date": "2026-11-24",
-    "score": 63.5,
+    "score": 63.4,
     "raw": 18.8
    },
    {
     "date": "2026-11-25",
-    "score": 66.4,
+    "score": 66.3,
     "raw": 19.9
    },
    {
     "date": "2026-11-27",
-    "score": 57.7,
+    "score": 57.6,
     "raw": 17.4
    },
    {
     "date": "2026-11-30",
-    "score": 49.9,
+    "score": 49.8,
     "raw": 15.9
    },
    {
     "date": "2026-12-01",
-    "score": 38.2,
+    "score": 38.1,
     "raw": 12.6
    },
    {
@@ -16902,12 +16884,12 @@
    },
    {
     "date": "2026-12-09",
-    "score": 31.3,
+    "score": 31.2,
     "raw": 11.0
    },
    {
     "date": "2026-12-10",
-    "score": 56.5,
+    "score": 56.4,
     "raw": 17.2
    },
    {
@@ -16917,12 +16899,12 @@
    },
    {
     "date": "2026-12-14",
-    "score": 31.3,
+    "score": 31.2,
     "raw": 11.0
    },
    {
     "date": "2026-12-15",
-    "score": 29.7,
+    "score": 29.6,
     "raw": 10.6
    },
    {
@@ -16932,7 +16914,7 @@
    },
    {
     "date": "2026-12-17",
-    "score": 20.9,
+    "score": 20.8,
     "raw": 8.4
    },
    {
@@ -16974,18 +16956,23 @@
     "date": "2026-12-30",
     "score": 3.4,
     "raw": 1.8
+   },
+   {
+    "date": "2026-12-31",
+    "score": 6.5,
+    "raw": 3.7
    }
   ]
  },
  "news": {
-  "total_unique_articles": 1177,
+  "total_unique_articles": 1171,
   "sources": {
    "yahoo": 0,
-   "google": 939,
-   "rss": 238
+   "google": 931,
+   "rss": 240
   },
   "rss_feeds": {
-   "nasdaq_symbol:SOXL": 8,
+   "nasdaq_symbol:SOXL": 9,
    "nasdaq_symbol:NVDA": 9,
    "nasdaq_symbol:AVGO": 7,
    "nasdaq_symbol:AMD": 2,
@@ -17001,11 +16988,11 @@
    "cnbc_markets": 18,
    "cnbc_tech": 18,
    "marketwatch_pulse": 2,
-   "marketwatch_top": 0,
+   "marketwatch_top": 1,
    "fed_press": 14
   },
-  "recent_bull_count": 82,
-  "recent_bear_count": 108,
+  "recent_bull_count": 81,
+  "recent_bear_count": 106,
   "bull_bear_ratio": 0.76,
   "themes_7d": [
    {
@@ -17094,23 +17081,23 @@
       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNYmJRTUs0TTJBYjF2Z3RiNnVSZF9jeTFHTmVQRUtWbF9kdGEtOHhOeHRnQW80SWNYNXhndm1zb21DZmhDNnRteUlPUXdEYWRrS09lbi1zdFd3Qkc3X20xSXJVLVJ5X0g3LTJlSVlhenhmMS1Md0pvU1ItVG85dy01TmxmVHhVVWp2bFBEZEd3dzRIWlRweHBsWVQzdWwxVVlFS0tyT1BVVmgxWG1CdTJaT0kxdVI3MHp3cE9NMmRSSHM5UHhzREVTSnRHR1BablJyUnZITWttYjZMWHJIQmx2NDl3UG04UVVCaEN3NmVPU1c1Y29malhCaW5TdHZiR1d3OFlJZEgwZjJVME9CYzRfRnhfMTlHbTdMbElRam1ZRDhtTUg0LWpibA?oc=5"
      },
      {
-      "time": "00:05",
+      "time": "00:22",
       "query": "Nvidia stock",
-      "publisher": "Nasdaq",
+      "publisher": "Yahoo Finance",
       "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
       "zh_tag": "產業觀點/市場焦點",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVW1GZDV4QjlVUnlpME5EYkpoMkRBSXVlME1WSEVSSGtPV2tXcHozM3pIdm81TGYyeGZVd1R2Y0NVbU5ubTFocS0yNGVadlV2endSMnh2SlBxa0xiY0xST1BZMVlSUFhXaE82YzJMUkkwTTE0RVZxY3BVeXE2MVlTdWI0NGVlNGl6TmZNZEEzM0dIXzFZTjBPdjI2aGcyNnloNy1CWEFuazhvbUZYb2c?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdjlyT19xaUNUaFNpUUxMWEVpSzFSeWxyZjZ1T2tRREdGY3ByR2s2WmktZ04weW03QVBmanRhZldlTWZ6aXlQbGpVOVVQT2QxTFhDTml5OE9jRXZKUERrMVVnaXlrTUJYaHowdkV4c3cwcm5qc0g5RzJpakRDZkZPMWJ0T0J3eXpaODdtdE1ZZGJaN1dRclJXcnNxMnlEVkNCUVBQOVZfMTFLUQ?oc=5"
      }
     ]
    },
    {
     "date": "2026-12-31",
-    "bull_count": 26,
-    "bear_count": 35,
-    "neutral_count": 104,
+    "bull_count": 25,
+    "bear_count": 34,
+    "neutral_count": 102,
     "net_sentiment_ratio": -0.15,
-    "soxl_perf": "非交易日 / 尚未收盤",
-    "soxl_ret": null,
+    "soxl_perf": "$33.70 (-4.86%)",
+    "soxl_ret": -4.86,
     "vix_perf": "",
     "tnx_perf": "5.210%",
     "brent_perf": "",
@@ -17124,12 +17111,12 @@
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaTBOUTRJcjh1VzRNcnZUaWY5d0tUUHZBTmJiUHZkeldaeHNpLTRZSFhjS1NzelNQc1AzU3hKNWw4bEVnTkIzVVZudmN4Z2MycEZqUDF5b1JGeklCRGV2eVpGNlc3RW1Kck1aYUstYVYxWF9Mbk44VDNkWlRDMHpCdDd1M21HVnZTWW5sSC0zN3paNlJYbWlUeG9YNFpCcWxTbkdLbkx2Y2p6dVFqUXFUbVRLZHhRUmFacW45Mm9ueEtoVmNCaTdUNTROSlhJZS11WEltN1h4RFE2NkZjd242bW5SYTZveHFONFBLU2lZdw?oc=5"
      },
      {
-      "time": "23:29",
+      "time": "22:44",
       "query": "Treasury yields stocks",
-      "publisher": "Boston Herald",
+      "publisher": "Bozeman Daily Chronicle",
       "title": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
       "zh_tag": "宏觀緩和利多",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tNEVmV1JjODZ3cHh6VUVXUlB4dWJUN2RBZGFPSzhvYVdsV2d1QTV6RklrcEVOUEVGcmxTdGJuRXJTUkttSHBvX0FuSi0zUDYwVEJTVHBMM1hxaWl0V1AxeEFOTi1OdVo5VDJmLVczbXpKVkt0RG55ZkRmV2tuQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNU193YmdvbmQwQV8wZTdJVVRqMzRXNllyOWlCU3piano3UVEyT1o1UFJ6OWhzRXVIbk9kcURZSm84YVI3S0kxVmhVYjdFZFFMTXZPTmd2LVo4MG9rNHFpZjBWSXFTNzZJMjJUV0NPMG1tbVo1RklWNVQxR3lzYnZZUDBIdmhIaUZiczRZWFBkNUVJRHNFYmd2Q05JZHlidWlaTGpXOVVKS0ZvTW9idlRxUHFMZHR6UEpBaW9GN3lVUHFZMzJTNHRoQWV4TUZpU2NidmxxSFE0YmQ3THRJOWladWVRV0RzUFVlU3lrMVFRMnNSYU5PUG5WbGdiQkdFLUlFdE9VVVlCOVRwWW5qT2wtLUhway1VdUU?oc=5"
      },
      {
       "time": "22:07",
@@ -17190,14 +17177,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGdoQU1ocEhsUTREMm1ISmtFTUFqUnlqQ2ZhX1EzckFyTVRQaVdZMUVqQXdKNGN2T2xOUUt0a1lUOTE1Z3gtd2dlMHdsOWVORGRTR19aVXdISlJ1ejRfaW9zWmo4ZXpIRGcxU0x5YlVZTEZ1enUzenBKbXgwTGcxNWtqY1VJdUFnRVU0MnUteDQyS1NXenNSZGhNaEpDQ3ZEVHE0RWFiS3l3RUVVVXV0QXRsaWZGRWQ1?oc=5"
      },
      {
-      "time": "21:31",
-      "query": "Treasury yields stocks",
-      "publisher": "Bloomberg",
-      "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
-      "zh_tag": "殖利率/通膨/關稅宏觀利空",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5"
-     },
-     {
       "time": "21:22",
       "query": "Fed rate stocks",
       "publisher": "Investor's Business Daily",
@@ -17212,6 +17191,14 @@
       "title": "Nvidia Stock Ends Worst Year Since 2022 as Analyst Warns of $95",
       "zh_tag": "獲利了結/基本面利空",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWlhxOS0yTVducHhialpEX0htV3cwQ0hfb1ZhZU5hVmRpbWx4bi04dEMxRDdzTzFGclJ0dTBOSUY2M0VNNlZBOXRnaXNOSTVZWXRHZ3hySkF0VVl2d0ZIWnJMREljN2V0Z29ka1hZNlRtczRQSkEwSTZZS0pKc05LOWdCVzkxTExfZHJjTmRGMGhxY24yY3Qzd0NSNVdWUkNoRl9aajBic3c4OFRpNmNrQ0VKX2RNS0Nia0JROHNqbHFkdXc?oc=5"
+     },
+     {
+      "time": "21:07",
+      "query": "Treasury yields stocks",
+      "publisher": "TipRanks",
+      "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone",
+      "zh_tag": "殖利率/通膨/關稅宏觀利空",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3BvUndTWTRnMVdCRDlhQnY3dFE3SXRoaXZUQmJOa3kwVlBsd01TdmRSZGRHYzljZUo2RllJbG9CRXkwMmQ5eTRiSUpyektGMFBfOW80SkF4XzEyVGFwcVFaNzJwOG1kQ2Y2Ny1MczVqaGRaV0pUdk5WRHU1RkF0VUpfN1Z5emRwQUlOWk5FZTZ1bzhZY0dVNnJ0MW9MWG1BbmsyRldjOW15aFhTcjRr?oc=5"
      }
     ],
     "top_neutral_headlines": [
@@ -17244,9 +17231,9 @@
    {
     "date": "2026-12-30",
     "bull_count": 23,
-    "bear_count": 23,
+    "bear_count": 22,
     "neutral_count": 90,
-    "net_sentiment_ratio": 0.0,
+    "net_sentiment_ratio": 0.02,
     "soxl_perf": "$35.42 (-4.78%)",
     "soxl_ret": -4.78,
     "vix_perf": "16.82 (+8.2%)",
@@ -17521,7 +17508,7 @@
     "date": "2026-12-28",
     "bull_count": 11,
     "bear_count": 22,
-    "neutral_count": 44,
+    "neutral_count": 43,
     "net_sentiment_ratio": -0.33,
     "soxl_perf": "$39.64 (+2.24%)",
     "soxl_ret": 2.24,
@@ -18067,9 +18054,9 @@
    {
     "date": "2026-12-22",
     "bull_count": 2,
-    "bear_count": 9,
+    "bear_count": 8,
     "neutral_count": 18,
-    "net_sentiment_ratio": -0.64,
+    "net_sentiment_ratio": -0.6,
     "soxl_perf": "$38.15 (-13.77%)",
     "soxl_ret": -13.77,
     "vix_perf": "17.35 (+2.1%)",
@@ -18329,11 +18316,11 @@
   ]
  },
  "newsflash": {
-  "as_of_utc": "2027-01-01 01:59",
-  "fetched_at_tpe": "2027-01-01 09:59",
+  "as_of_utc": "2027-01-01 02:31",
+  "fetched_at_tpe": "2027-01-01 10:31",
   "window_h": 36,
-  "n_candidates": 2498,
-  "n_relevant": 622,
+  "n_candidates": 2505,
+  "n_relevant": 627,
   "net": -0.61,
   "label": "偏空",
   "top": [
@@ -18342,7 +18329,7 @@
     "publisher": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
     "time_tpe": "01/01 08:31",
-    "age_h": 1.5,
+    "age_h": 2.0,
     "category": "政策與關稅",
     "emoji": "🏛️",
     "impact": -2,
@@ -18353,7 +18340,7 @@
     "publisher": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
     "time_tpe": "01/01 07:26",
-    "age_h": 2.6,
+    "age_h": 3.1,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -18364,7 +18351,7 @@
     "publisher": "WSJ",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5",
     "time_tpe": "01/01 07:16",
-    "age_h": 2.7,
+    "age_h": 3.3,
     "category": "政策與關稅",
     "emoji": "🏛️",
     "impact": -2,
@@ -18375,7 +18362,7 @@
     "publisher": "WSJ",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
     "time_tpe": "01/01 04:42",
-    "age_h": 5.3,
+    "age_h": 5.8,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -18386,7 +18373,7 @@
     "publisher": "Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWNtSG9OdE1PS1dTRWxIRzBURGxBaF9KUHRFWi14a1pOVTF4c2VaUmlpa3J1WmtaVlJ6U2ZsM21sSXlVbUZUR24zcFpRSmxXNlJ5b3dYUDZzUGJCMkFKaTE3OGNXd3BPamR1UVZkUHNoUnJfMmtyUHRyMmZJd0xHTkJTTUpZNmo1eFFJS2ZjX0lWUk95aDcw?oc=5",
     "time_tpe": "12/31 19:17",
-    "age_h": 14.7,
+    "age_h": 15.2,
     "category": "半導體與 AI",
     "emoji": "🔧",
     "impact": 2,
@@ -18396,34 +18383,34 @@
     "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
     "publisher": "CNBC",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5",
-    "time_tpe": "01/01 05:43",
-    "age_h": 4.3,
+    "time_tpe": "01/01 08:28",
+    "age_h": 2.1,
     "category": "市場波動",
     "emoji": "📉",
     "impact": 1,
     "why_zh": "整體風險偏好改善：大盤反彈時 SOXL 的彈幅也放大。"
    },
    {
-    "title": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026",
-    "publisher": "BNN Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVJnVkRIZ2p3NDhweGlOejhiZzlicDN1ZEJLcU10RzhtMElGMWkwZTZHSXQ3SDNxNlVPaWQ0aXZBb2gtWHNOOEtqMktHcS1zQkZjZE9xazg2cVVKRGhOMld1QnRkdmotUVBIQThuUVVCRl8ya3l0MEFMQUxKMkpFZ19ydV9PaFkzU2VFLTc2X1RtUm5kTGJUdXFTWU95ekRGbFFFS2JrVlhjTEVZS2EwVEZDS05oVnEwZXVWYlhhSWlENExoSEp4RlZQZEV6Y0E?oc=5",
-    "time_tpe": "01/01 03:31",
-    "age_h": 6.5,
-    "category": "經濟數據",
-    "emoji": "📊",
-    "impact": -1,
-    "why_zh": "數據偏熱或通膨黏著：市場把降息往後推、殖利率上升，對成長股不利。"
-   },
-   {
     "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
     "publisher": "Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5",
     "time_tpe": "01/01 03:17",
-    "age_h": 6.7,
+    "age_h": 7.2,
     "category": "半導體與 AI",
     "emoji": "🔧",
     "impact": 1,
     "why_zh": "龍頭財報、訂單或資本支出轉強：直接推升 SOXX 成分股。"
+   },
+   {
+    "title": "US Stocks Fall for Third Day as Tech Drops on Mounting AI Worry",
+    "publisher": "Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5",
+    "time_tpe": "12/31 05:05",
+    "age_h": 29.4,
+    "category": "市場波動",
+    "emoji": "📉",
+    "impact": -2,
+    "why_zh": "整體風險偏好惡化：SOXL 的 Beta 約是大盤的 3 到 4 倍，大盤跌 1% 它常跌 3% 以上。"
    }
   ],
   "more": [
@@ -18432,7 +18419,7 @@
     "publisher": "CNBC",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRlh1QU1OWmF4VmRIaVI1V3dMckpXdTFsb1dVTVNhRk9fcEJpR3NqVHVhbzZBTFVrR0VfSXhUUjF6U1kxaW5JcjIzU0ZQUVh0VmhjaEMwcXJjMG5WdllOOXJUa1ZyWFAyMkJNTlFrd9IBdEFVX3lxTFAxSTQzdmNudFE4SklNOGFRb3dxT2NtYy01VDBXcXc2ZXQxSmEtMEpKdjZ1NnJvM2pDRVZZWXpNWnRHTTIzTUF1WTBpNEctaGdHY0J2MjNqUGR1emdyemJWQWctdmw2c0ZvNTBjYVBKV1l5X2dK?oc=5",
     "time_tpe": "01/01 06:06",
-    "age_h": 3.9,
+    "age_h": 4.4,
     "category": "政策與關稅",
     "emoji": "🏛️",
     "impact": -2,
@@ -18443,7 +18430,7 @@
     "publisher": "WSJ",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
     "time_tpe": "01/01 04:09",
-    "age_h": 5.8,
+    "age_h": 6.4,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -18454,7 +18441,7 @@
     "publisher": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
     "time_tpe": "01/01 04:03",
-    "age_h": 5.9,
+    "age_h": 6.5,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -18462,10 +18449,10 @@
    },
    {
     "title": "Why Is Trump Threatening Iran’s Pickaxe Mountain Site?",
-    "publisher": "Bloomberg",
+    "publisher": "Bloomberg.com",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEU2Z19DeFY4eFcyd1Z6ck95UWU5OWZDTzhOVWRmVkJKQzlpLWIzVXFGTHpPWENQbVBMTDRiZm04ZFNfazNNOWVJT0tuNDRFRnJLd0d6TUVxXy1tZjJvTk91SHBvMW9feVFHdjVnZmJWNklCX09VQ0NfUXk5UzNZRmZENWwwLXN1T0lndXdXeFRLcWh2UTEtN2lrZUdOWmJnT2FUZ2tNamZXQWRKSzVmZkdYbFFVX2VHVlE?oc=5",
     "time_tpe": "01/01 02:42",
-    "age_h": 7.3,
+    "age_h": 7.8,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -18476,7 +18463,7 @@
     "publisher": "Financial Times",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5",
     "time_tpe": "01/01 02:05",
-    "age_h": 7.9,
+    "age_h": 8.4,
     "category": "政策與關稅",
     "emoji": "🏛️",
     "impact": -2,
@@ -18487,7 +18474,7 @@
     "publisher": "Reuters",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
     "time_tpe": "01/01 01:38",
-    "age_h": 8.4,
+    "age_h": 8.9,
     "category": "政策與關稅",
     "emoji": "🏛️",
     "impact": -2,
@@ -18495,10 +18482,10 @@
    },
    {
     "title": "Israel Convenes Security Cabinet Amid Fresh Iran Strike Risk",
-    "publisher": "Bloomberg",
+    "publisher": "Bloomberg.com",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVGhwMnJfT1g5T0d3b3RhVHBkekg0ZnhUNnI0dDN0UnR5VzJSUFFtX1F4c0RYcDMxZ080a2k0SVNVQ2tBcTc5SUFHSVhUbHlYYmVwRWRGX05DN0F4WmhaVm5pVDM5ZmdRbGxQRE1VTGwzTFdyaVQ1YW1oNmpDallDRURPS2NjYy1XdWxEWmRhZHltaGlWVkRaLV9YV2s0ckJNd20yWERIRWh2ZVptVjh3M1BZWkFtZw?oc=5",
     "time_tpe": "01/01 01:22",
-    "age_h": 8.6,
+    "age_h": 9.2,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
@@ -18509,98 +18496,98 @@
     "publisher": "Bloomberg Government News",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWGpiV0xEVktXUzc4dC1BSGNSdEJpQXR2Y3RUQ0RkZFBhTWgwb0FWSXNUZjJPUzVoYUlDbDlaQld2RXNDOWIwWUh0QlRGY2xpWG9YZzdnaDdOM0lKbjVRWXZPeE5zOEVmMkFLZS1YeG5uRnVtQXJ1bHN6NTFSeDJuZ0dhamVRdjl1bHZ2M1hfSzBSU2pRQk5CODZxUEVYZFpSS1lPclg0cTJnTVZKSzNv?oc=5",
     "time_tpe": "01/01 01:22",
-    "age_h": 8.6,
+    "age_h": 9.2,
     "category": "地緣政治",
     "emoji": "🌍",
     "impact": -2,
     "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
    },
    {
-    "title": "Treasury Yields Climb as Threat of Iran Strikes Stokes Inflation Fears",
-    "publisher": "WSJ",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRHpOUk9yQ29rZXpldEI0b3lLTThlRUhYa09FZmxCc1c3cTJIUGllV2Q4bUNoamM2TVNqS3RKeWVGWGZab0d4U2tmN2lqRUVJMlg4NjNmd1N6UHUtVU5kanBlSzVseE42V25CTWJLOWtFMUdHMExnWmdiWVNvYUNwMXNfTm13aUQ0UHNjNGJaVVUtSGpEUzVnNENXbzNleDdnNW5MRnpYb3Fqd1BVcU96RDNzOVNXNDNuUUhxRG1LOTdhcG5QQUdQZnBacUw0dGpoSVJvMXNydERPaURWTlFSTW1oaW5VT1JMNFUxeGhoOE1hVDdiUzVZNW5QV2NPc0ZNLUVYRXFyUmw?oc=5",
-    "time_tpe": "01/01 00:27",
-    "age_h": 9.5,
-    "category": "地緣政治",
-    "emoji": "🌍",
+    "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran",
+    "publisher": "The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
+    "time_tpe": "01/01 10:05",
+    "age_h": 0.4,
+    "category": "政策與關稅",
+    "emoji": "🏛️",
     "impact": -2,
-    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
-   },
-   {
-    "title": "Oil prices jump as Trump reportedly weighs strikes on Iran",
-    "publisher": "CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzY5N2tNcnBVdmRSRFJUekYzejR4V0picGlSWU1jdXkwQ2UwMUNMVXhkZ3VmSUFGTExVSlJtcFNHTWxKVjFxYm9Jelh1UFh2UndHMU9MRmF6NXl3ZXpfYzBIanZLRnNtOTVhNlIyQmtpZFZHQmd0S095cWlIRDg4LWt2MDhmU05WVHk0dHB2Ni1uU2t6QXBjYkFlQkNFbzhCT3A0?oc=5",
-    "time_tpe": "12/31 22:13",
-    "age_h": 11.8,
-    "category": "地緣政治",
-    "emoji": "🌍",
-    "impact": -2,
-    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+    "why_zh": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。"
    },
    {
     "title": "Trump to raise tariffs on Canadian cars and auto parts to 35 percent",
     "publisher": "The Washington Post",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSk5BVlc0TG5LUmQ2aGM0elNIYzdURG5CbjBXTnVfWVA5THBYMDV1SlNaQS1CWmhNT29sNzBCb1FpWm1YQk5xNDN3cnpyVi15ZHVqdzVDMFNjZ3NNVFY0TlB6SENjNGpFLS01QUs3Wk5pSkNjVmdObXJOdnVpTkt0b1lKWUFEQjhWWmhuandjZlhwTEVPQk9RQ1FLblFBZ3AwSkI5cHIyYXhoekk?oc=5",
     "time_tpe": "01/01 09:52",
-    "age_h": 0.1,
+    "age_h": 0.7,
     "category": "政策與關稅",
     "emoji": "🏛️",
     "impact": -2,
     "why_zh": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。"
    },
    {
-    "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran",
+    "title": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
     "publisher": "The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
-    "time_tpe": "01/01 09:26",
-    "age_h": 0.6,
-    "category": "政策與關稅",
-    "emoji": "🏛️",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGRoUGhGV1JjTzY5RDBJNmM5b1VzbXVmamNOY0lSNmVyaWdEeUdwS290LXFtLVd2OHJIaWVRcW1jMXN2bENYUlZqUENKeGxpMW5ZUVNDVFBQYUowR08wejFaUHRMbnVvNkdKWHZBYXl3c2tSUmFGbndGLTc3U1NnaGs3TFZkQjZZcExsRGlYbFMxMFQ4WGoweXpFaTYxUmlueVctdzR0b2pBQ3pvbnZPcXI3QTZZczdRbEtjWEhZM3pqY3d5X2psaXJ5RzA0U01S?oc=5",
+    "time_tpe": "01/01 09:05",
+    "age_h": 1.4,
+    "category": "地緣政治",
+    "emoji": "🌍",
     "impact": -2,
-    "why_zh": "關稅或出口管制收緊：半導體供應鏈首當其衝（NVDA、AMAT、LRCX 的中國營收），SOXL 的跌幅通常是 SOXX 的 3 倍。"
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
+   },
+   {
+    "title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+    "publisher": "The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVJEbDBSWGZQeTlqaWN0MzJGTnZFR2k1STYwOW83RElDWEpuSmFoWnZQZnNEcERXRktRSDduZGFDSEZ5cmJBQnI3RjA5YTU5T2RzYUE3MjhiRmFKc25kWFRSaVZQWXBmT0g2U3B4amdmS1QyYVVHODNSVTNMaWZtX2s0WUJtZWduSWRTWmJwQXFTUQ?oc=5",
+    "time_tpe": "01/01 09:03",
+    "age_h": 1.5,
+    "category": "地緣政治",
+    "emoji": "🌍",
+    "impact": -2,
+    "why_zh": "地緣風險升溫：油價與 VIX 上升時資金先逃離高 Beta 的半導體，三倍槓桿的 SOXL 通常跌最多。"
    }
   ],
   "by_category": [
    {
     "category": "地緣政治",
     "emoji": "🌍",
-    "n": 268,
+    "n": 275,
     "neg": 139,
-    "pos": 28
+    "pos": 29
    },
    {
     "category": "半導體與 AI",
     "emoji": "🔧",
-    "n": 110,
-    "neg": 17,
-    "pos": 14
+    "n": 107,
+    "neg": 16,
+    "pos": 12
    },
    {
     "category": "政策與關稅",
     "emoji": "🏛️",
     "n": 104,
-    "neg": 35,
+    "neg": 38,
     "pos": 4
    },
    {
     "category": "聯準會與利率",
     "emoji": "🏦",
-    "n": 68,
-    "neg": 30,
+    "n": 66,
+    "neg": 31,
     "pos": 2
    },
    {
     "category": "市場波動",
     "emoji": "📉",
-    "n": 57,
+    "n": 59,
     "neg": 18,
     "pos": 8
    },
    {
     "category": "經濟數據",
     "emoji": "📊",
-    "n": 15,
-    "neg": 5,
+    "n": 16,
+    "neg": 4,
     "pos": 0
    }
   ],
@@ -18665,7 +18652,7 @@
     "symbol": "NVDA",
     "kind": "新聞",
     "time_tpe": "01/01 03:37",
-    "age_h": 6.4,
+    "age_h": 6.9,
     "category": "半導體與 AI",
     "impact": 1,
     "tone": "利多"
@@ -18676,7 +18663,7 @@
     "symbol": "NVDA",
     "kind": "分析",
     "time_tpe": "01/01 01:26",
-    "age_h": 8.6,
+    "age_h": 9.1,
     "category": "半導體與 AI",
     "impact": 0,
     "tone": "中性"
@@ -18687,7 +18674,7 @@
     "symbol": "SOXX",
     "kind": "分析",
     "time_tpe": "12/31 22:37",
-    "age_h": 11.4,
+    "age_h": 11.9,
     "category": "市場波動",
     "impact": 0,
     "tone": "中性"
@@ -18698,7 +18685,7 @@
     "symbol": "SOXX",
     "kind": "分析",
     "time_tpe": "12/31 22:24",
-    "age_h": 11.6,
+    "age_h": 12.1,
     "category": "聯準會與利率",
     "impact": -1,
     "tone": "利空"
@@ -18709,7 +18696,7 @@
     "symbol": "SOXX",
     "kind": "分析",
     "time_tpe": "12/31 21:47",
-    "age_h": 12.2,
+    "age_h": 12.7,
     "category": "半導體與 AI",
     "impact": -1,
     "tone": "利空"
@@ -18720,7 +18707,7 @@
     "symbol": "NVDA",
     "kind": "新聞",
     "time_tpe": "12/31 19:30",
-    "age_h": 14.5,
+    "age_h": 15.0,
     "category": null,
     "impact": 0,
     "tone": "中性"
@@ -18731,7 +18718,7 @@
     "symbol": "SOXX",
     "kind": "分析",
     "time_tpe": "12/31 14:05",
-    "age_h": 19.9,
+    "age_h": 20.4,
     "category": "半導體與 AI",
     "impact": 0,
     "tone": "中性"
@@ -18742,7 +18729,7 @@
     "symbol": "NVDA",
     "kind": "分析",
     "time_tpe": "12/31 05:29",
-    "age_h": 28.5,
+    "age_h": 29.0,
     "category": "半導體與 AI",
     "impact": 1,
     "tone": "利多"
@@ -18768,11 +18755,11 @@
   "method": "Google News RSS 搜尋 + Fed 新聞稿 + CNBC / MarketWatch + Seeking Alpha（Wall Street Breakfast、Market Outlook、Macro View、SOXL / SOXX / NVDA 個股）；關鍵字分類（整字比對，非 LLM）；影響分 −2…+2；排序 = |影響| × 新鮮度 × 來源權重；每類最多 2 則；旗標需 24 小時內且來源權重 ≥ 0.7。"
  },
  "scoring": {
-  "composite_score": -0.45,
+  "composite_score": -0.52,
   "verdict": "偏空 (Moderately Bearish)",
-  "trend_score": -0.51,
+  "trend_score": -0.61,
   "contrarian_score": -0.25,
-  "regime": "中性震盪 → 區間操作",
+  "regime": "空頭趨勢且情緒未到極端 → 保持觀望",
   "factors": [
    {
     "category": "1. 期權籌碼 (Options Flow)",
@@ -18817,7 +18804,7 @@
    {
     "category": "2. 量能結構 (Volume)",
     "metric": "20 日上漲/下跌量能比",
-    "value": "0.76x (漲 8 天 / 跌 12 天；RVOL 0.67x)",
+    "value": "0.78x (漲 8 天 / 跌 12 天；RVOL 0.70x)",
     "weight": 5,
     "score": -1,
     "criteria": "+2: ≥1.35 | +1: 1.1-1.35 | 0: 0.9-1.1 | -1: 0.7-0.9 | -2: <0.7 (派發主導)",
@@ -18827,7 +18814,7 @@
    {
     "category": "2. 量能結構 (Volume)",
     "metric": "資金流 CMF(20) / OBV / MFI(14)",
-    "value": "CMF +0.110 | OBV 空 | MFI 47",
+    "value": "CMF +0.111 | OBV 空 | MFI 50",
     "weight": 4,
     "score": 1,
     "criteria": "+2: CMF≥+0.12 且 OBV 多 | +1: ≥+0.03 | 0: -0.05~+0.03 | -1: -0.15~-0.05 | -2: <-0.15",
@@ -18837,7 +18824,7 @@
    {
     "category": "2. 量能結構 (Volume)",
     "metric": "籌碼位階：20D VWAP / VPVR POC / 價值區",
-    "value": "現價 $35.42 | VWAP $37.37 | POC $37.20 | 價值區 $24.61~$100.18",
+    "value": "現價 $33.70 | VWAP $36.99 | POC $36.24 | 價值區 $24.61~$102.19",
     "weight": 5,
     "score": 0,
     "criteria": "+2: 現價>VAH 且 >VWAP | +1: ≥POC 且 ≥VWAP | 0: 價值區內 | -1: 跌破 VAL | -2: 遠低於 VAL (套牢區在上方)",
@@ -18847,41 +18834,41 @@
    {
     "category": "3. 技術趨勢 (Technicals)",
     "metric": "均線結構 (20 / 50 / 200MA)",
-    "value": "空頭排列 (Bearish Alignment) | 距 20MA -6.2% / 50MA -33.2% / 200MA -70.7%",
+    "value": "空頭排列 (Bearish Alignment) | 距 20MA -9.7% / 50MA -34.8% / 200MA -72.1%",
     "weight": 8,
     "score": -2,
     "criteria": "+2: 價>20>50>200 | +1: 多頭回檔 | 0: 糾結 | -1: 跌破 50MA | -2: 跌破 200MA / 空頭排列",
-    "rationale": "50MA($52.99) 已下穿 200MA($120.75) 形成死亡交叉，現價位於所有均線之下，為標準空頭排列。",
+    "rationale": "50MA($51.72) 已下穿 200MA($120.65) 形成死亡交叉，現價位於所有均線之下，為標準空頭排列。",
     "kind": "trend"
    },
    {
     "category": "3. 技術趨勢 (Technicals)",
     "metric": "MACD (12, 26, 9)",
-    "value": "DIF -4.09 | DEA -5.63 | Hist +1.53",
+    "value": "DIF -4.17 | DEA -5.34 | Hist +1.17",
     "weight": 5,
     "score": 0,
     "criteria": "訊號：零軸下金叉反彈",
-    "rationale": "DIF(-4.09) 雖仍在零軸下方，但柱體已翻正(+1.53)，屬弱勢反彈需站回零軸確認。",
+    "rationale": "DIF(-4.17) 雖仍在零軸下方，但柱體已翻正(+1.17)，屬弱勢反彈需站回零軸確認。",
     "kind": "trend"
    },
    {
     "category": "3. 技術趨勢 (Technicals)",
     "metric": "KD / KDJ (9, 3, 3)",
-    "value": "K=37.6 | D=51.4 | J=10.2 (RSV 7.7)",
+    "value": "K=27.7 | D=43.5 | J=-3.9 (RSV 7.8)",
     "weight": 4,
     "score": -1,
     "criteria": "訊號：K < D 偏空",
-    "rationale": "K(37.6) 低於 D(51.4)，J=10.2。",
+    "rationale": "K(27.7) 低於 D(43.5)，J=-3.9。",
     "kind": "contrarian"
    },
    {
     "category": "3. 技術趨勢 (Technicals)",
     "metric": "多週期 RSI (6/14/24) & StochRSI",
-    "value": "RSI6=39.0 | RSI14=42.6 | RSI24=41.6 | StochRSI=44",
+    "value": "RSI6=34.5 | RSI14=41.2 | RSI24=41.0 | StochRSI=29",
     "weight": 4,
     "score": -1,
     "criteria": "訊號：中空偏弱 (<50)",
-    "rationale": "RSI(14)=42.6、RSI(24)=41.6 皆跌破 50 分水嶺，趨勢轉弱。",
+    "rationale": "RSI(14)=41.2、RSI(24)=41.0 皆跌破 50 分水嶺，趨勢轉弱。",
     "kind": "contrarian"
    },
    {
@@ -18891,27 +18878,27 @@
     "weight": 5,
     "score": -2,
     "criteria": "三指標平均：+2 ≥1.5 | +1 ≥0.5 | 0 | -1 ≤-0.5 | -2 ≤-1.5",
-    "rationale": "反彈尚未收復 23.6%($36.90)，空方完全主導。 現價跌破雲帶下緣($59.49)，一目均衡表轉為空頭格局，雲底成為反壓。 Supertrend(10,3) 已翻空，壓力線位於 $48.60；SAR $45.28 位於價格上方，需站回才轉多。",
+    "rationale": "反彈尚未收復 23.6%($36.57)，空方完全主導。 現價跌破雲帶下緣($59.49)，一目均衡表轉為空頭格局，雲底成為反壓。 Supertrend(10,3) 已翻空，壓力線位於 $48.31；SAR $44.97 位於價格上方，需站回才轉多。",
     "kind": "trend"
    },
    {
     "category": "4. 板塊廣度 (Heat Map Breadth)",
     "metric": "成分股站上 20 / 50 / 200MA 比例",
-    "value": "50% / 19% / 31% | RSI<30 佔 0%",
+    "value": "25% / 19% / 31% | RSI<30 佔 0%",
     "weight": 6,
-    "score": 0,
+    "score": -1,
     "criteria": "+2: ≥75% 上 20MA 且 ≥70% 上 50MA | +1: ≥60% | 0: 40-60% | -1: 25-40% | -2: <25% (全面潰敗)",
-    "rationale": "50% 成分股站上月線，板塊結構中性。",
+    "rationale": "16 檔核心半導體僅 25% 站在月線上，0% 已進入 RSI 超賣；廣度仍弱。",
     "kind": "trend"
    },
    {
     "category": "4. 板塊廣度 (Heat Map Breadth)",
     "metric": "權值股加權動能 (1D / 5D / 20D)",
-    "value": "-1.65% / -1.47% / -4.47%",
+    "value": "-1.63% / -4.82% / -3.56%",
     "weight": 4,
     "score": 0,
     "criteria": "+2: 5D≥+3% 且 20D≥+6% | +1: 20D≥+3% | 0: 20D -5~+3% | -1: 20D -15~-5% | -2: 20D <-15%",
-    "rationale": "領跌：AMAT -16%、LRCX -15%、NVDA -13%、TER -13%；相對抗跌：AVGO +15%、MRVL +3%、AMD +2%",
+    "rationale": "領跌：AMAT -14%、LRCX -13%、NVDA -11%、TER -11%；相對抗跌：AVGO +14%、AMD +2%、MRVL +1%",
     "kind": "trend"
    },
    {
@@ -18967,7 +18954,7 @@
    {
     "category": "6. 市場情緒 (Sentiment, 逆勢指標)",
     "metric": "CBOE 個股 Put/Call (5 日均, 逆勢)",
-    "value": "0.56 (單日 0.63) | 全市場 0.98 | SPX None",
+    "value": "0.57 (單日 0.55) | 全市場 0.95 | SPX None",
     "weight": 3,
     "score": 0,
     "criteria": "+2: ≥0.90 投降式避險 | +1: 0.75-0.90 | 0: 0.55-0.75 | -1: <0.55 自滿",
@@ -18977,7 +18964,7 @@
    {
     "category": "6. 市場情緒 (Sentiment, 逆勢指標)",
     "metric": "SOXL / SOXS 資金流 (散戶行為)",
-    "value": "成交金額比 2.04 (20 日均 2.05)",
+    "value": "成交金額比 1.88 (20 日均 2.03)",
     "weight": 2,
     "score": 0,
     "criteria": "+1: 散戶轉空/放棄 (比值 <0.7×均值，反指標) | 0: 均衡 | -1: 散戶狂熱接刀 (>1.3×均值)",
@@ -18987,7 +18974,7 @@
    {
     "category": "6. 市場情緒 (Sentiment, 逆勢指標)",
     "metric": "崩跌前兆分數 (Crash Risk Score, 歷史百分位)",
-    "value": "3 / 100 → 低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆 | 觸發訊號 0 項",
+    "value": "6 / 100 → 低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆 | 觸發訊號 0 項",
     "weight": 3,
     "score": 1,
     "criteria": "+1: <60 | 0: 60-80 注意 | -1: ≥80 警戒 (症狀負荷在歷史前 20%)",
@@ -18997,7 +18984,7 @@
    {
     "category": "7. 消息面 (News Sentiment)",
     "metric": "近 7 日利多 / 利空新聞比",
-    "value": "利多 82 則 vs 利空 108 則 (0.76x)",
+    "value": "利多 81 則 vs 利空 106 則 (0.76x)",
     "weight": 6,
     "score": -1,
     "criteria": "+2: ≥1.6x | +1: 1.15-1.6 | 0: 0.85-1.15 | -1: 0.6-0.85 | -2: <0.6 (利空洗版)",
@@ -19024,7 +19011,7 @@
    {
     "category": "4. 板塊廣度 (Heat Map Breadth)",
     "weight": 10,
-    "avg_score": 0.0
+    "avg_score": -0.6
    },
    {
     "category": "5. 宏觀跨資產 (Macro)",
@@ -19046,32 +19033,32 @@
   "rating_5": 2,
   "rating_label": "賣出 / 減碼",
   "rating_emoji": "🔴",
-  "rating_pos": 38.7,
+  "rating_pos": 37.1,
   "consensus": {
    "buy_pct": 13.4,
-   "hold_pct": 45.4,
-   "sell_pct": 41.2,
+   "hold_pct": 39.2,
+   "sell_pct": 47.4,
    "n_buy": 4,
-   "n_hold": 11,
-   "n_sell": 8,
+   "n_hold": 10,
+   "n_sell": 9,
    "n_strong_buy": 0,
    "n_strong_sell": 3,
-   "buy_sell_ratio": 0.33
+   "buy_sell_ratio": 0.28
   },
-  "agreement_pct": 43.0,
-  "confidence": "低"
+  "agreement_pct": 57.0,
+  "confidence": "中"
  },
  "playbook": {
-  "headline": "多空拉鋸：區間操作，等待方向表態",
+  "headline": "趨勢已轉空、情緒尚未投降：保持觀望，等待底部確認",
   "bullets": [
-   "位置：收盤 $35.42，距 52 週高點 -88.3%，均線結構為「空頭排列 (Bearish Alignment)」，RSI(14) 43，20 日實現波動率 182%（年化）。",
-   "情緒：CNN Fear & Greed 40.8 (恐懼 Fear)、VIX 16.82 (contango)、SKEW 149.14、個股 P/C 0.63。",
+   "位置：收盤 $33.70，距 52 週高點 -88.8%，均線結構為「空頭排列 (Bearish Alignment)」，RSI(14) 41，20 日實現波動率 181%（年化）。",
+   "情緒：CNN Fear & Greed 40.8 (恐懼 Fear)、VIX 16.82 (contango)、SKEW 148.2、個股 P/C 0.55。",
    "籌碼：SOXL 期權 Put/Call 成交 None、淨 GEX +0.0M、大戶淨方向 None、Put 牆 $None / Call 牆 $None、IV30 None%。",
-   "風險：崩跌預警分數 3/100 (低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆)；歷史同類情境 10 日後上漲機率 61.0%、中位數 5.7%（樣本 265 日，情境：跌破 200 日均線 >10% (趨勢受損)）。"
+   "風險：崩跌預警分數 6/100 (低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆)；歷史同類情境 10 日後上漲機率 61.0%、中位數 5.7%（樣本 265 日，情境：跌破 200 日均線 >10% (趨勢受損)）。"
   ],
   "ladder": [
    {
-    "price": 50.66,
+    "price": 49.95,
     "label": "Fib 50% 反彈位",
     "kind": "res",
     "note": "反彈中線關卡"
@@ -19083,43 +19070,43 @@
     "note": "短線反彈第一道關卡"
    },
    {
-    "price": 44.51,
+    "price": 43.97,
     "label": "Fib 38.2% 反彈位",
     "kind": "res",
     "note": "反彈第二道關卡（收復才算像樣反彈）"
    },
    {
-    "price": 38.27,
+    "price": 37.44,
     "label": "EMA10",
     "kind": "res",
     "note": "短線均線（10 日）"
    },
    {
-    "price": 37.37,
-    "label": "20D VWAP / EMA5 / 20MA 月線",
+    "price": 36.99,
+    "label": "20D VWAP / 20MA 月線",
     "kind": "res",
     "note": "近 20 日平均成本（套牢盤）"
    },
    {
-    "price": 36.9,
-    "label": "Fib 23.6% 反彈位 / VPVR POC 籌碼峰",
+    "price": 36.24,
+    "label": "VPVR POC 籌碼峰 / EMA5 / Fib 23.6% 反彈位",
     "kind": "res",
-    "note": "反彈第一道技術關卡"
+    "note": "半年來成交最多的價位（解套賣壓區）"
    },
    {
-    "price": 35.42,
+    "price": 33.7,
     "label": "現價",
     "kind": "cur",
-    "note": "2026-12-30 收盤"
+    "note": "2026-12-31 收盤"
    },
    {
-    "price": 32.72,
+    "price": 32.7,
     "label": "近 10 日最低",
     "kind": "sup",
     "note": "跌破 = 續跌確認"
    },
    {
-    "price": 27.63,
+    "price": 27.27,
     "label": "布林下軌",
     "kind": "sup",
     "note": "統計上的超跌邊界（2σ）"
@@ -19137,8 +19124,8 @@
     "tone": "bull",
     "title": "劇本 A：超跌反彈 (10 日內 ≥ +10%)",
     "prob": 42,
-    "trigger": "收盤站回 Fib 23.6% 反彈位 / VPVR POC 籌碼峰 $36.90，並帶量突破 20D VWAP / EMA5 / 20MA 月線 $37.37",
-    "target": "反彈目標 20D VWAP / EMA5 / 20MA 月線 $37.37",
+    "trigger": "收盤站回 VPVR POC 籌碼峰 / EMA5 / Fib 23.6% 反彈位 $36.24，並帶量突破 20D VWAP / 20MA 月線 $36.99",
+    "target": "反彈目標 20D VWAP / 20MA 月線 $36.99",
     "action": "只做反彈、不做趨勢多單：分批小量 (≤1/3 部位)，反彈至第一道反壓減碼；守住進場日低點為停損。"
    },
    {
@@ -19146,8 +19133,8 @@
     "tone": "neutral",
     "title": "劇本 B：區間築底 / 弱勢盤整 (±10% 以內)",
     "prob": 36,
-    "trigger": "在 近 10 日最低 $32.72 ~ Fib 23.6% 反彈位 / VPVR POC 籌碼峰 $36.90 之間來回",
-    "target": "等待 20MA $37.75 走平、崩跌前兆分數回落 <60、成分股站回月線比例 >40%",
+    "trigger": "在 近 10 日最低 $32.70 ~ VPVR POC 籌碼峰 / EMA5 / Fib 23.6% 反彈位 $36.24 之間來回",
+    "target": "等待 20MA $37.33 走平、崩跌前兆分數回落 <60、成分股站回月線比例 >40%",
     "action": "觀望為主；可用賣出價外 Put (Put 牆附近) 收高 IV 權利金，或等底部型態 (W 底 / 突破下降趨勢線) 再進場。"
    },
    {
@@ -19155,7 +19142,7 @@
     "tone": "bear",
     "title": "劇本 C：續跌 (10 日內 ≤ -10%)",
     "prob": 22,
-    "trigger": "收盤跌破 近 10 日最低 $32.72 → 下探 布林下軌 $27.63",
+    "trigger": "收盤跌破 近 10 日最低 $32.70 → 下探 布林下軌 $27.27",
     "target": "",
     "action": "嚴守停損、不攤平 3x 槓桿；留意 SOXS/避險 Put 成本已高 (IV 極高)，避免在恐慌高點追買避險。"
    }
@@ -19175,12 +19162,12 @@
    {
     "item": "收盤站回 20 日均線 (多頭停損線)",
     "ok": false,
-    "now": "現價 $35.42 vs 20MA $37.75"
+    "now": "現價 $33.70 vs 20MA $37.33"
    },
    {
     "item": "崩跌前兆分數 < 60 (症狀負荷回到歷史中位數以下)",
     "ok": true,
-    "now": "3/100"
+    "now": "6/100"
    },
    {
     "item": "VIX 期限結構回到正價差 (VIX/VIX3M < 0.92)",
@@ -19189,8 +19176,8 @@
    },
    {
     "item": "成分股站上 20MA 比例 > 40%",
-    "ok": true,
-    "now": "50%"
+    "ok": false,
+    "now": "25%"
    },
    {
     "item": "大戶期權淨方向轉正 (≥ 0)",
@@ -19200,7 +19187,7 @@
    {
     "item": "MACD 柱體連續 2 日收斂 / 翻正 (動能止跌)",
     "ok": true,
-    "now": "Hist +1.53"
+    "now": "Hist +1.17"
    },
    {
     "item": "Fear & Greed 從極度恐懼區回升 (> 25 且上升)",
@@ -19210,10 +19197,10 @@
    {
     "item": "5 日上漲/下跌量能比 > 1 (買盤回流)",
     "ok": false,
-    "now": "20D U/D 0.76x"
+    "now": "20D U/D 0.78x"
    }
   ],
-  "checklist_passed": 5,
+  "checklist_passed": 4,
   "checklist_total": 8,
   "checklist_verdict": "🟡 部分條件成立：僅限小量反彈單",
   "beginner": {
@@ -19223,34 +19210,34 @@
    "one_liner": "趨勢偏空但部分止跌條件出現：持有者減碼觀望，不加碼。",
    "rating_5": 2,
    "rating_label": "賣出 / 減碼",
-   "rating_pos": 38.7,
+   "rating_pos": 37.1,
    "consensus": {
     "buy_pct": 13.4,
-    "hold_pct": 45.4,
-    "sell_pct": 41.2,
+    "hold_pct": 39.2,
+    "sell_pct": 47.4,
     "n_buy": 4,
-    "n_hold": 11,
-    "n_sell": 8,
+    "n_hold": 10,
+    "n_sell": 9,
     "n_strong_buy": 0,
     "n_strong_sell": 3,
-    "buy_sell_ratio": 0.33
+    "buy_sell_ratio": 0.28
    },
-   "confidence": "低",
-   "agreement_pct": 43.0,
-   "q_no_position": "❌ 現在不要買。 真的想搶反彈：最多用 ≤25% 的規劃部位，進場後跌破 $32.72（近 10 日最低）就出場，反彈到 $36.90（Fib 23.6% 反彈位 / VPVR POC 籌碼峰）先減一半。",
-   "q_holder": "📉 減碼至少一半，剩下的部位跌破 $32.72 全出；不要攤平 3 倍槓桿。反彈到 $36.90～$37.37 是減碼點，不是加碼點。",
-   "q_when": "最先要看到這幾件事：收盤站回 20 日均線（目前 現價 $35.42 vs 20MA $37.75）；Fear & Greed 從極度恐懼區回升（目前 40.8 (前值 44.4)）；5 日上漲/下跌量能比 > 1（目前 20D U/D 0.76x）。目前 5/8 項成立。",
+   "confidence": "中",
+   "agreement_pct": 57.0,
+   "q_no_position": "❌ 現在不要買。 真的想搶反彈：最多用 ≤25% 的規劃部位，進場後跌破 $32.70（近 10 日最低）就出場，反彈到 $36.24（VPVR POC 籌碼峰 / EMA5 / Fib 23.6% 反彈位）先減一半。",
+   "q_holder": "📉 減碼至少一半，剩下的部位跌破 $32.70 全出；不要攤平 3 倍槓桿。反彈到 $36.24～$36.99 是減碼點，不是加碼點。",
+   "q_when": "最先要看到這幾件事：收盤站回 20 日均線（目前 現價 $33.70 vs 20MA $37.33）；成分股站上 20MA 比例 > 40%（目前 25%）；Fear & Greed 從極度恐懼區回升（目前 40.8 (前值 44.4)）。目前 4/8 項成立。",
    "size_pct": 25,
    "size_note": "部分條件成立：最多 25%，且只做反彈單",
    "tldr": [
-    "🔴 結論：減碼 / 觀望（綜合 -0.45，41% 權重偏空 / 45% 中性 / 13% 偏多，信心低）。",
-    "最大空方理由：均線結構 (20 / 50 / 200MA)（空頭排列 (Bearish Alignment) | 距 20MA -6.2% / 50MA -33.2% / 200MA -70.7%）；最大多方理由：資金流 CMF(20) / OBV / MFI(14)（CMF +0.110 | OBV 空 | MFI 47）。",
-    "計畫：守 $32.72、看 $36.90 → $37.37；10 日內反彈 ≥10% 機率 42%、續跌 ≥10% 機率 22%（歷史同類情境）。"
+    "🔴 結論：減碼 / 觀望（綜合 -0.52，47% 權重偏空 / 39% 中性 / 13% 偏多，信心中）。",
+    "最大空方理由：均線結構 (20 / 50 / 200MA)（空頭排列 (Bearish Alignment) | 距 20MA -9.7% / 50MA -34.8% / 200MA -72.1%）；最大多方理由：資金流 CMF(20) / OBV / MFI(14)（CMF +0.111 | OBV 空 | MFI 50）。",
+    "計畫：守 $32.70、看 $36.24 → $36.99；10 日內反彈 ≥10% 機率 42%、續跌 ≥10% 機率 22%（歷史同類情境）。"
    ],
    "bull_case": [
     {
      "metric": "資金流 CMF(20) / OBV / MFI(14)",
-     "value": "CMF +0.110 | OBV 空 | MFI 47",
+     "value": "CMF +0.111 | OBV 空 | MFI 50",
      "why": "資金淨流入。",
      "pts": 4
     },
@@ -19268,7 +19255,7 @@
     },
     {
      "metric": "崩跌前兆分數 (Crash Risk Score, 歷史百分位)",
-     "value": "3 / 100 → 低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆 | 觸發訊號 0 項",
+     "value": "6 / 100 → 低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆 | 觸發訊號 0 項",
      "why": "由 21 項過熱/動能/波動/宏觀/情緒訊號加權後換算成歷史百分位；此分數偵測『頂部型』崩跌前兆，已在空頭中則以均線結構為準。",
      "pts": 3
     }
@@ -19276,14 +19263,14 @@
    "bear_case": [
     {
      "metric": "均線結構 (20 / 50 / 200MA)",
-     "value": "空頭排列 (Bearish Alignment) | 距 20MA -6.2% / 50MA -33.2% / 200MA -70.7%",
-     "why": "50MA($52.99) 已下穿 200MA($120.75) 形成死亡交叉，現價位於所有均線之下，為標準空頭排列。",
+     "value": "空頭排列 (Bearish Alignment) | 距 20MA -9.7% / 50MA -34.8% / 200MA -72.1%",
+     "why": "50MA($51.72) 已下穿 200MA($120.65) 形成死亡交叉，現價位於所有均線之下，為標準空頭排列。",
      "pts": -16
     },
     {
      "metric": "斐波那契 / 一目均衡表 / Supertrend 共振",
      "value": "弱勢反彈 (<23.6%) | 雲下空頭 | 空頭壓制 (價在線下)",
-     "why": "反彈尚未收復 23.6%($36.90)，空方完全主導。 現價跌破雲帶下緣($59.49)，一目均衡表轉為空頭格局，雲底成為反壓。 Supertrend(10,3) 已翻空，壓力線位於 $48.60；SAR $45.28 位於價格上方，需站回才轉多。",
+     "why": "反彈尚未收復 23.6%($36.57)，空方完全主導。 現價跌破雲帶下緣($59.49)，一目均衡表轉為空頭格局，雲底成為反壓。 Supertrend(10,3) 已翻空，壓力線位於 $48.31；SAR $44.97 位於價格上方，需站回才轉多。",
      "pts": -10
     },
     {
@@ -19293,34 +19280,34 @@
      "pts": -8
     },
     {
-     "metric": "近 7 日利多 / 利空新聞比",
-     "value": "利多 82 則 vs 利空 108 則 (0.76x)",
-     "why": "主題：獲利了結/基本面利空×12、殖利率/通膨/關稅宏觀利空×11、宏觀緩和利多×7、訂單/資本支出利多×7、個股動能/買盤利多×6",
+     "metric": "成分股站上 20 / 50 / 200MA 比例",
+     "value": "25% / 19% / 31% | RSI<30 佔 0%",
+     "why": "16 檔核心半導體僅 25% 站在月線上，0% 已進入 RSI 超賣；廣度仍弱。",
      "pts": -6
     }
    ],
    "plan": {
-    "entry": "站回 $36.90 且量能比 >1 時第一批；或在 $32.72 上方分批試單（僅限反彈單）",
-    "stop": "收盤跌破 $32.72（近 10 日最低）",
-    "target": "$36.90（Fib 23.6% 反彈位 / VPVR POC 籌碼峰） → $37.37（20D VWAP / EMA5 / 20MA 月線）",
-    "risk_reward": 0.5,
+    "entry": "站回 $36.24 且量能比 >1 時第一批；或在 $32.70 上方分批試單（僅限反彈單）",
+    "stop": "收盤跌破 $32.70（近 10 日最低）",
+    "target": "$36.24（VPVR POC 籌碼峰 / EMA5 / Fib 23.6% 反彈位） → $36.99（20D VWAP / 20MA 月線）",
+    "risk_reward": 2.5,
     "max_size_pct": 25,
-    "stop_price": 32.72,
+    "stop_price": 32.7,
     "stop_label": "近 10 日最低",
-    "stop_dist_pct": -7.6,
-    "target1_price": 36.9,
-    "target1_label": "Fib 23.6% 反彈位 / VPVR POC 籌碼峰",
-    "target1_dist_pct": 4.2,
-    "target2_price": 37.37,
-    "target2_label": "20D VWAP / EMA5 / 20MA 月線",
-    "target2_dist_pct": 5.5
+    "stop_dist_pct": -3.0,
+    "target1_price": 36.24,
+    "target1_label": "VPVR POC 籌碼峰 / EMA5 / Fib 23.6% 反彈位",
+    "target1_dist_pct": 7.5,
+    "target2_price": 36.99,
+    "target2_label": "20D VWAP / 20MA 月線",
+    "target2_dist_pct": 9.8
    },
    "watch": [
-    "價格：守 $32.72（近 10 日最低）、攻 $36.90（Fib 23.6% 反彈位 / VPVR POC 籌碼峰）",
+    "價格：守 $32.70（近 10 日最低）、攻 $36.24（VPVR POC 籌碼峰 / EMA5 / Fib 23.6% 反彈位）",
     "期權：n/a 到期（Max Pain $n/a，P/C n/a）；Gamma 翻正位 $None",
     "情緒：Fear & Greed 40.8 是否回升 >25；VIX 16.82 與期限結構 0.849（<0.92 才算回穩）",
-    "板塊：16 檔成分股站上 20MA 比例 50% → 目標 >40%；大戶期權淨方向 n/a → 轉正",
-    "崩跌前兆分數 3 → 回落 <60"
+    "板塊：16 檔成分股站上 20MA 比例 25% → 目標 >40%；大戶期權淨方向 n/a → 轉正",
+    "崩跌前兆分數 6 → 回落 <60"
    ]
   }
  },
@@ -19387,7 +19374,7 @@
     "y30": 5.46,
     "fg": 31.1,
     "equity_pc": 0.73,
-    "crash_score": 63.8,
+    "crash_score": 63.7,
     "notes": "放量長黑 -16.4% (量能 1.0× 均量)；VIX 急升 +19%；VIX 期限結構走平；崩跌預警 64"
    },
    {
@@ -19406,8 +19393,8 @@
     "y30": 5.46,
     "fg": 26.0,
     "equity_pc": 0.71,
-    "crash_score": 67.5,
-    "notes": "VIX 期限結構走平；崩跌預警 68"
+    "crash_score": 67.4,
+    "notes": "VIX 期限結構走平；崩跌預警 67"
    },
    {
     "date": "2026-11-18",
@@ -19444,7 +19431,7 @@
     "y30": 5.4,
     "fg": 15.9,
     "equity_pc": 0.62,
-    "crash_score": 64.8,
+    "crash_score": 64.7,
     "notes": "放量長黑 -8.0% (量能 1.6× 均量)；VIX 急升 +16%；VIX 期限結構走平；F&G 極度恐懼 16；開高走低 (假突破)；崩跌預警 65"
    },
    {
@@ -19482,7 +19469,7 @@
     "y30": 5.29,
     "fg": 14.9,
     "equity_pc": 0.55,
-    "crash_score": 66.4,
+    "crash_score": 66.3,
     "notes": "反彈 +39.9%；VIX 期限結構走平；F&G 極度恐懼 15；崩跌預警 66"
    },
    {
@@ -19501,8 +19488,8 @@
     "y30": 5.3,
     "fg": 11.0,
     "equity_pc": 0.57,
-    "crash_score": 63.5,
-    "notes": "放量長黑 -24.6% (量能 1.6× 均量)；VIX 期限結構走平；F&G 極度恐懼 11；崩跌預警 64"
+    "crash_score": 63.4,
+    "notes": "放量長黑 -24.6% (量能 1.6× 均量)；VIX 期限結構走平；F&G 極度恐懼 11；崩跌預警 63"
    },
    {
     "date": "2026-11-25",
@@ -19520,7 +19507,7 @@
     "y30": 5.24,
     "fg": 20.9,
     "equity_pc": 0.64,
-    "crash_score": 66.4,
+    "crash_score": 66.3,
     "notes": "爆量 1.9×；VIX 期限結構走平；F&G 極度恐懼 21；崩跌預警 66"
    },
    {
@@ -19539,7 +19526,7 @@
     "y30": 5.33,
     "fg": 29.5,
     "equity_pc": 0.58,
-    "crash_score": 57.7,
+    "crash_score": 57.6,
     "notes": "反彈 +14.2%；VIX 期限結構走平；崩跌預警 58"
    },
    {
@@ -19558,7 +19545,7 @@
     "y30": 5.31,
     "fg": 30.0,
     "equity_pc": 0.57,
-    "crash_score": 49.9,
+    "crash_score": 49.8,
     "notes": "反彈 +8.3%；VIX 期限結構走平；崩跌預警 50"
    },
    {
@@ -19577,7 +19564,7 @@
     "y30": 5.41,
     "fg": 32.5,
     "equity_pc": 0.56,
-    "crash_score": 38.2,
+    "crash_score": 38.1,
     "notes": "反彈 +15.3%；SKEW 跳升至 153"
    },
    {
@@ -19691,7 +19678,7 @@
     "y30": 5.31,
     "fg": 27.9,
     "equity_pc": 0.62,
-    "crash_score": 31.3,
+    "crash_score": 31.2,
     "notes": "反彈 +10.4%"
    },
    {
@@ -19710,7 +19697,7 @@
     "y30": 5.3,
     "fg": 24.5,
     "equity_pc": 0.63,
-    "crash_score": 56.5,
+    "crash_score": 56.4,
     "notes": "放量長黑 -15.2% (量能 1.2× 均量)；VIX 急升 +27%；VIX 期限結構走平；F&G 極度恐懼 24；崩跌預警 56"
    },
    {
@@ -19748,7 +19735,7 @@
     "y30": 5.24,
     "fg": 25.8,
     "equity_pc": 0.67,
-    "crash_score": 31.3,
+    "crash_score": 31.2,
     "notes": "放量長黑 -9.0% (量能 0.9× 均量)；VIX 期限結構走平"
    },
    {
@@ -19767,7 +19754,7 @@
     "y30": 5.24,
     "fg": 24.0,
     "equity_pc": 0.66,
-    "crash_score": 29.7,
+    "crash_score": 29.6,
     "notes": "VIX 期限結構走平；F&G 極度恐懼 24；開高走低 (假突破)"
    },
    {
@@ -19805,7 +19792,7 @@
     "y30": 5.38,
     "fg": 37.4,
     "equity_pc": 0.58,
-    "crash_score": 20.9,
+    "crash_score": 20.8,
     "notes": "反彈 +25.4%"
    },
    {
@@ -19958,6 +19945,25 @@
     "fg": 47.2,
     "equity_pc": 0.63,
     "crash_score": 3.4,
+    "notes": ""
+   },
+   {
+    "date": "2026-12-31",
+    "close": 33.7,
+    "chg_pct": -4.86,
+    "volume_m": 165.9,
+    "rvol": 0.7,
+    "soxx_chg": -1.56,
+    "spy_chg": -0.85,
+    "vix": null,
+    "vix_ratio": null,
+    "skew": null,
+    "vvix": null,
+    "y10": 5.21,
+    "y30": 5.59,
+    "fg": 40.8,
+    "equity_pc": 0.55,
+    "crash_score": 6.5,
     "notes": ""
    }
   ],
@@ -20784,9 +20790,9 @@
    "declustered": true,
    "oos": "最近 40% 樣本（2023-05-01 起）",
    "ci": "Wilson 95%",
-   "sample": "2017-11-01 ~ 2026-12-30",
-   "bars": 2512,
-   "data_as_of": "2026-12-30",
+   "sample": "2017-11-01 ~ 2026-12-31",
+   "bars": 2513,
+   "data_as_of": "2026-12-31",
    "grades": "A 可靠：N≥30、OOS N≥10、OOS 勝率≥60% 且 ≥ 基準+5、PF≥1.5、IS/OOS 差≤12、鄰近參數皆優於基準；B 尚可：OOS ≥ 基準+3 且 PF≥1.2；C 無優勢；— 樣本不足（N<20 或 OOS<8）"
   },
   "signals": [
@@ -20825,13 +20831,13 @@
      "pf": 1.65
     },
     "base": {
-     "n": 2296,
+     "n": 2297,
      "win_pct": 54.2,
      "mean": 1.11
     },
     "base_oos": {
-     "n": 915,
-     "win_pct": 54.9,
+     "n": 916,
+     "win_pct": 54.8,
      "mean": 1.5
     },
     "edge_pts": -1.7,
@@ -20995,13 +21001,13 @@
      "pf": 1.32
     },
     "base": {
-     "n": 2296,
+     "n": 2297,
      "win_pct": 54.2,
      "mean": 1.11
     },
     "base_oos": {
-     "n": 915,
-     "win_pct": 54.9,
+     "n": 916,
+     "win_pct": 54.8,
      "mean": 1.5
     },
     "edge_pts": -9.0,
@@ -21128,9 +21134,9 @@
      "fired": false,
      "recent_dates": [],
      "pending": {
-      "price": 33.44,
+      "price": 33.57,
       "op": "<=",
-      "dist_pct": -5.6
+      "dist_pct": -0.4
      }
     },
     "last_signal": {
@@ -21175,14 +21181,14 @@
      "pf": 99.0
     },
     "base": {
-     "n": 2291,
+     "n": 2292,
      "win_pct": 55.9,
      "mean": 2.33
     },
     "base_oos": {
-     "n": 910,
+     "n": 911,
      "win_pct": 55.1,
-     "mean": 3.24
+     "mean": 3.23
     },
     "edge_pts": 10.8,
     "p_value": 0.5881,
@@ -21258,9 +21264,9 @@
      "fired": false,
      "recent_dates": [],
      "pending": {
-      "price": -0.44,
+      "price": 2.0,
       "op": "<=",
-      "dist_pct": -101.2
+      "dist_pct": -94.1
      }
     },
     "last_signal": {
@@ -21305,14 +21311,14 @@
      "pf": 0.88
     },
     "base": {
-     "n": 2291,
+     "n": 2292,
      "win_pct": 55.9,
      "mean": 2.33
     },
     "base_oos": {
-     "n": 910,
+     "n": 911,
      "win_pct": 55.1,
-     "mean": 3.24
+     "mean": 3.23
     },
     "edge_pts": -2.6,
     "p_value": 0.6917,
@@ -21468,13 +21474,13 @@
      "pf": 1.93
     },
     "base": {
-     "n": 2296,
+     "n": 2297,
      "win_pct": 54.2,
      "mean": 1.11
     },
     "base_oos": {
-     "n": 915,
-     "win_pct": 54.9,
+     "n": 916,
+     "win_pct": 54.8,
      "mean": 1.5
     },
     "edge_pts": 10.3,
@@ -21625,14 +21631,14 @@
      "pf": 1.83
     },
     "base": {
-     "n": 2294,
+     "n": 2295,
      "win_pct": 53.7,
-     "mean": 1.6
+     "mean": 1.59
     },
     "base_oos": {
-     "n": 913,
+     "n": 914,
      "win_pct": 54.2,
-     "mean": 2.19
+     "mean": 2.17
     },
     "edge_pts": 2.8,
     "p_value": 0.3315,
@@ -21788,14 +21794,14 @@
      "pf": 0.37
     },
     "base": {
-     "n": 2291,
+     "n": 2292,
      "win_pct": 55.9,
      "mean": 2.33
     },
     "base_oos": {
-     "n": 910,
+     "n": 911,
      "win_pct": 55.1,
-     "mean": 3.24
+     "mean": 3.23
     },
     "edge_pts": 10.8,
     "p_value": 0.4598,
@@ -21913,14 +21919,14 @@
      "pf": 1.37
     },
     "base": {
-     "n": 2281,
+     "n": 2282,
      "win_pct": 55.4,
-     "mean": 5.0
+     "mean": 4.99
     },
     "base_oos": {
-     "n": 900,
+     "n": 901,
      "win_pct": 54.4,
-     "mean": 6.94
+     "mean": 6.91
     },
     "edge_pts": -9.1,
     "p_value": 0.9069,
@@ -22029,9 +22035,9 @@
      "fired": false,
      "recent_dates": [],
      "pending": {
-      "price": 36.84,
+      "price": 35.05,
       "op": ">=",
-      "needs": "反彈嘗試第 11 日，量需 > 161M",
+      "needs": "反彈嘗試第 12 日，量需 > 166M",
       "dist_pct": 4.0
      }
     },
@@ -22077,14 +22083,14 @@
      "pf": 1.99
     },
     "base": {
-     "n": 2281,
+     "n": 2282,
      "win_pct": 55.4,
-     "mean": 5.0
+     "mean": 4.99
     },
     "base_oos": {
-     "n": 900,
+     "n": 901,
      "win_pct": 54.4,
-     "mean": 6.94
+     "mean": 6.91
     },
     "edge_pts": 8.7,
     "p_value": 0.1759,
@@ -22244,14 +22250,14 @@
      "pf": 1.54
     },
     "base": {
-     "n": 2281,
+     "n": 2282,
      "win_pct": 55.4,
-     "mean": 5.0
+     "mean": 4.99
     },
     "base_oos": {
-     "n": 900,
+     "n": 901,
      "win_pct": 54.4,
-     "mean": 6.94
+     "mean": 6.91
     },
     "edge_pts": -9.2,
     "p_value": 0.8738,
@@ -22399,14 +22405,14 @@
      "pf": 62.22
     },
     "base": {
-     "n": 2281,
+     "n": 2282,
      "win_pct": 55.4,
-     "mean": 5.0
+     "mean": 4.99
     },
     "base_oos": {
-     "n": 900,
+     "n": 901,
      "win_pct": 54.4,
-     "mean": 6.94
+     "mean": 6.91
     },
     "edge_pts": 2.5,
     "p_value": 0.5082,
@@ -22546,14 +22552,14 @@
      "pf": 1.24
     },
     "base": {
-     "n": 2291,
+     "n": 2292,
      "win_pct": 55.9,
      "mean": 2.33
     },
     "base_oos": {
-     "n": 910,
+     "n": 911,
      "win_pct": 55.1,
-     "mean": 3.24
+     "mean": 3.23
     },
     "edge_pts": -4.0,
     "p_value": 0.7327,
@@ -22670,15 +22676,15 @@
     "side": "long",
     "horizon": 10,
     "rule": "K 值在 20 以下由下往上穿越 D；10 個交易日後結算",
-    "n": 36,
-    "win_pct": 63.9,
+    "n": 37,
+    "win_pct": 62.2,
     "ci": [
-     47.6,
-     77.5
+     46.1,
+     75.9
     ],
-    "mean": 3.55,
-    "median": 7.21,
-    "pf": 1.5,
+    "mean": 3.03,
+    "median": 7.01,
+    "pf": 1.41,
     "worst": -46.4,
     "best": 39.7,
     "is": {
@@ -22687,27 +22693,27 @@
      "mean": 4.97
     },
     "oos": {
-     "n": 15,
-     "win_pct": 66.7,
+     "n": 16,
+     "win_pct": 62.5,
      "ci": [
-      41.7,
-      84.8
+      38.6,
+      81.5
      ],
-     "mean": 1.57,
-     "pf": 1.19
+     "mean": 0.49,
+     "pf": 1.06
     },
     "base": {
-     "n": 2291,
+     "n": 2292,
      "win_pct": 55.9,
      "mean": 2.33
     },
     "base_oos": {
-     "n": 910,
+     "n": 911,
      "win_pct": 55.1,
-     "mean": 3.24
+     "mean": 3.23
     },
-    "edge_pts": 8.0,
-    "p_value": 0.2135,
+    "edge_pts": 6.3,
+    "p_value": 0.2754,
     "significant": false,
     "by_year": [
      {
@@ -22760,23 +22766,23 @@
      },
      {
       "year": "2026",
-      "n": 4,
-      "win_pct": 25.0,
-      "mean": -22.4
+      "n": 5,
+      "win_pct": 20.0,
+      "mean": -21.1
      }
     ],
     "variants": [
      {
       "label": "K < 25",
-      "n": 43,
-      "win_pct": 60.5,
-      "mean": 1.35
+      "n": 44,
+      "win_pct": 59.1,
+      "mean": 0.96
      },
      {
       "label": "K < 15",
-      "n": 22,
-      "win_pct": 54.5,
-      "mean": -0.82
+      "n": 23,
+      "win_pct": 52.2,
+      "mean": -1.47
      }
     ],
     "variants_ok": false,
@@ -22790,19 +22796,19 @@
      "basis": "（以樣本內交易校準）勝利交易 75% 的最大逆向波動 ≤ 0.9×ATR → 停損 1.2×ATR"
     },
     "sim": {
-     "n": 15,
-     "win_pct": 60.0,
-     "expectancy_r": 0.2,
-     "pf": 1.63,
+     "n": 16,
+     "win_pct": 56.2,
+     "expectancy_r": 0.15,
+     "pf": 1.44,
      "stop_atr": 1.2,
      "target_r": 1.5,
      "scope": "樣本外（停損以樣本內校準）"
     },
     "sim_all_in_sample": {
-     "n": 36,
-     "win_pct": 52.8,
-     "expectancy_r": 0.15,
-     "pf": 1.37,
+     "n": 37,
+     "win_pct": 51.4,
+     "expectancy_r": 0.13,
+     "pf": 1.31,
      "stop_atr": 1.2,
      "target_r": 1.5
     },
@@ -22820,20 +22826,16 @@
     },
     "dd15": null,
     "today": {
-     "state": "recent",
+     "state": "off",
      "fired": false,
-     "recent_dates": [
-      "2026-12-16"
-     ],
+     "recent_dates": [],
      "pending": null
     },
     "last_signal": {
-     "date": "2026-11-27",
-     "ret": -13.6
+     "date": "2026-12-16",
+     "ret": -15.7
     },
-    "open_trades": [
-     "2026-12-16"
-    ],
+    "open_trades": [],
     "q_value": 0.9399
    },
    {
@@ -22871,14 +22873,14 @@
      "pf": 3.45
     },
     "base": {
-     "n": 2281,
+     "n": 2282,
      "win_pct": 55.4,
-     "mean": 5.0
+     "mean": 4.99
     },
     "base_oos": {
-     "n": 900,
+     "n": 901,
      "win_pct": 54.4,
-     "mean": 6.94
+     "mean": 6.91
     },
     "edge_pts": -1.2,
     "p_value": 0.6303,
@@ -23015,14 +23017,14 @@
      "pf": 99.0
     },
     "base": {
-     "n": 2281,
+     "n": 2282,
      "win_pct": 55.4,
-     "mean": 5.0
+     "mean": 4.99
     },
     "base_oos": {
-     "n": 900,
+     "n": 901,
      "win_pct": 54.4,
-     "mean": 6.94
+     "mean": 6.91
     },
     "edge_pts": 22.9,
     "p_value": 0.0204,
@@ -23174,14 +23176,14 @@
      "pf": 2.15
     },
     "base": {
-     "n": 2291,
+     "n": 2292,
      "win_pct": 44.1,
      "mean": 2.33
     },
     "base_oos": {
-     "n": 910,
+     "n": 911,
      "win_pct": 44.9,
-     "mean": 3.24
+     "mean": 3.23
     },
     "edge_pts": -3.7,
     "p_value": 0.7422,
@@ -23258,8 +23260,8 @@
     "dyn": null,
     "dd15": {
      "rate_pct": 44.7,
-     "base_pct": 51.4,
-     "p_value": 0.8571,
+     "base_pct": 51.5,
+     "p_value": 0.8602,
      "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
     },
     "today": {
@@ -23310,14 +23312,14 @@
      "pf": 2.18
     },
     "base": {
-     "n": 2291,
+     "n": 2292,
      "win_pct": 44.1,
      "mean": 2.33
     },
     "base_oos": {
-     "n": 910,
+     "n": 911,
      "win_pct": 44.9,
-     "mean": 3.24
+     "mean": 3.23
     },
     "edge_pts": 1.2,
     "p_value": 0.4589,
@@ -23407,8 +23409,8 @@
     "dyn": null,
     "dd15": {
      "rate_pct": 50.7,
-     "base_pct": 51.4,
-     "p_value": 0.5961,
+     "base_pct": 51.5,
+     "p_value": 0.6029,
      "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
     },
     "today": {
@@ -23416,9 +23418,9 @@
      "fired": false,
      "recent_dates": [],
      "pending": {
-      "price": 25.64,
+      "price": 26.32,
       "op": "<",
-      "dist_pct": -27.6
+      "dist_pct": -21.9
      }
     },
     "last_signal": {
@@ -23463,14 +23465,14 @@
      "pf": 2.02
     },
     "base": {
-     "n": 2281,
+     "n": 2282,
      "win_pct": 44.6,
-     "mean": 5.0
+     "mean": 4.99
     },
     "base_oos": {
-     "n": 900,
+     "n": 901,
      "win_pct": 45.6,
-     "mean": 6.94
+     "mean": 6.91
     },
     "edge_pts": -12.5,
     "p_value": 0.9372,
@@ -23554,8 +23556,8 @@
     "dyn": null,
     "dd15": {
      "rate_pct": 32.1,
-     "base_pct": 51.4,
-     "p_value": 0.9877,
+     "base_pct": 51.5,
+     "p_value": 0.988,
      "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
     },
     "today": {
@@ -23606,14 +23608,14 @@
      "pf": 2.73
     },
     "base": {
-     "n": 2291,
+     "n": 2292,
      "win_pct": 44.1,
      "mean": 2.33
     },
     "base_oos": {
-     "n": 910,
+     "n": 911,
      "win_pct": 44.9,
-     "mean": 3.24
+     "mean": 3.23
     },
     "edge_pts": -4.6,
     "p_value": 0.7685,
@@ -23697,8 +23699,8 @@
     "dyn": null,
     "dd15": {
      "rate_pct": 47.4,
-     "base_pct": 51.4,
-     "p_value": 0.7452,
+     "base_pct": 51.5,
+     "p_value": 0.7492,
      "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
     },
     "today": {
@@ -23753,14 +23755,14 @@
      "pf": 4.27
     },
     "base": {
-     "n": 2291,
+     "n": 2292,
      "win_pct": 44.1,
      "mean": 2.33
     },
     "base_oos": {
-     "n": 910,
+     "n": 911,
      "win_pct": 44.9,
-     "mean": 3.24
+     "mean": 3.23
     },
     "edge_pts": 5.9,
     "p_value": 0.502,
@@ -23820,8 +23822,8 @@
     "dyn": null,
     "dd15": {
      "rate_pct": 62.5,
-     "base_pct": 51.4,
-     "p_value": 0.3943,
+     "base_pct": 51.5,
+     "p_value": 0.3966,
      "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
     },
     "today": {
@@ -23872,14 +23874,14 @@
      "pf": 1.83
     },
     "base": {
-     "n": 2291,
+     "n": 2292,
      "win_pct": 44.1,
      "mean": 2.33
     },
     "base_oos": {
-     "n": 910,
+     "n": 911,
      "win_pct": 44.9,
-     "mean": 3.24
+     "mean": 3.23
     },
     "edge_pts": -0.3,
     "p_value": 0.5703,
@@ -23969,8 +23971,8 @@
     "dyn": null,
     "dd15": {
      "rate_pct": 53.1,
-     "base_pct": 51.4,
-     "p_value": 0.4405,
+     "base_pct": 51.5,
+     "p_value": 0.4468,
      "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
     },
     "today": {
@@ -24021,14 +24023,14 @@
      "pf": 3.32
     },
     "base": {
-     "n": 2291,
+     "n": 2292,
      "win_pct": 44.1,
      "mean": 2.33
     },
     "base_oos": {
-     "n": 910,
+     "n": 911,
      "win_pct": 44.9,
-     "mean": 3.24
+     "mean": 3.23
     },
     "edge_pts": -6.6,
     "p_value": 0.8234,
@@ -24106,19 +24108,15 @@
     "dyn": null,
     "dd15": {
      "rate_pct": 59.4,
-     "base_pct": 51.4,
-     "p_value": 0.2345,
+     "base_pct": 51.5,
+     "p_value": 0.238,
      "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
     },
     "today": {
-     "state": "pending",
+     "state": "off",
      "fired": false,
      "recent_dates": [],
-     "pending": {
-      "price": null,
-      "op": "",
-      "needs": "需 VIX/VIX3M ≥ 1.0（目前 0.880）"
-     }
+     "pending": null
     },
     "last_signal": {
      "date": "2026-12-10",
@@ -24162,14 +24160,14 @@
      "pf": 0.55
     },
     "base": {
-     "n": 2281,
+     "n": 2282,
      "win_pct": 44.6,
-     "mean": 5.0
+     "mean": 4.99
     },
     "base_oos": {
-     "n": 900,
+     "n": 901,
      "win_pct": 45.6,
-     "mean": 6.94
+     "mean": 6.91
     },
     "edge_pts": -1.7,
     "p_value": 0.6757,
@@ -24222,8 +24220,8 @@
     "dyn": null,
     "dd15": {
      "rate_pct": 42.9,
-     "base_pct": 51.4,
-     "p_value": 0.7958,
+     "base_pct": 51.5,
+     "p_value": 0.7973,
      "definition": "訊號後 20 個交易日內自次日開盤回撤 ≥ 15% 的比例"
     },
     "today": {
@@ -24255,8 +24253,7 @@
     "rsi2_lt5_any",
     "rsi14_lt25",
     "ftd",
-    "chandelier_3atr",
-    "vix_term_invert_first"
+    "chandelier_3atr"
    ],
    "fired_long_ab": [],
    "fired_exit_ab": [],
@@ -24272,27 +24269,27 @@
     "band_pct": 0.0,
     "confirm_days": 1,
     "years": 9.1,
-    "sample": "2017-11-01 ~ 2026-12-30",
+    "sample": "2017-11-01 ~ 2026-12-31",
     "strategy": {
      "cagr_pct": 8.5,
      "max_dd_pct": -76.6,
      "final_multiple": 2.1
     },
     "buy_hold": {
-     "cagr_pct": 15.0,
+     "cagr_pct": 14.4,
      "max_dd_pct": -90.5,
-     "final_multiple": 3.59
+     "final_multiple": 3.42
     },
     "time_in_market_pct": 63.0,
     "switches": 91,
     "today": {
      "position": "空手 / 現金",
      "in_market": false,
-     "signal_close": 35.42,
-     "sma200": 120.75,
-     "dist_pct": -70.7,
-     "exit_below": 120.75,
-     "enter_above": 120.75
+     "signal_close": 33.7,
+     "sma200": 120.65,
+     "dist_pct": -72.1,
+     "exit_below": 120.65,
+     "enter_above": 120.65
     }
    },
    "sma200_band3": {
@@ -24300,27 +24297,27 @@
     "band_pct": 3.0,
     "confirm_days": 1,
     "years": 9.1,
-    "sample": "2017-11-01 ~ 2026-12-30",
+    "sample": "2017-11-01 ~ 2026-12-31",
     "strategy": {
      "cagr_pct": 13.8,
      "max_dd_pct": -75.9,
      "final_multiple": 3.27
     },
     "buy_hold": {
-     "cagr_pct": 15.0,
+     "cagr_pct": 14.4,
      "max_dd_pct": -90.5,
-     "final_multiple": 3.59
+     "final_multiple": 3.42
     },
     "time_in_market_pct": 64.0,
     "switches": 45,
     "today": {
      "position": "空手 / 現金",
      "in_market": false,
-     "signal_close": 35.42,
-     "sma200": 120.75,
-     "dist_pct": -70.7,
-     "exit_below": 117.13,
-     "enter_above": 124.38
+     "signal_close": 33.7,
+     "sma200": 120.65,
+     "dist_pct": -72.1,
+     "exit_below": 117.03,
+     "enter_above": 124.27
     }
    },
    "grid": [
@@ -24329,27 +24326,27 @@
      "band_pct": 0.0,
      "confirm_days": 1,
      "years": 9.1,
-     "sample": "2017-11-01 ~ 2026-12-30",
+     "sample": "2017-11-01 ~ 2026-12-31",
      "strategy": {
       "cagr_pct": 8.5,
       "max_dd_pct": -76.6,
       "final_multiple": 2.1
      },
      "buy_hold": {
-      "cagr_pct": 15.0,
+      "cagr_pct": 14.4,
       "max_dd_pct": -90.5,
-      "final_multiple": 3.59
+      "final_multiple": 3.42
      },
      "time_in_market_pct": 63.0,
      "switches": 91,
      "today": {
       "position": "空手 / 現金",
       "in_market": false,
-      "signal_close": 35.42,
-      "sma200": 120.75,
-      "dist_pct": -70.7,
-      "exit_below": 120.75,
-      "enter_above": 120.75
+      "signal_close": 33.7,
+      "sma200": 120.65,
+      "dist_pct": -72.1,
+      "exit_below": 120.65,
+      "enter_above": 120.65
      }
     },
     {
@@ -24357,27 +24354,27 @@
      "band_pct": 3.0,
      "confirm_days": 1,
      "years": 9.1,
-     "sample": "2017-11-01 ~ 2026-12-30",
+     "sample": "2017-11-01 ~ 2026-12-31",
      "strategy": {
       "cagr_pct": 13.8,
       "max_dd_pct": -75.9,
       "final_multiple": 3.27
      },
      "buy_hold": {
-      "cagr_pct": 15.0,
+      "cagr_pct": 14.4,
       "max_dd_pct": -90.5,
-      "final_multiple": 3.59
+      "final_multiple": 3.42
      },
      "time_in_market_pct": 64.0,
      "switches": 45,
      "today": {
       "position": "空手 / 現金",
       "in_market": false,
-      "signal_close": 35.42,
-      "sma200": 120.75,
-      "dist_pct": -70.7,
-      "exit_below": 117.13,
-      "enter_above": 124.38
+      "signal_close": 33.7,
+      "sma200": 120.65,
+      "dist_pct": -72.1,
+      "exit_below": 117.03,
+      "enter_above": 124.27
      }
     },
     {
@@ -24385,27 +24382,27 @@
      "band_pct": 3.0,
      "confirm_days": 2,
      "years": 9.1,
-     "sample": "2017-11-01 ~ 2026-12-30",
+     "sample": "2017-11-01 ~ 2026-12-31",
      "strategy": {
       "cagr_pct": 20.2,
       "max_dd_pct": -74.3,
       "final_multiple": 5.37
      },
      "buy_hold": {
-      "cagr_pct": 15.0,
+      "cagr_pct": 14.4,
       "max_dd_pct": -90.5,
-      "final_multiple": 3.59
+      "final_multiple": 3.42
      },
      "time_in_market_pct": 64.0,
      "switches": 29,
      "today": {
       "position": "空手 / 現金",
       "in_market": false,
-      "signal_close": 35.42,
-      "sma200": 120.75,
-      "dist_pct": -70.7,
-      "exit_below": 117.13,
-      "enter_above": 124.38
+      "signal_close": 33.7,
+      "sma200": 120.65,
+      "dist_pct": -72.1,
+      "exit_below": 117.03,
+      "enter_above": 124.27
      }
     },
     {
@@ -24413,27 +24410,27 @@
      "band_pct": 0.0,
      "confirm_days": 1,
      "years": 9.1,
-     "sample": "2017-11-01 ~ 2026-12-30",
+     "sample": "2017-11-01 ~ 2026-12-31",
      "strategy": {
       "cagr_pct": 22.1,
       "max_dd_pct": -79.2,
       "final_multiple": 6.2
      },
      "buy_hold": {
-      "cagr_pct": 15.0,
+      "cagr_pct": 14.4,
       "max_dd_pct": -90.5,
-      "final_multiple": 3.59
+      "final_multiple": 3.42
      },
      "time_in_market_pct": 77.0,
      "switches": 61,
      "today": {
       "position": "空手 / 現金",
       "in_market": false,
-      "signal_close": 137.82,
-      "sma200": 163.82,
-      "dist_pct": -15.9,
-      "exit_below": 163.82,
-      "enter_above": 163.82
+      "signal_close": 135.67,
+      "sma200": 163.93,
+      "dist_pct": -17.2,
+      "exit_below": 163.93,
+      "enter_above": 163.93
      }
     },
     {
@@ -24441,27 +24438,27 @@
      "band_pct": 3.0,
      "confirm_days": 1,
      "years": 9.1,
-     "sample": "2017-11-01 ~ 2026-12-30",
+     "sample": "2017-11-01 ~ 2026-12-31",
      "strategy": {
       "cagr_pct": 15.2,
       "max_dd_pct": -86.3,
       "final_multiple": 3.65
      },
      "buy_hold": {
-      "cagr_pct": 15.0,
+      "cagr_pct": 14.4,
       "max_dd_pct": -90.5,
-      "final_multiple": 3.59
+      "final_multiple": 3.42
      },
      "time_in_market_pct": 76.0,
      "switches": 25,
      "today": {
       "position": "空手 / 現金",
       "in_market": false,
-      "signal_close": 137.82,
-      "sma200": 163.82,
-      "dist_pct": -15.9,
-      "exit_below": 158.91,
-      "enter_above": 168.74
+      "signal_close": 135.67,
+      "sma200": 163.93,
+      "dist_pct": -17.2,
+      "exit_below": 159.02,
+      "enter_above": 168.85
      }
     },
     {
@@ -24469,27 +24466,27 @@
      "band_pct": 5.0,
      "confirm_days": 1,
      "years": 9.1,
-     "sample": "2017-11-01 ~ 2026-12-30",
+     "sample": "2017-11-01 ~ 2026-12-31",
      "strategy": {
       "cagr_pct": 25.2,
       "max_dd_pct": -77.8,
       "final_multiple": 7.8
      },
      "buy_hold": {
-      "cagr_pct": 15.0,
+      "cagr_pct": 14.4,
       "max_dd_pct": -90.5,
-      "final_multiple": 3.59
+      "final_multiple": 3.42
      },
      "time_in_market_pct": 77.0,
      "switches": 11,
      "today": {
       "position": "空手 / 現金",
       "in_market": false,
-      "signal_close": 137.82,
-      "sma200": 163.82,
-      "dist_pct": -15.9,
-      "exit_below": 155.63,
-      "enter_above": 172.01
+      "signal_close": 135.67,
+      "sma200": 163.93,
+      "dist_pct": -17.2,
+      "exit_below": 155.74,
+      "enter_above": 172.13
      }
     },
     {
@@ -24497,38 +24494,38 @@
      "band_pct": 3.0,
      "confirm_days": 2,
      "years": 9.1,
-     "sample": "2017-11-01 ~ 2026-12-30",
+     "sample": "2017-11-01 ~ 2026-12-31",
      "strategy": {
       "cagr_pct": 17.6,
       "max_dd_pct": -86.4,
       "final_multiple": 4.41
      },
      "buy_hold": {
-      "cagr_pct": 15.0,
+      "cagr_pct": 14.4,
       "max_dd_pct": -90.5,
-      "final_multiple": 3.59
+      "final_multiple": 3.42
      },
      "time_in_market_pct": 77.0,
      "switches": 15,
      "today": {
       "position": "空手 / 現金",
       "in_market": false,
-      "signal_close": 137.82,
-      "sma200": 163.82,
-      "dist_pct": -15.9,
-      "exit_below": 158.91,
-      "enter_above": 168.74
+      "signal_close": 135.67,
+      "sma200": 163.93,
+      "dist_pct": -17.2,
+      "exit_below": 159.02,
+      "enter_above": 168.85
      }
     }
    ],
    "note": "同一套 200 日線濾網，分別用 SOXL 自身與標的指數當訊號；無交易成本，帶寬敏感度高，請看整張表而非單一數字"
   },
-  "atr14": 6.31,
-  "atr_pct": 17.81,
+  "atr14": 6.05,
+  "atr_pct": 17.96,
   "ews_today": {
-   "date": "2026-12-30",
-   "score": 3.4,
-   "raw": 1.8,
+   "date": "2026-12-31",
+   "score": 6.5,
+   "raw": 3.7,
    "zone": "低風險 (症狀負荷低於歷史 60%)；價已在 200MA 之下，此分數代表『壓力持續度』而非新頂部前兆",
    "n_active": 0,
    "above_200": false
@@ -24541,39 +24538,39 @@
   "headline": "⛔ 不開新倉：沒有驗證過的買點成立；下面是觸發後才執行的條件計畫",
   "entry": {
    "type": "conditional",
-   "price": 36.9,
-   "rule": "收盤站上 Fib 23.6% 反彈位 / VPVR POC 籌碼峰 $36.90 且量能 RVOL ≥ 1.2 → 條件成立後次日開盤進場（反彈單）",
+   "price": 36.24,
+   "rule": "收盤站上 VPVR POC 籌碼峰 / EMA5 / Fib 23.6% 反彈位 $36.24 且量能 RVOL ≥ 1.2 → 條件成立後次日開盤進場（反彈單）",
    "signal": null
   },
   "stop": {
-   "price": 29.33,
-   "dist_pct": -20.5,
+   "price": 28.98,
+   "dist_pct": -20.0,
    "k_atr": 1.2,
-   "atr14": 6.31,
+   "atr14": 6.05,
    "kind": "atr",
-   "basis": "1.2×ATR14（ATR $6.31）；結構支撐 近 10 日最低 $32.72 太近（< 0.8×ATR）不採用"
+   "basis": "1.2×ATR14（ATR $6.05）；結構支撐 近 10 日最低 $32.70 太近（< 0.8×ATR）不採用"
   },
   "t1": {
-   "price": 44.51,
+   "price": 43.97,
    "label": "Fib 38.2% 反彈位",
-   "rr": 1.01,
+   "rr": 1.06,
    "synthetic": false
   },
   "t2": {
-   "price": 52.99,
+   "price": 51.72,
    "label": "50MA 季線",
-   "rr": 2.12,
+   "rr": 2.13,
    "synthetic": false
   },
-  "rr_t1": 1.01,
-  "rr_t2": 2.12,
-  "rr_blend": 1.56,
+  "rr_t1": 1.06,
+  "rr_t2": 2.13,
+  "rr_blend": 1.59,
   "min_rr": 1.5,
   "trade_if_entry": null,
   "size": {
    "pct": 0.0,
-   "if_triggered_pct": 4.9,
-   "risk_based_pct": 4.9,
+   "if_triggered_pct": 5.0,
+   "risk_based_pct": 5.0,
    "verdict_cap_pct": 25.0,
    "risk_per_trade_pct": 1.0,
    "three_stops_pct": -3.0
@@ -24584,27 +24581,27 @@
    "kind": "fixed"
   },
   "invalidation": [
-   "收盤 < $29.33（停損，唯一的出場價）",
+   "收盤 < $28.98（停損，唯一的出場價）",
    "VIX/VIX3M ≥ 1.0（目前 0.849）",
-   "崩跌前兆分數 ≥ 80（目前 3）"
+   "崩跌前兆分數 ≥ 80（目前 6）"
   ],
   "signals_fired": [],
   "signals_pending": [],
   "holder": {
-   "hard_stop": 29.33,
+   "hard_stop": 28.98,
    "hard_stop_label": "1.2×ATR 停損",
-   "trail_stop": 25.64,
-   "trail_rule": "吊燈出場：22 日高 $48.67 − 3×ATR22 $7.68",
+   "trail_stop": 26.32,
+   "trail_rule": "吊燈出場：22 日高 $48.67 − 3×ATR22 $7.45",
    "trail_breached": false,
-   "trail_note": "移動停損 $25.64（距現價 -27.6%），每日隨 22 日高上移、不下移",
+   "trail_note": "移動停損 $26.32（距現價 -21.9%），每日隨 22 日高上移、不下移",
    "reduce_into": [
     {
-     "price": 36.9,
-     "label": "Fib 23.6% 反彈位 / VPVR POC 籌碼峰"
+     "price": 36.24,
+     "label": "VPVR POC 籌碼峰 / EMA5 / Fib 23.6% 反彈位"
     },
     {
-     "price": 37.37,
-     "label": "20D VWAP / EMA5 / 20MA 月線 / 布林中軌"
+     "price": 36.99,
+     "label": "20D VWAP / 20MA 月線 / 布林中軌"
     }
    ],
    "exit_signals_fired": [],
@@ -24612,24 +24609,24 @@
     "拋物線噴出"
    ],
    "edge_note": "歷史上沒有任何賣出訊號的命中率顯著高於基準，停損是保險不是預測；賣出訊號只用來決定減碼節奏。",
-   "verdict_action": "📉 減碼至少一半，剩下的部位跌破 $32.72 全出；不要攤平 3 倍槓桿。反彈到 $36.90～$37.37 是減碼點，不是加碼點。"
+   "verdict_action": "📉 減碼至少一半，剩下的部位跌破 $32.70 全出；不要攤平 3 倍槓桿。反彈到 $36.24～$36.99 是減碼點，不是加碼點。"
   },
   "regime": {
    "soxl_own": {
     "in_market": false,
-    "sma200": 120.75,
-    "dist_pct": -70.7,
+    "sma200": 120.65,
+    "dist_pct": -72.1,
     "cagr_pct": 8.5,
     "switches": 91
    },
    "underlying": {
     "series": "SOXX",
     "in_market": false,
-    "sma200": 163.82,
-    "signal_close": 137.82,
-    "dist_pct": -15.9,
-    "exit_below": 158.91,
-    "enter_above": 168.74,
+    "sma200": 163.93,
+    "signal_close": 135.67,
+    "dist_pct": -17.2,
+    "exit_below": 159.02,
+    "enter_above": 168.85,
     "cagr_pct": 17.6,
     "max_dd_pct": -86.4,
     "switches": 15,
@@ -24639,14 +24636,14 @@
   },
   "explain": [
    "今天沒有任何 A/B 級買進訊號成立，也沒有觸發價在 8% 內的待觸發訊號：不開新倉。下面的計畫是『如果觸發才執行』的條件單。",
-   "停損 $29.33（-20.5%）：1.2×ATR14（ATR $6.31）；結構支撐 近 10 日最低 $32.72 太近（< 0.8×ATR）不採用。這是唯一的出場價，新倉與舊倉都用它；勝利交易 75% 的最大逆向波動在 1.2×ATR 以內，比這更緊會砍掉贏家。",
-   "目標：T1 Fib 38.2% 反彈位 $44.51（1.01R）、T2 50MA 季線 $52.99（2.12R），加權 1.56R。",
-   "倉位：每筆只冒 1.0% 帳戶風險 ÷ 停損距離 20.5% = 4.9% 帳戶；評級上限 25% → 觸發後採 4.9%。連續 3 次停損 = −3% 帳戶。"
+   "停損 $28.98（-20.0%）：1.2×ATR14（ATR $6.05）；結構支撐 近 10 日最低 $32.70 太近（< 0.8×ATR）不採用。這是唯一的出場價，新倉與舊倉都用它；勝利交易 75% 的最大逆向波動在 1.2×ATR 以內，比這更緊會砍掉贏家。",
+   "目標：T1 Fib 38.2% 反彈位 $43.97（1.06R）、T2 50MA 季線 $51.72（2.13R），加權 1.59R。",
+   "倉位：每筆只冒 1.0% 帳戶風險 ÷ 停損距離 20.0% = 5.0% 帳戶；評級上限 25% → 觸發後採 5.0%。連續 3 次停損 = −3% 帳戶。"
   ],
   "method": "停損 = 進場下方最近的結構支撐（需 ≥ 0.8×ATR），太近則用 1.2×ATR（或訊號校準 k）；同一價位也是持有者的硬停損。T1/T2 = 進場上方首個 ≥1R / ≥2R 的壓力；加權風報比 ≥ 1.5 才算可交易；倉位 = 1.0% 帳戶風險 ÷ 停損距離，受評級上限約束。"
  },
  "dashboard": {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "gauges": [
    {
     "key": "add_on",
@@ -24656,7 +24653,7 @@
     "light": "red",
     "emoji": "🔴",
     "meaning": "評級偏空：加碼就是攤平三倍槓桿，SOXL 單日可 ±15%。只能減碼或等買訊。",
-    "detail": "反彈到 $36.90 / $37.37 先減碼；跌破 $29.33 全出",
+    "detail": "反彈到 $36.24 / $36.99 先減碼；跌破 $28.98 全出",
     "fields": [
      "trade_plan.side",
      "trade_plan.tradeable",
@@ -24689,12 +24686,12 @@
    {
     "key": "soxx",
     "title": "費半（SOXX）整體走向",
-    "value": "空頭｜$137.82（-1.54%）",
-    "short": "空頭 -5%/20日",
+    "value": "空頭｜$135.67（-1.56%）",
+    "short": "空頭 -4%/20日",
     "light": "red",
     "emoji": "🔴",
     "meaning": "費半空頭：SOXL 的反彈多半是空頭回補，T1 / T2 當減碼點。",
-    "detail": "5 日 -2.0%、20 日 -4.9%；距 20MA -0.6%、50MA -4.8%、200MA -15.9%；16 檔成分股站上 50MA 18.8%、200MA 31.2%；年線濾網：空手（出場線 $158.91）",
+    "detail": "5 日 -5.2%、20 日 -3.9%；距 20MA -1.9%、50MA -5.9%、200MA -17.2%；16 檔成分股站上 50MA 18.8%、200MA 31.2%；年線濾網：空手（出場線 $159.02）",
     "fields": [
      "soxx_stats",
      "breadth.above_sma50_pct",
@@ -24720,12 +24717,12 @@
    {
     "key": "put_call",
     "title": "Put/Call",
-    "value": "SOXL 成交 None（n/a）｜全市場個股 0.63（1 年第 68 百分位）",
-    "short": "SOXL None，個股第 68 百分位",
+    "value": "SOXL 成交 None（n/a）｜全市場個股 0.55（1 年第 19 百分位）",
+    "short": "SOXL None，個股第 19 百分位",
     "light": "green",
     "emoji": "🟢",
     "meaning": "中性區：期權市場沒有極端恐慌，也沒有自滿。P/C 越高代表買 Put 避險越多。",
-    "detail": "SOXL 未平倉 P/C None；全市場總 P/C 0.98（偏避險 (0.9-1.1)）；個股 P/C 讀法 中性 (0.55-0.70)",
+    "detail": "SOXL 未平倉 P/C None；全市場總 P/C 0.95（偏避險 (0.9-1.1)）；個股 P/C 讀法 中性 (0.55-0.70)",
     "fields": [
      "options.pc_vol_ratio",
      "options.pc_oi_ratio",
@@ -24738,8 +24735,8 @@
    {
     "key": "crash",
     "title": "崩跌指數",
-    "value": "3 / 100（低）",
-    "short": "3/100 低",
+    "value": "6 / 100（低）",
+    "short": "6/100 低",
     "light": "green",
     "emoji": "🟢",
     "meaning": "分數低不代表安全：價已在年線下，這個分數量的是「壓力持續度」，不是新頂部前兆。",
@@ -24787,8 +24784,8 @@
     "category": "4. 板塊廣度 (Heat Map Breadth)",
     "short": "廣度",
     "weight": 10,
-    "score": 0.0,
-    "grade": "C"
+    "score": -0.6,
+    "grade": "D"
    },
    {
     "category": "5. 宏觀跨資產 (Macro)",
@@ -24817,7 +24814,7 @@
    "rows": [
     {
      "voice": "量化評級（24 因子）",
-     "reading": "賣出 / 減碼（綜合 -0.45）",
+     "reading": "賣出 / 減碼（綜合 -0.52）",
      "tone": "bear",
      "field": "verdict"
     },
@@ -24848,27 +24845,27 @@
   "soxx_stats": {
    "available": true,
    "source": "nasdaq_10y",
-   "date": "2026-12-30",
-   "close": 137.82,
-   "ret_1d": -1.54,
-   "ret_5d": -1.98,
-   "ret_20d": -4.86,
-   "sma20": 138.62,
-   "sma50": 144.83,
-   "sma200": 163.82,
-   "dist_sma20_pct": -0.6,
-   "dist_sma50_pct": -4.8,
-   "dist_sma200_pct": -15.9,
+   "date": "2026-12-31",
+   "close": 135.67,
+   "ret_1d": -1.56,
+   "ret_5d": -5.21,
+   "ret_20d": -3.89,
+   "sma20": 138.35,
+   "sma50": 144.21,
+   "sma200": 163.93,
+   "dist_sma20_pct": -1.9,
+   "dist_sma50_pct": -5.9,
+   "dist_sma200_pct": -17.2,
    "above_sma20": false,
    "above_sma50": false,
    "above_sma200": false,
    "high_20d": 148.78,
    "low_20d": 128.4,
-   "drawdown_52w_pct": -36.9,
+   "drawdown_52w_pct": -37.9,
    "trend": "空頭（年線與短均線都在頭上）",
    "light": "red"
   },
-  "one_liner": "加碼：🔴 不能加碼｜宏觀：🔴 偏空，有旗標｜費半：🔴 空頭 -5%/20日｜大戶：⚪ 資料不足｜P/C：🟢 SOXL None，個股第 68 百分位｜崩跌：🟢 3/100 低",
+  "one_liner": "加碼：🔴 不能加碼｜宏觀：🔴 偏空，有旗標｜費半：🔴 空頭 -4%/20日｜大戶：⚪ 資料不足｜P/C：🟢 SOXL None，個股第 19 百分位｜崩跌：🟢 6/100 低",
   "method": "六個儀表全部由既有欄位推導（欄位名在每個儀表的 fields）；燈號規則寫在 soxl_quant/dashboard.py；因子等級 = 24 因子評分表的 7 個類別平均分對應 A+（≥1.5）… F（<−1.0），借用 Seeking Alpha 因子等級的呈現方式，不是 Seeking Alpha 的評級。"
  },
  "stress_chart": {
@@ -24876,7 +24873,7 @@
   "available": true,
   "source": "pipeline",
   "symbol": "SOXL",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "data_final": true,
   "daily": {
    "columns": [
@@ -24891,7 +24888,7 @@
     "crash",
     "spike"
    ],
-   "n": 647,
+   "n": 648,
    "date": [
     "2024-06-03",
     "2024-06-04",
@@ -25539,7 +25536,8 @@
     "2026-12-24",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "open": [
     50.81,
@@ -26188,7 +26186,8 @@
     39.45,
     36.9,
     38.07,
-    37.86
+    37.86,
+    34.69
    ],
    "high": [
     50.93,
@@ -26837,7 +26836,8 @@
     40.6,
     40.2,
     39.08,
-    38.17
+    38.17,
+    35.4
    ],
    "low": [
     46.12,
@@ -27486,7 +27486,8 @@
     37.94,
     36.41,
     36.66,
-    34.56
+    34.56,
+    32.7
    ],
    "close": [
     48.59,
@@ -28135,7 +28136,8 @@
     38.77,
     39.64,
     37.2,
-    35.42
+    35.42,
+    33.7
    ],
    "volume": [
     53127300,
@@ -28784,7 +28786,8 @@
     114507200,
     168371300,
     137419900,
-    161214900
+    161214900,
+    165857300
    ],
    "vol_avg20": [
     49594790,
@@ -29433,7 +29436,8 @@
     259604275,
     253493945,
     246944975,
-    241270400
+    241270400,
+    237211050
    ],
    "vix": [
     13.11,
@@ -30082,21 +30086,22 @@
     14.82,
     15.43,
     15.55,
-    16.82
+    16.82,
+    null
    ],
    "crash": [
-    64.8,
+    64.7,
     59.3,
-    64.8,
+    64.7,
     50.9,
-    38.7,
+    38.6,
     45.2,
-    67.9,
+    67.8,
     84.6,
     88.4,
     82.4,
     90.4,
-    77.8,
+    77.9,
     69.1,
     80.8,
     94.0,
@@ -30107,17 +30112,17 @@
     27.2,
     28.3,
     36.9,
-    31.1,
+    31.0,
     41.9,
     41.7,
     69.1,
-    38.7,
+    38.6,
     60.9,
     79.5,
     81.1,
     91.0,
     87.6,
-    87.0,
+    87.1,
     26.0,
     15.2,
     62.2,
@@ -30126,39 +30131,39 @@
     61.1,
     75.0,
     53.2,
-    71.3,
+    71.2,
     85.4,
     91.6,
     89.2,
     90.1,
     74.1,
-    65.3,
-    70.9,
-    56.9,
+    65.2,
+    70.8,
+    56.8,
     37.3,
     35.7,
     33.1,
     36.2,
     27.8,
     42.5,
-    63.5,
-    47.4,
+    63.4,
+    47.3,
     36.4,
     7.0,
     14.8,
     6.5,
     14.8,
-    79.1,
+    79.2,
     82.9,
     69.7,
-    63.9,
+    63.8,
     41.7,
     26.8,
     16.8,
     11.5,
     11.8,
     18.4,
-    21.8,
+    21.7,
     25.6,
     15.2,
     19.5,
@@ -30167,37 +30172,37 @@
     15.9,
     32.0,
     20.7,
-    39.5,
+    39.4,
     68.4,
     82.1,
-    79.1,
-    48.5,
+    79.2,
+    48.4,
     73.7,
-    55.2,
+    55.1,
     43.8,
     36.9,
-    38.2,
-    48.5,
+    38.1,
+    48.4,
     73.3,
     85.0,
     83.9,
     42.9,
     44.8,
-    40.0,
+    39.9,
     19.8,
     20.1,
     27.2,
     41.3,
-    38.7,
+    38.6,
     45.2,
-    56.9,
+    56.8,
     51.4,
-    55.2,
-    49.7,
+    55.1,
+    49.6,
     7.0,
     5.7,
     3.6,
-    4.5,
+    4.4,
     3.2,
     6.4,
     7.5,
@@ -30205,7 +30210,7 @@
     15.9,
     23.0,
     41.7,
-    29.7,
+    29.6,
     12.1,
     14.0,
     14.0,
@@ -30227,16 +30232,16 @@
     84.3,
     44.3,
     44.1,
-    31.1,
-    31.1,
+    31.0,
+    31.0,
     34.2,
     43.4,
     45.2,
     51.4,
-    21.8,
+    21.7,
     26.4,
     43.0,
-    38.2,
+    38.1,
     52.7,
     62.2,
     60.9,
@@ -30245,9 +30250,9 @@
     12.1,
     16.8,
     35.7,
-    46.2,
+    46.1,
     7.5,
-    63.8,
+    63.7,
     20.7,
     19.5,
     6.1,
@@ -30261,72 +30266,72 @@
     14.8,
     14.4,
     11.5,
-    12.9,
+    12.8,
     9.6,
-    12.9,
+    12.8,
     15.9,
-    58.8,
+    58.7,
     60.1,
-    64.2,
+    64.1,
     32.0,
-    54.6,
-    31.1,
-    47.5,
-    46.7,
-    39.2,
-    57.7,
+    54.5,
+    31.0,
+    47.4,
+    46.6,
+    39.1,
+    57.6,
     50.9,
     69.5,
-    70.9,
-    71.7,
-    67.0,
-    48.5,
-    47.4,
-    55.2,
+    70.8,
+    71.6,
+    66.9,
+    48.4,
+    47.3,
+    55.1,
     37.3,
     26.0,
-    21.8,
+    21.7,
     19.5,
     16.8,
     22.9,
     18.1,
     34.2,
-    49.9,
+    49.8,
     41.3,
     44.8,
-    40.8,
-    54.6,
+    40.7,
+    54.5,
     59.9,
-    65.1,
+    65.0,
     74.3,
-    70.9,
-    70.9,
-    70.9,
+    70.8,
+    70.8,
+    70.8,
     62.4,
     69.1,
-    65.1,
+    65.0,
     83.2,
     81.6,
-    65.8,
+    65.7,
     59.9,
     36.9,
     43.8,
-    29.7,
-    31.3,
+    29.6,
+    31.2,
     28.3,
     28.3,
     61.5,
     68.4,
     80.4,
     53.8,
-    48.5,
+    48.4,
     76.2,
     80.4,
     81.6,
-    77.8,
+    77.9,
     61.5,
     88.0,
-    86.4,
+    86.5,
     96.0,
     69.5,
     74.7,
@@ -30335,23 +30340,23 @@
     33.7,
     60.9,
     73.6,
-    65.3,
+    65.2,
     44.8,
     35.0,
-    56.5,
-    55.9,
-    55.6,
+    56.4,
+    55.8,
+    55.5,
     50.9,
-    55.6,
-    65.8,
-    66.2,
+    55.5,
+    65.7,
+    66.1,
     79.9,
     62.2,
-    55.9,
+    55.8,
     53.2,
     61.5,
     50.9,
-    56.5,
+    56.4,
     44.8,
     45.6,
     25.6,
@@ -30359,39 +30364,39 @@
     33.8,
     26.4,
     69.5,
-    64.5,
+    64.4,
     15.9,
-    13.5,
-    67.5,
+    13.4,
+    67.4,
     82.1,
-    67.9,
-    49.1,
-    47.6,
+    67.8,
+    49.0,
+    47.5,
     53.8,
     43.4,
-    78.7,
-    78.7,
-    77.5,
+    78.8,
+    78.8,
+    77.6,
     10.5,
     5.2,
-    21.3,
+    21.2,
     35.0,
     88.0,
     73.0,
-    66.2,
+    66.1,
     41.7,
     14.8,
-    13.3,
+    13.2,
     14.9,
-    31.1,
-    38.9,
-    38.2,
+    31.0,
+    38.8,
+    38.1,
     27.8,
     53.2,
     35.7,
     34.2,
-    31.3,
-    4.3,
+    31.2,
+    4.2,
     7.5,
     4.1,
     2.5,
@@ -30407,11 +30412,11 @@
     2.4,
     3.6,
     8.1,
-    12.9,
+    12.8,
     7.6,
     59.9,
     42.9,
-    56.9,
+    56.8,
     52.1,
     69.1,
     59.9,
@@ -30431,16 +30436,16 @@
     81.0,
     88.3,
     68.4,
-    63.5,
+    63.4,
     52.8,
     81.3,
-    54.6,
+    54.5,
     75.3,
     86.1,
     80.8,
-    86.4,
-    72.2,
-    71.3,
+    86.5,
+    72.1,
+    71.2,
     73.0,
     93.5,
     80.6,
@@ -30450,29 +30455,29 @@
     75.8,
     33.1,
     45.6,
-    71.3,
+    71.2,
     85.6,
-    78.7,
+    78.8,
     76.0,
     52.1,
-    47.4,
-    46.2,
+    47.3,
+    46.1,
     35.0,
-    37.9,
+    37.8,
     43.8,
-    39.2,
-    46.2,
-    63.5,
-    55.6,
-    56.5,
+    39.1,
+    46.1,
+    63.4,
+    55.5,
+    56.4,
     60.9,
     51.4,
     73.6,
     73.0,
     85.8,
-    87.3,
+    87.4,
     96.7,
-    66.2,
+    66.1,
     73.0,
     36.2,
     43.8,
@@ -30480,24 +30485,24 @@
     34.2,
     26.0,
     23.6,
-    21.8,
+    21.7,
     15.9,
-    21.3,
+    21.2,
     28.3,
     50.9,
-    40.8,
-    54.6,
-    71.3,
+    40.7,
+    54.5,
+    71.2,
     73.0,
-    67.0,
-    66.2,
-    87.3,
+    66.9,
+    66.1,
+    87.4,
     94.8,
     97.6,
     90.1,
     85.7,
     80.4,
-    86.6,
+    86.7,
     75.3,
     83.9,
     83.9,
@@ -30508,48 +30513,48 @@
     98.3,
     76.6,
     41.3,
-    31.5,
+    31.4,
     36.9,
-    55.2,
-    58.3,
-    58.8,
-    46.7,
+    55.1,
+    58.2,
+    58.7,
+    46.6,
     53.8,
-    46.7,
-    55.9,
+    46.6,
+    55.8,
     42.5,
-    57.7,
+    57.6,
     52.7,
     94.0,
     97.4,
     98.1,
     80.1,
-    66.6,
-    46.7,
-    72.2,
-    58.8,
-    56.5,
-    56.5,
-    48.9,
-    45.9,
-    38.7,
+    66.5,
+    46.6,
+    72.1,
+    58.7,
+    56.4,
+    56.4,
+    48.8,
+    45.8,
+    38.6,
     45.6,
     37.3,
-    40.8,
-    57.7,
+    40.7,
+    57.6,
     53.8,
-    48.5,
-    37.9,
+    48.4,
+    37.8,
     36.2,
     43.4,
-    40.5,
-    40.5,
+    40.4,
+    40.4,
     33.1,
-    40.0,
+    39.9,
     59.3,
-    78.0,
+    78.1,
     73.0,
-    87.3,
+    87.4,
     92.5,
     90.1,
     88.0,
@@ -30568,7 +30573,7 @@
     99.4,
     88.6,
     90.4,
-    95.5,
+    95.6,
     96.9,
     97.8,
     99.1,
@@ -30581,10 +30586,10 @@
     92.4,
     96.2,
     96.7,
-    95.7,
+    95.8,
     96.0,
     95.2,
-    86.9,
+    87.0,
     91.1,
     89.3,
     88.0,
@@ -30592,55 +30597,55 @@
     99.9,
     99.7,
     99.3,
-    78.2,
-    56.5,
+    78.3,
+    56.4,
     86.1,
-    63.8,
+    63.7,
     82.1,
     82.1,
     91.0,
     77.0,
     83.2,
     81.6,
-    78.7,
-    58.3,
-    37.9,
-    29.7,
-    49.5,
-    48.5,
-    49.7,
+    78.8,
+    58.2,
+    37.8,
+    29.6,
+    49.4,
+    48.4,
+    49.6,
     52.7,
-    49.5,
-    48.5,
+    49.4,
+    48.4,
     52.7,
-    54.6,
-    58.3,
-    57.7,
-    58.3,
-    66.6,
+    54.5,
+    58.2,
+    57.6,
+    58.2,
+    66.5,
     69.7,
     68.4,
     75.0,
-    58.3,
+    58.2,
     59.9,
     36.9,
     69.1,
     33.1,
     34.5,
     33.7,
-    47.4,
-    39.5,
-    29.7,
+    47.3,
+    39.4,
+    29.6,
     33.7,
     22.9,
     23.6,
     32.0,
-    38.9,
-    30.3,
-    40.0,
+    38.8,
+    30.2,
+    39.9,
     35.0,
     14.0,
-    38.7,
+    38.6,
     11.8,
     1.9,
     1.3,
@@ -30655,7 +30660,7 @@
     25.0,
     26.4,
     27.2,
-    30.3,
+    30.2,
     26.8,
     20.7,
     20.3,
@@ -30664,66 +30669,66 @@
     36.4,
     59.3,
     52.1,
-    48.5,
-    49.5,
-    48.5,
+    48.4,
+    49.4,
+    48.4,
     62.4,
-    65.8,
-    78.2,
-    86.7,
-    79.1,
+    65.7,
+    78.3,
+    86.8,
+    79.2,
     73.0,
     83.9,
     74.3,
     88.7,
-    66.8,
+    66.7,
     73.7,
     42.9,
     15.2,
-    71.6,
+    71.5,
     44.1,
     32.0,
     20.7,
-    47.5,
+    47.4,
     45.6,
-    37.9,
-    29.7,
+    37.8,
+    29.6,
     24.3,
     27.2,
     44.1,
-    64.5,
-    63.8,
-    21.8,
+    64.4,
+    63.7,
+    21.7,
     82.4,
-    71.3,
+    71.2,
     44.8,
-    39.2,
-    31.5,
+    39.1,
+    31.4,
     35.7,
     41.3,
-    63.8,
-    67.5,
+    63.7,
+    67.4,
     76.0,
-    64.8,
+    64.7,
     70.0,
-    66.4,
-    63.5,
-    66.4,
-    57.7,
-    49.9,
-    38.2,
+    66.3,
+    63.4,
+    66.3,
+    57.6,
+    49.8,
+    38.1,
     25.6,
     26.0,
     44.3,
     59.9,
     45.2,
-    31.3,
-    56.5,
+    31.2,
+    56.4,
     27.4,
-    31.3,
-    29.7,
+    31.2,
+    29.6,
     14.0,
-    20.9,
+    20.8,
     15.2,
     28.6,
     3.4,
@@ -30731,7 +30736,8 @@
     9.9,
     5.7,
     5.9,
-    3.4
+    3.4,
+    6.5
    ],
    "spike": [
     false,
@@ -31380,7 +31386,8 @@
     false,
     false,
     false,
-    false
+    false,
+    null
    ]
   },
   "vix": {
@@ -33864,7 +33871,7 @@
     "2026-12-11",
     "2026-12-18",
     "2026-12-24",
-    "2026-12-30"
+    "2026-12-31"
    ],
    "open": [
     50.81,
@@ -34275,7 +34282,7 @@
     30.45,
     30.12,
     35.81,
-    34.56
+    32.7
    ],
    "close": [
     51.87,
@@ -34412,7 +34419,7 @@
     33.73,
     45.27,
     38.77,
-    35.42
+    33.7
    ],
    "volume": [
     260576310,
@@ -34549,7 +34556,7 @@
     1412578900,
     1372547800,
     729347200,
-    467006100
+    632863400
    ],
    "vol_avg20w": [
     null,
@@ -34686,7 +34693,7 @@
     679236804,
     718950736,
     738144810,
-    749269081
+    757561946
    ],
    "vix": [
     12.22,
@@ -34826,25 +34833,25 @@
     16.82
    ],
    "crash": [
-    38.7,
+    38.6,
     82.4,
     80.8,
     53.8,
-    31.1,
+    31.0,
     60.9,
-    87.0,
+    87.1,
     44.8,
     85.4,
-    65.3,
+    65.2,
     33.1,
-    47.4,
+    47.3,
     14.8,
-    63.9,
+    63.8,
     11.8,
     19.5,
     20.7,
-    48.5,
-    38.2,
+    48.4,
+    38.1,
     42.9,
     27.2,
     51.4,
@@ -34856,40 +34863,40 @@
     6.8,
     44.3,
     34.2,
-    21.8,
+    21.7,
     52.7,
     12.1,
     7.5,
     10.7,
     17.3,
-    12.9,
-    58.8,
-    31.1,
+    12.8,
+    58.7,
+    31.0,
     50.9,
-    48.5,
-    21.8,
+    48.4,
+    21.7,
     34.2,
-    54.6,
-    70.9,
-    65.1,
+    54.5,
+    70.8,
+    65.0,
     36.9,
     28.3,
-    48.5,
+    48.4,
     61.5,
     74.7,
     60.9,
-    56.5,
-    65.8,
-    55.9,
+    56.4,
+    65.7,
+    55.8,
     44.8,
     33.8,
-    13.5,
-    47.6,
-    77.5,
+    13.4,
+    47.5,
+    77.6,
     88.0,
-    13.3,
+    13.2,
     27.8,
-    4.3,
+    4.2,
     6.4,
     4.6,
     3.6,
@@ -34899,30 +34906,30 @@
     98.5,
     68.4,
     75.3,
-    71.3,
+    71.2,
     91.0,
-    71.3,
-    47.4,
+    71.2,
+    47.3,
     43.8,
-    56.5,
+    56.4,
     85.8,
     36.2,
     26.0,
-    21.3,
-    71.3,
+    21.2,
+    71.2,
     94.8,
     80.4,
     74.7,
     76.6,
-    58.3,
-    46.7,
+    58.2,
+    46.6,
     94.0,
-    46.7,
-    48.9,
-    40.8,
+    46.6,
+    48.8,
+    40.7,
     36.2,
     33.1,
-    87.3,
+    87.4,
     91.0,
     97.9,
     97.0,
@@ -34931,36 +34938,36 @@
     96.2,
     95.2,
     100.0,
-    56.5,
+    56.4,
     82.1,
-    78.7,
-    49.5,
-    48.5,
-    58.3,
-    58.3,
+    78.8,
+    49.4,
+    48.4,
+    58.2,
+    58.2,
     34.5,
     33.7,
-    30.3,
+    30.2,
     11.8,
     5.2,
     8.7,
-    30.3,
+    30.2,
     18.4,
-    49.5,
-    86.7,
+    49.4,
+    86.8,
     88.7,
-    71.6,
+    71.5,
     45.6,
     44.1,
-    71.3,
+    71.2,
     41.3,
     70.0,
-    57.7,
+    57.6,
     44.3,
     27.4,
     15.2,
     9.9,
-    3.4
+    6.5
    ],
    "spike": [
     false,
@@ -35234,7 +35241,7 @@
     5,
     5,
     4,
-    3
+    4
    ],
    "partial": [
     false,
@@ -35371,18 +35378,18 @@
     false,
     false,
     false,
-    true
+    false
    ]
   },
   "views": {
    "daily": {
     "available": true,
     "kind": "daily",
-    "first": 521,
-    "last": 646,
+    "first": 522,
+    "last": 647,
     "bars": 126,
-    "start": "2026-07-02",
-    "end": "2026-12-30",
+    "start": "2026-07-06",
+    "end": "2026-12-31",
     "rules": [
      "vix_spike",
      "trend_channel",
@@ -35397,7 +35404,7 @@
     },
     "spikes": {
      "status": "ok",
-     "judged_sessions": 126,
+     "judged_sessions": 125,
      "episodes": [
       {
        "start": "2026-11-05",
@@ -35406,9 +35413,9 @@
        "span_sessions": 15,
        "peak_vix": 35.89,
        "peak_date": "2026-11-20",
-       "first_bar": 88,
-       "last_bar": 102,
-       "anchor_bar": 99
+       "first_bar": 87,
+       "last_bar": 101,
+       "anchor_bar": 98
       },
       {
        "start": "2026-12-10",
@@ -35417,9 +35424,9 @@
        "span_sessions": 1,
        "peak_vix": 26.23,
        "peak_date": "2026-12-10",
-       "first_bar": 112,
-       "last_bar": 112,
-       "anchor_bar": 112
+       "first_bar": 111,
+       "last_bar": 111,
+       "anchor_bar": 111
       }
      ],
      "text_zh": null
@@ -35427,20 +35434,20 @@
     "crash_drops": [
      {
       "date": "2026-08-17",
-      "bar": 31,
+      "bar": 30,
       "close": 151.53,
       "fwd_min_pct": -26.6,
       "top_type": true,
-      "score_t": 40.0,
+      "score_t": 39.9,
       "flagged": false
      },
      {
       "date": "2026-10-05",
-      "bar": 65,
+      "bar": 64,
       "close": 164.27,
       "fwd_min_pct": -21.8,
       "top_type": true,
-      "score_t": 79.1,
+      "score_t": 79.2,
       "flagged": true
      }
     ],
@@ -35449,24 +35456,24 @@
      "bars": 126,
      "direction": "down",
      "upper": [
-      359.9132,
-      68.0079
+      357.3253,
+      66.6919
      ],
      "mid": [
-      206.3389,
-      38.989
+      204.8586,
+      38.2352
      ],
      "lower": [
-      118.2945,
-      22.3525
+      117.4477,
+      21.9207
      ],
-     "intercept_log": 5.32951985,
-     "slope_log_per_bar": -0.01332991,
-     "sigma_log": 0.27817148,
+     "intercept_log": 5.32231982,
+     "slope_log_per_bar": -0.0134285,
+     "sigma_log": 0.27816334,
      "band_sigmas": 2.0,
-     "slope_pct_per_bar": -1.324,
-     "r2": 0.7523,
-     "text_zh": "下降通道：每根約 -1.32%，R² 0.75"
+     "slope_pct_per_bar": -1.334,
+     "r2": 0.7551,
+     "text_zh": "下降通道：每根約 -1.33%，R² 0.76"
     },
     "profile": {
      "rule": "volume_profile_daily",
@@ -35474,10 +35481,10 @@
      "spacing": "equal_width",
      "bins": 24,
      "range_low": 24.61,
-     "range_high": 226.13,
-     "band_width": 8.396667,
+     "range_high": 210.8,
+     "band_width": 7.757917,
      "band_ratio": null,
-     "total_volume": 17156876670,
+     "total_volume": 17230655130,
      "bands": {
       "columns": [
        "price_low",
@@ -35489,150 +35496,150 @@
       "n": 24,
       "price_low": [
        24.61,
-       33.0067,
-       41.4033,
-       49.8,
-       58.1967,
-       66.5933,
-       74.99,
-       83.3867,
-       91.7833,
-       100.18,
-       108.5767,
-       116.9733,
-       125.37,
-       133.7667,
-       142.1633,
-       150.56,
-       158.9567,
-       167.3533,
-       175.75,
-       184.1467,
-       192.5433,
-       200.94,
-       209.3367,
-       217.7333
+       32.3679,
+       40.1258,
+       47.8837,
+       55.6417,
+       63.3996,
+       71.1575,
+       78.9154,
+       86.6733,
+       94.4312,
+       102.1892,
+       109.9471,
+       117.705,
+       125.4629,
+       133.2208,
+       140.9787,
+       148.7367,
+       156.4946,
+       164.2525,
+       172.0104,
+       179.7683,
+       187.5263,
+       195.2842,
+       203.0421
       ],
       "price_high": [
-       33.0067,
-       41.4033,
-       49.8,
-       58.1967,
-       66.5933,
-       74.99,
-       83.3867,
-       91.7833,
-       100.18,
-       108.5767,
-       116.9733,
-       125.37,
-       133.7667,
-       142.1633,
-       150.56,
-       158.9567,
-       167.3533,
-       175.75,
-       184.1467,
-       192.5433,
-       200.94,
-       209.3367,
-       217.7333,
-       226.13
+       32.3679,
+       40.1258,
+       47.8837,
+       55.6417,
+       63.3996,
+       71.1575,
+       78.9154,
+       86.6733,
+       94.4312,
+       102.1892,
+       109.9471,
+       117.705,
+       125.4629,
+       133.2208,
+       140.9787,
+       148.7367,
+       156.4946,
+       164.2525,
+       172.0104,
+       179.7683,
+       187.5263,
+       195.2842,
+       203.0421,
+       210.8
       ],
       "total_volume": [
-       1420787600,
-       4221115600,
-       3571718100,
-       666540100,
-       626907000,
-       545928100,
-       202647700,
-       374733820,
-       460503840,
-       902190940,
-       848439430,
+       797094900,
+       5010665600,
+       3030721600,
+       994716800,
+       420643300,
+       666112300,
+       501547000,
+       273452320,
+       101281500,
+       755380670,
+       732653010,
+       723100530,
        606822360,
        437337760,
-       503807960,
-       700935760,
-       385865860,
-       290470670,
-       115862580,
+       372747110,
+       831996610,
+       229740900,
+       271805510,
+       290652700,
        49269200,
-       129705140,
+       0,
+       37626300,
        95287150,
-       0,
-       0,
        0
       ],
       "up_volume": [
        0,
        1837051000,
-       2256904600,
-       265842800,
+       2046200100,
+       476547300,
+       0,
        237699600,
        139558400,
-       0,
-       193980920,
-       95217440,
-       499088370,
+       92699420,
+       101281500,
+       190843360,
+       403462450,
        433011340,
        401349200,
        95307730,
        255125990,
        344965420,
-       276667400,
-       99384040,
-       63175890,
+       229740900,
+       83649750,
+       125836680,
        49269200,
        0,
-       95287150,
        0,
-       0,
+       52530530,
        0
       ],
       "down_volume": [
-       1420787600,
-       2384064600,
-       1314813500,
-       400697300,
-       389207400,
-       406369700,
-       202647700,
+       797094900,
+       3173614600,
+       984521500,
+       518169500,
+       420643300,
+       428412700,
+       361988600,
        180752900,
-       365286400,
-       403102570,
-       415428090,
+       0,
+       564537310,
+       329190560,
+       290089190,
        205473160,
        342030030,
-       248681970,
-       355970340,
-       109198460,
-       191086630,
-       52686690,
+       117621120,
+       487031190,
        0,
-       129705140,
+       188155760,
+       164816020,
        0,
        0,
-       0,
+       37626300,
+       42756620,
        0
       ]
      },
      "busiest": {
       "index": 1,
-      "price_low": 33.0067,
-      "price_high": 41.4033,
-      "volume": 4221115600,
-      "share_pct": 24.6
+      "price_low": 32.3679,
+      "price_high": 40.1258,
+      "volume": 5010665600,
+      "share_pct": 29.1
      },
      "runner_up": {
       "index": 2,
-      "price_low": 41.4033,
-      "price_high": 49.8,
-      "volume": 3571718100,
-      "share_pct": 20.8
+      "price_low": 40.1258,
+      "price_high": 47.8837,
+      "volume": 3030721600,
+      "share_pct": 17.6
      },
-     "lead_pts": 3.8
+     "lead_pts": 11.5
     },
     "missing_zh": []
    },
@@ -35643,7 +35650,7 @@
     "last": 134,
     "bars": 104,
     "start": "2025-01-06",
-    "end": "2026-12-30",
+    "end": "2026-12-31",
     "rules": [
      "weekly_bars",
      "vix_spike",
@@ -35757,7 +35764,7 @@
       "close": 31.47,
       "fwd_min_pct": -20.3,
       "top_type": false,
-      "score_t": 12.9,
+      "score_t": 12.8,
       "flagged": false
      },
      {
@@ -35820,7 +35827,7 @@
       "close": 53.03,
       "fwd_min_pct": -23.4,
       "top_type": true,
-      "score_t": 57.7,
+      "score_t": 57.6,
       "flagged": false
      },
      {
@@ -35856,7 +35863,7 @@
       "close": 151.53,
       "fwd_min_pct": -26.6,
       "top_type": true,
-      "score_t": 40.0,
+      "score_t": 39.9,
       "flagged": false
      },
      {
@@ -35865,7 +35872,7 @@
       "close": 164.27,
       "fwd_min_pct": -21.8,
       "top_type": true,
-      "score_t": 79.1,
+      "score_t": 79.2,
       "flagged": true
      }
     ],
@@ -35874,24 +35881,24 @@
      "bars": 104,
      "direction": "up",
      "upper": [
-      52.4715,
-      403.2744
+      52.643,
+      403.4537
      ],
      "mid": [
-      17.3469,
-      133.321
+      17.363,
+      133.0696
      ],
      "lower": [
-      5.7348,
-      44.0754
+      5.7268,
+      43.8899
      ],
-     "intercept_log": 2.85341323,
-     "slope_log_per_bar": 0.01979948,
-     "sigma_log": 0.55342879,
+     "intercept_log": 2.85434316,
+     "slope_log_per_bar": 0.01977213,
+     "sigma_log": 0.55459464,
      "band_sigmas": 2.0,
-     "slope_pct_per_bar": 2.0,
-     "r2": 0.5356,
-     "text_zh": "上升通道：每根約 +2.00%，R² 0.54"
+     "slope_pct_per_bar": 1.997,
+     "r2": 0.5339,
+     "text_zh": "上升通道：每根約 +2.00%，R² 0.53"
     },
     "profile": {
      "rule": "volume_profile_weekly",
@@ -35902,7 +35909,7 @@
      "range_high": 302.0,
      "band_width": null,
      "band_ratio": 1.168318,
-     "total_volume": 56488650289,
+     "total_volume": 56654507589,
      "bands": {
       "columns": [
        "price_low",
@@ -35975,7 +35982,7 @@
        2093130290,
        4916114660,
        4065809550,
-       6576576590,
+       6742433890,
        5415990090,
        3228253420,
        3653249460,
@@ -36027,7 +36034,7 @@
        1038956130,
        1774681370,
        2552195450,
-       3760781470,
+       3926638770,
        909169380,
        1034195110,
        1918288760,
@@ -36047,22 +36054,22 @@
       "index": 10,
       "price_low": 34.2097,
       "price_high": 39.9679,
-      "volume": 6576576590,
-      "share_pct": 11.6
+      "volume": 6742433890,
+      "share_pct": 11.9
      },
      "runner_up": {
       "index": 2,
       "price_low": 9.8551,
       "price_high": 11.5139,
       "volume": 5747078900,
-      "share_pct": 10.2
+      "share_pct": 10.1
      },
-     "lead_pts": 1.5
+     "lead_pts": 1.8
     },
     "missing_zh": [],
-    "last_bar_partial": true,
-    "last_bar_sessions": 3,
-    "last_bar_text_zh": "最後一根週線還沒走完（2026-12-28 起，目前 3 個交易日）"
+    "last_bar_partial": false,
+    "last_bar_sessions": 4,
+    "last_bar_text_zh": "最後一根週線是完整的一週（2026-12-28 至 2026-12-31，4 個交易日）"
    }
   },
   "rules": {
@@ -36154,18 +36161,18 @@
    "crash_drop_zh": "崩跌起點：其後 5 個交易日內的最低收盤，比當日收盤低 20% 以上"
   },
   "latest": {
-   "date": "2026-12-30",
-   "close": 35.42,
-   "volume": 161214900,
-   "vol_avg20": 241270400,
-   "volume_ratio": 0.67,
+   "date": "2026-12-31",
+   "close": 33.7,
+   "volume": 165857300,
+   "vol_avg20": 237211050,
+   "volume_ratio": 0.7,
    "volume_vs_avg": "below",
-   "crash": 3.4,
-   "session_spike": false,
+   "crash": 6.5,
+   "session_spike": null,
    "vix": {
     "date": "2026-12-30",
     "close": 16.82,
-    "same_session": true,
+    "same_session": false,
     "spike": false,
     "median_prev": 19.36,
     "lookback_sessions": 60,
@@ -36199,8 +36206,8 @@
    "price_history": {
     "symbol": "SOXL",
     "start": "2017-01-03",
-    "end": "2026-12-30",
-    "sessions": 2512
+    "end": "2026-12-31",
+    "sessions": 2513
    },
    "convention": {
     "signal": "the condition is judged on session i with data up to and including session i",
@@ -36261,14 +36268,14 @@
        "gain_share_pct": 59.259259,
        "small_sample": false,
        "base": {
-        "n": 2501,
+        "n": 2502,
         "wins": 1374,
-        "median_ret_pct": 1.588321,
-        "gain_share_pct": 54.938025
+        "median_ret_pct": 1.578004,
+        "gain_share_pct": 54.916067
        },
        "period": {
         "start": "2017-01-11",
-        "end": "2026-12-22"
+        "end": "2026-12-23"
        },
        "episode_dates": [
         "2017-08-10",
@@ -36310,14 +36317,14 @@
        "gain_share_pct": 61.538462,
        "small_sample": false,
        "base": {
-        "n": 2496,
+        "n": 2497,
         "wins": 1431,
-        "median_ret_pct": 3.019036,
-        "gain_share_pct": 57.331731
+        "median_ret_pct": 3.012374,
+        "gain_share_pct": 57.308771
        },
        "period": {
         "start": "2017-01-11",
-        "end": "2026-12-15"
+        "end": "2026-12-16"
        },
        "episode_dates": [
         "2017-08-10",
@@ -36358,14 +36365,14 @@
        "gain_share_pct": 54.166667,
        "small_sample": false,
        "base": {
-        "n": 2486,
+        "n": 2487,
         "wins": 1426,
-        "median_ret_pct": 4.494536,
-        "gain_share_pct": 57.361223
+        "median_ret_pct": 4.488255,
+        "gain_share_pct": 57.338158
        },
        "period": {
         "start": "2017-01-11",
-        "end": "2026-12-01"
+        "end": "2026-12-02"
        },
        "episode_dates": [
         "2017-08-10",
@@ -36408,8 +36415,8 @@
      "available": true,
      "sample": {
       "start": "2022-10-27",
-      "end": "2026-12-30",
-      "sessions": 1047
+      "end": "2026-12-31",
+      "sessions": 1048
      },
      "start_dates": [
       "2022-11-16",
@@ -36476,14 +36483,14 @@
        "gain_share_pct": 46.666667,
        "small_sample": false,
        "base": {
-        "n": 1042,
+        "n": 1043,
         "wins": 570,
-        "median_ret_pct": 1.589744,
-        "gain_share_pct": 54.702495
+        "median_ret_pct": 1.5625,
+        "gain_share_pct": 54.650048
        },
        "period": {
         "start": "2022-10-27",
-        "end": "2026-12-22"
+        "end": "2026-12-23"
        },
        "episode_dates": [
         "2022-11-16",
@@ -36543,14 +36550,14 @@
        "gain_share_pct": 62.857143,
        "small_sample": false,
        "base": {
-        "n": 1037,
+        "n": 1038,
         "wins": 572,
-        "median_ret_pct": 2.514793,
-        "gain_share_pct": 55.159113
+        "median_ret_pct": 2.513494,
+        "gain_share_pct": 55.105973
        },
        "period": {
         "start": "2022-10-27",
-        "end": "2026-12-15"
+        "end": "2026-12-16"
        },
        "episode_dates": [
         "2022-11-16",
@@ -36600,14 +36607,14 @@
        "gain_share_pct": 60.714286,
        "small_sample": false,
        "base": {
-        "n": 1027,
+        "n": 1028,
         "wins": 559,
-        "median_ret_pct": 3.626257,
-        "gain_share_pct": 54.43038
+        "median_ret_pct": 3.572623,
+        "gain_share_pct": 54.377432
        },
        "period": {
         "start": "2022-10-27",
-        "end": "2026-12-01"
+        "end": "2026-12-02"
        },
        "episode_dates": [
         "2022-11-16",
@@ -37055,44 +37062,44 @@
      "2024-05-31"
     ],
     "score": [
-     40.5,
+     40.4,
      37.3,
-     30.3,
-     22.4,
+     30.2,
+     22.3,
      23.9,
      20.1,
      19.8,
      18.1,
      33.1,
-     63.0,
-     22.4,
-     63.0,
+     62.9,
+     22.3,
+     62.9,
      60.9,
-     65.5,
+     65.4,
      76.7,
      88.6,
-     86.9,
-     78.7,
-     57.7,
-     71.6,
+     87.0,
+     78.8,
+     57.6,
+     71.5,
      75.3,
-     67.9,
+     67.8,
      24.3,
-     31.1,
-     47.4,
+     31.0,
+     47.3,
      42.9,
      26.8,
      52.1,
      76.0,
      74.7,
-     64.5,
+     64.4,
      10.1,
      25.0,
      11.2,
      2.4,
      24.3,
-     22.0,
-     20.9,
+     21.9,
+     20.8,
      0.8,
      0.8,
      4.0,
@@ -37100,24 +37107,24 @@
      4.0,
      6.0,
      5.2,
-     4.5,
+     4.4,
      27.2,
      25.6,
      27.4,
      9.6,
      10.5,
-     12.9,
-     31.1,
+     12.8,
+     31.0,
      17.8,
      17.8,
      22.9,
-     21.3,
+     21.2,
      25.6,
-     48.9,
-     79.1,
+     48.8,
+     79.2,
      69.1,
-     67.9,
-     77.3,
+     67.8,
+     77.4,
      76.2,
      73.2,
      94.3,
@@ -37127,15 +37134,15 @@
      76.6,
      84.6,
      35.7,
-     66.8,
-     39.2,
-     46.8,
+     66.7,
+     39.1,
+     46.7,
      15.9,
      15.9,
      16.8,
-     67.5,
-     77.5,
-     77.8,
+     67.4,
+     77.6,
+     77.9,
      11.5,
      10.5,
      11.0,
@@ -37147,18 +37154,18 @@
      18.7,
      18.7,
      28.6,
-     66.4,
+     66.3,
      51.4,
      34.5,
-     49.5,
+     49.4,
      44.1,
-     40.0,
-     45.9,
-     30.3,
+     39.9,
+     45.8,
+     30.2,
      33.1,
      45.6,
-     22.4,
-     47.4,
+     22.3,
+     47.3,
      45.2,
      17.0,
      52.7,
@@ -37167,7 +37174,7 @@
      77.2,
      92.4,
      91.4,
-     63.5,
+     63.4,
      24.1,
      23.9,
      17.8,
@@ -37197,7 +37204,7 @@
      5.7,
      25.6,
      18.7,
-     22.0,
+     21.9,
      14.4,
      41.9,
      90.2,
@@ -37210,7 +37217,7 @@
      96.5,
      96.5,
      97.4,
-     95.6,
+     95.7,
      95.4,
      94.5,
      93.7,
@@ -37221,20 +37228,20 @@
      87.6,
      89.5,
      82.9,
-     66.8,
+     66.7,
      26.8,
      28.6,
      33.7,
-     30.3,
-     29.7,
-     65.1,
+     30.2,
+     29.6,
+     65.0,
      60.9,
-     29.7,
-     29.7,
+     29.6,
+     29.6,
      33.1,
      69.5,
      59.3,
-     72.2,
+     72.1,
      73.2,
      61.1,
      93.5,
@@ -37243,28 +37250,28 @@
      35.0,
      42.5,
      44.3,
-     46.7,
-     72.2,
+     46.6,
+     72.1,
      70.1,
      79.8,
      91.3,
      97.5,
      92.8,
      73.6,
-     63.0,
-     30.3,
+     62.9,
+     30.2,
      16.8,
      26.4,
-     29.7,
+     29.6,
      20.7,
      28.3,
      23.9,
-     29.7,
+     29.6,
      19.5,
      22.9,
-     21.8,
+     21.7,
      14.4,
-     13.3,
+     13.2,
      15.2,
      18.1,
      16.3,
@@ -37281,41 +37288,41 @@
      0.8,
      2.1,
      8.0,
-     57.7,
+     57.6,
      35.7,
      32.0,
-     63.5,
+     63.4,
      43.4,
-     21.3,
+     21.2,
      17.0,
      20.1,
-     39.5,
+     39.4,
      24.4,
-     31.5,
+     31.4,
      19.5,
      25.0,
      22.9,
      10.5,
      9.9,
-     58.8,
+     58.7,
      42.5,
      44.1,
-     37.9,
-     66.4,
-     48.9,
+     37.8,
+     66.3,
+     48.8,
      53.2,
      35.7,
-     40.5,
+     40.4,
      41.3,
-     40.5,
-     40.0,
+     40.4,
+     39.9,
      35.7,
-     22.4,
-     12.9,
-     13.3,
-     12.9,
-     12.9,
-     13.3,
+     22.3,
+     12.8,
+     13.2,
+     12.8,
+     12.8,
+     13.2,
      8.9,
      27.8,
      16.3,
@@ -37323,23 +37330,23 @@
      32.3,
      50.9,
      59.9,
-     70.9,
+     70.8,
      74.3,
      83.4,
      94.9,
      74.1,
-     64.2,
+     64.1,
      62.2,
      41.3,
      32.3,
      25.6,
-     67.5,
-     67.5,
+     67.4,
+     67.4,
      42.5,
      5.2,
      27.8,
      42.9,
-     64.5,
+     64.4,
      82.9,
      81.2,
      73.0,
@@ -37354,30 +37361,30 @@
      77.0,
      77.2,
      79.4,
-     78.0,
+     78.1,
      8.5,
      7.2,
      9.3,
      10.1,
      9.9,
      34.5,
-     49.9,
+     49.8,
      59.3,
      75.8,
      79.8,
      90.1,
      92.9,
      82.2,
-     67.5,
+     67.4,
      92.6,
      82.4,
-     64.8,
+     64.7,
      62.2,
      70.0,
      52.1,
      25.0,
-     29.7,
-     49.1,
+     29.6,
+     49.0,
      85.2,
      85.4,
      95.4,
@@ -37385,12 +37392,12 @@
      68.4,
      69.9,
      75.8,
-     86.4,
+     86.5,
      91.3,
-     71.6,
+     71.5,
      75.8,
      74.1,
-     70.9,
+     70.8,
      69.9,
      89.0,
      89.0,
@@ -37404,54 +37411,54 @@
      94.5,
      90.1,
      91.9,
-     72.2,
-     48.9,
-     56.9,
-     58.3,
-     55.2,
+     72.1,
+     48.8,
+     56.8,
+     58.2,
+     55.1,
      52.1,
      51.4,
      50.2,
-     64.2,
-     63.8,
+     64.1,
+     63.7,
      80.1,
      82.6,
      85.0,
-     55.6,
+     55.5,
      33.1,
-     54.6,
+     54.5,
      53.8,
-     65.5,
+     65.4,
      83.4,
      76.3,
-     57.7,
+     57.6,
      60.9,
-     55.2,
+     55.1,
      62.2,
-     57.7,
-     63.0,
+     57.6,
+     62.9,
      60.9,
-     54.6,
+     54.5,
      50.9,
-     62.6,
-     37.9,
-     31.1,
+     62.5,
+     37.8,
+     31.0,
      10.7,
      20.3,
-     13.5,
+     13.4,
      8.5,
      5.7,
      7.2,
      17.3,
      32.0,
-     58.8,
+     58.7,
      61.5,
      79.4,
      90.5,
      84.3,
-     71.6,
+     71.5,
      79.8,
-     86.6,
+     86.7,
      90.1,
      89.2,
      88.3,
@@ -37464,7 +37471,7 @@
     "threshold": 80.0,
     "drop_pct": -20.0,
     "horizon_days": 5,
-    "n_days": 1043,
+    "n_days": 1044,
     "n_event_days": 111,
     "n_episodes": 22,
     "alert_episodes": 23,
@@ -37488,17 +37495,13 @@
     },
     "score_period": {
      "start": "2022-10-26",
-     "end": "2026-12-30"
+     "end": "2026-12-31"
     }
    }
   }
  },
  "benchmarks_recent": {
   "SOXX": [
-   {
-    "date": "2026-11-03",
-    "close": 155.0
-   },
    {
     "date": "2026-11-04",
     "close": 150.1367
@@ -37654,13 +37657,13 @@
    {
     "date": "2026-12-30",
     "close": 137.82
+   },
+   {
+    "date": "2026-12-31",
+    "close": 135.67
    }
   ],
   "SPY": [
-   {
-    "date": "2026-11-03",
-    "close": 754.35
-   },
    {
     "date": "2026-11-04",
     "close": 766.81
@@ -37816,18 +37819,14 @@
    {
     "date": "2026-12-30",
     "close": 729.61
+   },
+   {
+    "date": "2026-12-31",
+    "close": 723.41
    }
   ]
  },
  "soxl_recent": [
-  {
-   "date": "2026-11-17",
-   "open": 50.505,
-   "high": 50.5799,
-   "low": 43.51,
-   "close": 49.07,
-   "volume": 266118300
-  },
   {
    "date": "2026-11-18",
    "open": 51.24,
@@ -38059,16 +38058,17 @@
    "low": 34.56,
    "close": 35.42,
    "volume": 161214900
+  },
+  {
+   "date": "2026-12-31",
+   "open": 34.69,
+   "high": 35.4,
+   "low": 32.7,
+   "close": 33.7,
+   "volume": 165857300
   }
  ],
  "light_history": [
-  {
-   "date": "2026-07-13",
-   "close": 165.37,
-   "pts": -4,
-   "n": 6,
-   "light": "bear"
-  },
   {
    "date": "2026-07-14",
    "close": 176.66,
@@ -38898,6 +38898,13 @@
   {
    "date": "2026-12-30",
    "close": 35.42,
+   "pts": -4,
+   "n": 6,
+   "light": "bear"
+  },
+  {
+   "date": "2026-12-31",
+   "close": 33.7,
    "pts": -4,
    "n": 6,
    "light": "bear"
@@ -40365,7 +40372,7 @@
     "kd_golden_low"
    ],
    "fwd_ret_5d": 11.37,
-   "fwd_ret_10d": null
+   "fwd_ret_10d": -6.28
   },
   {
    "date": "2026-12-17",
@@ -40549,7 +40556,7 @@
    "plan_t2": 58.18,
    "plan_rr": 1.57,
    "signals_fired": [],
-   "fwd_ret_5d": null,
+   "fwd_ret_5d": -15.86,
    "fwd_ret_10d": null
   },
   {
@@ -40696,6 +40703,43 @@
    "plan_t1": 44.51,
    "plan_t2": 52.99,
    "plan_rr": 1.56,
+   "signals_fired": [],
+   "fwd_ret_5d": null,
+   "fwd_ret_10d": null
+  },
+  {
+   "date": "2026-12-31",
+   "generated_at": "2027-01-01 02:32:16",
+   "close": 33.7,
+   "ret_1d": -4.86,
+   "composite": -0.52,
+   "trend": -0.61,
+   "contrarian": -0.25,
+   "rating_5": 2,
+   "rating_label": "賣出 / 減碼",
+   "verdict": "減碼 / 觀望",
+   "color": "bear",
+   "emoji": "🔴",
+   "size_pct": 25,
+   "checklist_passed": 4,
+   "checklist_total": 8,
+   "crash_risk": 6.0,
+   "fear_greed": 40.8,
+   "vix": 16.82,
+   "pc_vol": null,
+   "whale_net": null,
+   "sell_pct": 47.4,
+   "hold_pct": 39.2,
+   "buy_pct": 13.4,
+   "confidence": "中",
+   "final": true,
+   "provisional": false,
+   "plan_side": "no_trade",
+   "plan_entry": 36.24,
+   "plan_stop": 28.98,
+   "plan_t1": 43.97,
+   "plan_t2": 51.72,
+   "plan_rr": 1.59,
    "signals_fired": [],
    "fwd_ret_5d": null,
    "fwd_ret_10d": null
